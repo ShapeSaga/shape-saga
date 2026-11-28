@@ -2538,6 +2538,7 @@
     "titre": "Shark Walled Elephant In",
     "youtube_description": "Best move of the game? Comment the moment.\n\n🗳️ Who wins the duel? Vote in the comments: 🔵 Blue · 🔴 Red\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6af8415cbb36d00909063c6b",
@@ -3743,7 +3744,7 @@
      "message": "programmé pour 2026-11-28T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Hippo's Dark Choice",
    "valide_le": "2026-11-21T12:26:10.941481+00:00",
@@ -4158,6 +4159,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP087.mp4"
   },
   "EP088": {
+   "creneau": "2026-12-02T11:00:00+00:00",
    "creneau_prevu": "2026-12-02T11:00:00+00:00",
    "envoye_le": "2026-11-25T00:09:32.200409+00:00",
    "message_id": 404,
@@ -4184,8 +4186,21 @@
     "titre": "Elephant Never Saw It Coming",
     "youtube_description": "Betrayal or survival? What would you do?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0b1ff064285fb3372a3bf4",
+     "message": "programmé pour 2026-12-02T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0b1fee5d4376bde3cc4306",
+     "message": "programmé pour 2026-12-02T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0b1fef6deb644351cd6fbe",
+     "message": "programmé pour 2026-12-02T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Elephant Never Saw It Coming",
    "valide_le": "2026-11-25T08:21:22.926471+00:00",
