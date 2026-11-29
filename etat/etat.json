@@ -2592,6 +2592,7 @@
     "titre": "Battle in the Cell: Hippo",
     "youtube_description": "Only one door. Who would you bet on next time?\n\n🗳️ Who's the last one standing? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6af8b65376c23bf1c7373cf1",
@@ -3792,7 +3793,7 @@
      "message": "programmé pour 2026-11-28T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Cheetah vs Dog: Photo Finish",
    "valide_le": "2026-11-21T12:26:11.577217+00:00",
@@ -4207,6 +4208,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP088.mp4"
   },
   "EP089": {
+   "creneau": "2026-12-02T19:00:00+00:00",
    "creneau_prevu": "2026-12-02T19:00:00+00:00",
    "envoye_le": "2026-11-25T00:09:37.567863+00:00",
    "message_id": 407,
@@ -4232,8 +4234,21 @@
     "titre": "Together: Donkey and Friends Escape",
     "youtube_description": "Teamwork wins. Do you agree?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0b6c4d5e276ead9fe4c911",
+     "message": "programmé pour 2026-12-02T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0b6c4b1a50ad40507aad2e",
+     "message": "programmé pour 2026-12-02T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0b6c4c64285fb33749cb69",
+     "message": "programmé pour 2026-12-02T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Together: Donkey and Friends Escape",
    "valide_le": "2026-11-25T08:21:23.405832+00:00",
@@ -4438,6 +4453,71 @@
    "test": false,
    "titre": "One Wall Too Many for Jaguar",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP095.mp4"
+  },
+  "EP096": {
+   "creneau_prevu": "2026-12-06T11:00:00+00:00",
+   "envoye_le": "2026-11-29T00:05:23.112515+00:00",
+   "message_id": 440,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP096",
+    "legende": "Only one could leave. Do you forgive the sheep?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 8.24,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "ligne": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "question": "Give us the most evil level idea you can think of. We'll try to build it 😈"
+    },
+    "test": false,
+    "titre": "Only One Left: Sheep and Rhino",
+    "youtube_description": "Only one could leave. Do you forgive the sheep?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Only One Left: Sheep and Rhino",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP096.mp4"
+  },
+  "EP097": {
+   "creneau_prevu": "2026-12-06T19:00:00+00:00",
+   "envoye_le": "2026-11-29T00:05:28.948417+00:00",
+   "message_id": 443,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP097",
+    "legende": "One escapes, one doesn't. Was it fair?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 9.33,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Be honest: what part made you watch till the end? 👇",
+     "ligne": "Be honest: what part made you watch till the end? 👇",
+     "question": "Be honest: what part made you watch till the end? 👇"
+    },
+    "test": false,
+    "titre": "The Closest Race Yet: Chicken vs Mouse",
+    "youtube_description": "One escapes, one doesn't. Was it fair?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Closest Race Yet: Chicken vs Mouse",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP097.mp4"
   }
  },
  "offset": 611525792,
