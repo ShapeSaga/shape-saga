@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 4,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2860,6 +2860,7 @@
     "titre": "The Race Between Lion and Mouse",
     "youtube_description": "A true rivalry. Are you team lion or team mouse?\n\n🗳️ Who makes it out? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6afaefb80b49b20d0d0f894e",
@@ -3918,7 +3919,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Shark: The Last One Standing",
    "valide_le": "2026-11-24T15:41:26.699652+00:00",
@@ -4352,6 +4353,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP091.mp4"
   },
   "EP092": {
+   "creneau": "2026-12-04T11:00:00+00:00",
    "creneau_prevu": "2026-12-04T11:00:00+00:00",
    "envoye_le": "2026-11-27T02:30:02.397225+00:00",
    "message_id": 423,
@@ -4378,8 +4380,21 @@
     "titre": "The Door Opens for Bear",
     "youtube_description": "The bear won the cell. Who should fight next?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0d8a15cdce11e789ed5907",
+     "message": "programmé pour 2026-12-04T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0d8a13e3ada334c9d1416f",
+     "message": "programmé pour 2026-12-04T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0d8a14e3ada334c9d141ca",
+     "message": "programmé pour 2026-12-04T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "The Door Opens for Bear",
    "valide_le": "2026-11-28T02:40:19.689693+00:00",
@@ -4514,9 +4529,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Only One Left: Sheep and Rhino",
+   "valide_le": "2026-11-30T14:36:55.907101+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP096.mp4"
   },
   "EP097": {
@@ -4548,9 +4564,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Closest Race Yet: Chicken vs Mouse",
+   "valide_le": "2026-11-30T14:36:56.501412+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP097.mp4"
   },
   "EP098": {
@@ -4581,9 +4598,10 @@
     "youtube_description": "Who carried who here? Tell me below.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Together: Penguin and Friends Escape",
+   "valide_le": "2026-11-30T14:36:56.897141+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP098.mp4"
   },
   "EP099": {
@@ -4614,13 +4632,84 @@
     "youtube_description": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "One Wall Too Many for Elephant",
+   "valide_le": "2026-11-30T14:36:57.292582+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP099.mp4"
+  },
+  "EP100": {
+   "creneau_prevu": "2026-12-07T11:00:00+00:00",
+   "envoye_le": "2026-11-30T14:37:00.225517+00:00",
+   "message_id": 461,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP100",
+    "legende": "Last one standing! Would you survive the prison?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 10.22,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "ligne": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "question": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇"
+    },
+    "test": false,
+    "titre": "Battle in the Cell: Hippo",
+    "youtube_description": "Last one standing! Would you survive the prison?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Battle in the Cell: Hippo",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP100.mp4"
+  },
+  "EP101": {
+   "creneau_prevu": "2026-12-07T19:00:00+00:00",
+   "envoye_le": "2026-11-30T14:37:04.888578+00:00",
+   "message_id": 464,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP101",
+    "legende": "The snail gave everything. Would you have made it?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 15.5,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "ligne": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "question": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇"
+    },
+    "test": false,
+    "titre": "One Step Short: The Story of a Snail",
+    "youtube_description": "The snail gave everything. Would you have made it?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "One Step Short: The Story of a Snail",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP101.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  611525882,
+  611525883,
+  611525884,
+  611525885
+ ]
 }
