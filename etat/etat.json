@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 4,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2966,6 +2966,7 @@
     "titre": "Rhino and Frog: Who Gets Through?",
     "youtube_description": "Team rhino or team frog?\n\n🗳️ Who wins the duel? Vote in the comments: 🟢 Green · 🔴 Red\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6afc3d8a9b7a21e1017994cb",
@@ -3018,6 +3019,7 @@
     "titre": "Battle in the Cell: Panda",
     "youtube_description": "The panda won the cell. Who should fight next?\n\n🗳️ Who's the last one standing? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6afcae7241283412cdcce8b0",
@@ -3834,6 +3836,7 @@
     "titre": "How Cow Made It Out With Friends",
     "youtube_description": "Four friends, one exit, zero left behind. Your favorite moment?\n\n🗳️ Who makes it out? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -3871,6 +3874,7 @@
     "titre": "Trapped by the Bear",
     "youtube_description": "Would you have placed that wall? Tell me below.\n\n🗳️ Who wins the duel? Vote in the comments: 🔵 Blue · 🔴 Red\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -4110,7 +4114,7 @@
      "message": "programmé pour 2026-12-01T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "No One Believed in the Fawn",
    "valide_le": "2026-11-25T00:09:28.047441+00:00",
@@ -4157,7 +4161,7 @@
      "message": "programmé pour 2026-12-01T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Rivals at the Top: Zebra and Kangaroo",
    "valide_le": "2026-11-25T00:09:28.901334+00:00",
@@ -4586,6 +4590,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP097.mp4"
   },
   "EP098": {
+   "creneau": "2026-12-05T11:00:00+00:00",
    "creneau_prevu": "2026-12-05T11:00:00+00:00",
    "envoye_le": "2026-11-30T03:48:12.732101+00:00",
    "message_id": 454,
@@ -4612,14 +4617,28 @@
     "titre": "Together: Penguin and Friends Escape",
     "youtube_description": "Who carried who here? Tell me below.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0f5f57667b9591ecf24c57",
+     "message": "programmé pour 2026-12-05T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0f5f56a547c92df824053d",
+     "message": "programmé pour 2026-12-05T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0f5f56667b9591ecf24c27",
+     "message": "programmé pour 2026-12-05T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Together: Penguin and Friends Escape",
    "valide_le": "2026-11-30T14:36:56.897141+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP098.mp4"
   },
   "EP099": {
+   "creneau": "2026-12-05T19:00:00+00:00",
    "creneau_prevu": "2026-12-05T19:00:00+00:00",
    "envoye_le": "2026-11-30T03:48:16.676621+00:00",
    "message_id": 457,
@@ -4646,8 +4665,21 @@
     "titre": "One Wall Too Many for Elephant",
     "youtube_description": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0f5f5a4d8d8b8a734847a2",
+     "message": "programmé pour 2026-12-05T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0f5f584d8d8b8a73484748",
+     "message": "programmé pour 2026-12-05T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0f5f59f77e1a4f4a93721b",
+     "message": "programmé pour 2026-12-05T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "One Wall Too Many for Elephant",
    "valide_le": "2026-11-30T14:36:57.292582+00:00",
@@ -4680,9 +4712,10 @@
     "youtube_description": "Last one standing! Would you survive the prison?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Battle in the Cell: Hippo",
+   "valide_le": "2026-12-01T23:59:05.083541+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP100.mp4"
   },
   "EP101": {
@@ -4713,9 +4746,10 @@
     "youtube_description": "The snail gave everything. Would you have made it?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "One Step Short: The Story of a Snail",
+   "valide_le": "2026-12-01T23:59:04.718648+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP101.mp4"
   },
   "EP102": {
@@ -4745,9 +4779,10 @@
     "youtube_description": "The owl gave everything. Who deserves a rematch?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "A Friend Lifted Cow Out",
+   "valide_le": "2026-12-01T23:59:04.356323+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP102.mp4"
   },
   "EP103": {
@@ -4777,13 +4812,83 @@
     "youtube_description": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Trapped by the Dolphin",
+   "valide_le": "2026-12-01T23:59:03.655629+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP103.mp4"
+  },
+  "EP104": {
+   "creneau_prevu": "2026-12-09T11:00:00+00:00",
+   "envoye_le": "2026-12-01T23:59:09.401640+00:00",
+   "message_id": 477,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP104",
+    "legende": "The flood was fast. The fox was faster. Which color shape is your favorite?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 7.61,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "The Fox Who Never Gave Up",
+    "youtube_description": "The flood was fast. The fox was faster. Which color shape is your favorite?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Fox Who Never Gave Up",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP104.mp4"
+  },
+  "EP105": {
+   "creneau_prevu": "2026-12-09T19:00:00+00:00",
+   "envoye_le": "2026-12-01T23:59:14.430583+00:00",
+   "message_id": 480,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP105",
+    "legende": "The whale or the kangaroo? Who did you root for?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 10.64,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "Whale Beats Kangaroo by a Heartbeat",
+    "youtube_description": "The whale or the kangaroo? Who did you root for?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Whale Beats Kangaroo by a Heartbeat",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP105.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  611525886,
+  611525887,
+  611525888,
+  611525889
+ ]
 }
