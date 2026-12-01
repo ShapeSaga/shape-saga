@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 4,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2914,6 +2914,7 @@
     "titre": "Together: Donkey and Friends Escape",
     "youtube_description": "Teamwork wins. Do you agree?\n\n🗳️ Who makes it out? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6afb5b4c7bad54dfdb9547b9",
@@ -3967,7 +3968,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "One Step Short: The Story of a Lioness",
    "valide_le": "2026-11-24T15:41:27.397932+00:00",
@@ -4401,6 +4402,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP092.mp4"
   },
   "EP093": {
+   "creneau": "2026-12-04T19:00:00+00:00",
    "creneau_prevu": "2026-12-04T19:00:00+00:00",
    "envoye_le": "2026-11-27T02:30:06.075924+00:00",
    "message_id": 426,
@@ -4427,8 +4429,21 @@
     "titre": "Whale Saved Fox",
     "youtube_description": "Heroes don't always get to escape. Do you agree?\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0e550e10c83b182a91f07a",
+     "message": "programmé pour 2026-12-04T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0e550cea667602cb8b6d37",
+     "message": "programmé pour 2026-12-04T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0e550dea667602cb8b6d7e",
+     "message": "programmé pour 2026-12-04T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Whale Saved Fox",
    "valide_le": "2026-11-28T02:40:20.561202+00:00",
@@ -4702,14 +4717,73 @@
    "test": false,
    "titre": "One Step Short: The Story of a Snail",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP101.mp4"
+  },
+  "EP102": {
+   "creneau_prevu": "2026-12-08T11:00:00+00:00",
+   "envoye_le": "2026-12-01T05:03:01.329339+00:00",
+   "message_id": 469,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP102",
+    "legende": "The owl gave everything. Who deserves a rematch?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 12.96,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "ligne": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "question": "Give us the most evil level idea you can think of. We'll try to build it 😈"
+    },
+    "test": false,
+    "titre": "A Friend Lifted Cow Out",
+    "youtube_description": "The owl gave everything. Who deserves a rematch?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "A Friend Lifted Cow Out",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP102.mp4"
+  },
+  "EP103": {
+   "creneau_prevu": "2026-12-08T19:00:00+00:00",
+   "envoye_le": "2026-12-01T05:03:05.857605+00:00",
+   "message_id": 472,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP103",
+    "legende": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "ligne": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "question": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇"
+    },
+    "test": false,
+    "titre": "Trapped by the Dolphin",
+    "youtube_description": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Trapped by the Dolphin",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP103.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": [
-  611525882,
-  611525883,
-  611525884,
-  611525885
- ]
+ "relais_a_confirmer": []
 }
