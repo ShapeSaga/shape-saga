@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 4,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3272,6 +3272,7 @@
     "titre": "Whale and Cow: Who Escapes?",
     "youtube_description": "Rematch? Tell me who should race next.\n\n🗳️ Who makes it out? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b00818d861298c9b13b12dd",
@@ -3325,6 +3326,7 @@
     "titre": "Octopus Pushed Bear",
     "youtube_description": "Only one could leave. Do you forgive the octopus?\n\n🗳️ Who makes it out? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b00d57cdd205ed779a3a7d1",
@@ -4403,7 +4405,7 @@
      "message": "programmé pour 2026-12-04T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Door Opens for Bear",
    "valide_le": "2026-11-28T02:40:19.689693+00:00",
@@ -4813,6 +4815,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP101.mp4"
   },
   "EP102": {
+   "creneau": "2026-12-08T11:00:00+00:00",
    "creneau_prevu": "2026-12-08T11:00:00+00:00",
    "envoye_le": "2026-12-01T05:03:01.329339+00:00",
    "message_id": 469,
@@ -4838,14 +4841,28 @@
     "titre": "A Friend Lifted Cow Out",
     "youtube_description": "The owl gave everything. Who deserves a rematch?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b130dd9eeb274c85cfc72fa",
+     "message": "programmé pour 2026-12-08T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b130dced295acd3382e614c",
+     "message": "programmé pour 2026-12-08T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b130dd6eeb274c85cfc6f1b",
+     "message": "programmé pour 2026-12-08T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "A Friend Lifted Cow Out",
    "valide_le": "2026-12-01T23:59:04.356323+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP102.mp4"
   },
   "EP103": {
+   "creneau": "2026-12-08T19:00:00+00:00",
    "creneau_prevu": "2026-12-08T19:00:00+00:00",
    "envoye_le": "2026-12-01T05:03:05.857605+00:00",
    "message_id": 472,
@@ -4871,8 +4888,21 @@
     "titre": "Trapped by the Dolphin",
     "youtube_description": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b130ddf1925655da3b6246a",
+     "message": "programmé pour 2026-12-08T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b130ddce6d8f4e4b99d53b6",
+     "message": "programmé pour 2026-12-08T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b130ddeeeb274c85cfc784c",
+     "message": "programmé pour 2026-12-08T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Trapped by the Dolphin",
    "valide_le": "2026-12-01T23:59:03.655629+00:00",
@@ -5081,10 +5111,5 @@
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": [
-  611525890,
-  611525891,
-  611525892,
-  611525893
- ]
+ "relais_a_confirmer": []
 }
