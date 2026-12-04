@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 4,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4355,7 +4355,7 @@
      "message": "programmé pour 2026-12-03T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Dolphin and Cow: Who Gets Through?",
    "valide_le": "2026-11-26T19:49:37.913385+00:00",
@@ -4906,9 +4906,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Fox Who Never Gave Up",
+   "valide_le": "2026-12-04T10:10:29.151692+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP104.mp4"
   },
   "EP105": {
@@ -4939,9 +4940,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Whale Beats Kangaroo by a Heartbeat",
+   "valide_le": "2026-12-04T10:10:32.987789+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP105.mp4"
   },
   "EP106": {
@@ -4971,9 +4973,10 @@
     "youtube_description": "Was the mouse a villain or just scared?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Was It Fair, Mouse?",
+   "valide_le": "2026-12-04T10:10:33.488324+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP106.mp4"
   },
   "EP107": {
@@ -5004,13 +5007,84 @@
     "youtube_description": "Teamwork wins. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "United at the Top",
+   "valide_le": "2026-12-04T10:10:34.169066+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP107.mp4"
+  },
+  "EP108": {
+   "creneau_prevu": "2026-12-11T11:00:00+00:00",
+   "envoye_le": "2026-12-04T10:10:45.284754+00:00",
+   "message_id": 499,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP108",
+    "legende": "The panda smiled through the tears. What's the bravest thing you've done?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 7.56,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "The Panda Who Looked Back",
+    "youtube_description": "The panda smiled through the tears. What's the bravest thing you've done?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Panda Who Looked Back",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP108.mp4"
+  },
+  "EP109": {
+   "creneau_prevu": "2026-12-11T19:00:00+00:00",
+   "envoye_le": "2026-12-04T10:10:51.330693+00:00",
+   "message_id": 502,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP109",
+    "legende": "Which color would you play? Tell me below.\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "The Shark Who Built a Maze",
+    "youtube_description": "Which color would you play? Tell me below.\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Shark Who Built a Maze",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP109.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  611525890,
+  611525891,
+  611525892,
+  611525893
+ ]
 }
