@@ -3591,6 +3591,7 @@
     "titre": "The Frog Who Gave Everything",
     "youtube_description": "Would you have done the same for a friend?\n\n🗳️ Who makes it out? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b034e71d864a01105f1c508",
@@ -4620,7 +4621,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Closest Race Yet: Chicken vs Mouse",
    "valide_le": "2026-11-30T14:36:56.501412+00:00",
@@ -5055,6 +5056,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP106.mp4"
   },
   "EP107": {
+   "creneau": "2026-12-10T19:00:00+00:00",
    "creneau_prevu": "2026-12-10T19:00:00+00:00",
    "envoye_le": "2026-12-03T20:02:47.375355+00:00",
    "message_id": 492,
@@ -5081,8 +5083,21 @@
     "titre": "United at the Top",
     "youtube_description": "Teamwork wins. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b15ee1ce73672f5f7cd92b7",
+     "message": "programmé pour 2026-12-10T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b15ee1868318216fab64d45",
+     "message": "programmé pour 2026-12-10T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b15ee1a68318216fab64e7e",
+     "message": "programmé pour 2026-12-10T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "United at the Top",
    "valide_le": "2026-12-04T10:10:34.169066+00:00",
@@ -5287,6 +5302,134 @@
    "test": false,
    "titre": "Lioness vs Snail: The Wall Duel",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP113.mp4"
+  },
+  "EP114": {
+   "creneau_prevu": "2026-12-11T11:00:00+00:00",
+   "envoye_le": "2026-12-06T23:21:47.912543+00:00",
+   "message_id": 529,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP114",
+    "legende": "Betrayal or survival? What would you do?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 10.35,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "Was It Fair, Tiger?",
+    "youtube_description": "Betrayal or survival? What would you do?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Was It Fair, Tiger?",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP114.mp4"
+  },
+  "EP115": {
+   "creneau_prevu": "2026-12-11T19:00:00+00:00",
+   "envoye_le": "2026-12-06T23:21:51.968032+00:00",
+   "message_id": 532,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP115",
+    "legende": "The jaguar or the fox? Who did you root for?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 8.29,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Be honest: what part made you watch till the end? 👇",
+     "ligne": "Be honest: what part made you watch till the end? 👇",
+     "question": "Be honest: what part made you watch till the end? 👇"
+    },
+    "test": false,
+    "titre": "Jaguar Beats Fox by a Heartbeat",
+    "youtube_description": "The jaguar or the fox? Who did you root for?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Jaguar Beats Fox by a Heartbeat",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP115.mp4"
+  },
+  "EP116": {
+   "creneau_prevu": "2026-12-14T11:00:00+00:00",
+   "envoye_le": "2026-12-06T23:21:55.397412+00:00",
+   "message_id": 535,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP116",
+    "legende": "Who carried who here? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 22.22,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "ligne": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "question": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇"
+    },
+    "test": false,
+    "titre": "Nobody Left Behind",
+    "youtube_description": "Who carried who here? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Nobody Left Behind",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP116.mp4"
+  },
+  "EP117": {
+   "creneau_prevu": "2026-12-14T19:00:00+00:00",
+   "envoye_le": "2026-12-06T23:21:58.460627+00:00",
+   "message_id": 538,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP117",
+    "legende": "Would you have placed that wall? Tell me below.\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which shape would you trust with your life? Defend your pick 👇",
+     "ligne": "Which shape would you trust with your life? Defend your pick 👇",
+     "question": "Which shape would you trust with your life? Defend your pick 👇"
+    },
+    "test": false,
+    "titre": "One Wall Too Many for Gorilla",
+    "youtube_description": "Would you have placed that wall? Tell me below.\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "One Wall Too Many for Gorilla",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP117.mp4"
   }
  },
  "offset": 611525792,
