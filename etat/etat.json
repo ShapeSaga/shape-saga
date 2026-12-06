@@ -3484,6 +3484,7 @@
     "titre": "The Gorilla Who Built a Maze",
     "youtube_description": "Best move of the game? Comment the moment.\n\n🗳️ Who wins the duel? Vote in the comments: 🔴 Red · 🟡 Yellow\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b01f342d5eabfb8cc573566",
@@ -4714,7 +4715,7 @@
      "message": "programmé pour 2026-12-05T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "One Wall Too Many for Elephant",
    "valide_le": "2026-11-30T14:36:57.292582+00:00",
@@ -4958,6 +4959,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP104.mp4"
   },
   "EP105": {
+   "creneau": "2026-12-09T19:00:00+00:00",
    "creneau_prevu": "2026-12-09T19:00:00+00:00",
    "envoye_le": "2026-12-01T23:59:14.430583+00:00",
    "message_id": 480,
@@ -4983,9 +4985,22 @@
     "titre": "Whale Beats Kangaroo by a Heartbeat",
     "youtube_description": "The whale or the kangaroo? Who did you root for?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b14ad8fb4760ec00e2de5ea",
+     "message": "programmé pour 2026-12-09T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b14ad8d1835e1e9e9fefb6b",
+     "message": "programmé pour 2026-12-09T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b14ad8e8f3fff7d72a3af8d",
+     "message": "programmé pour 2026-12-09T19:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Whale Beats Kangaroo by a Heartbeat",
    "valide_le": "2026-12-04T10:10:32.987789+00:00",
@@ -5190,6 +5205,71 @@
    "test": false,
    "titre": "Why the Lion Let Go",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP111.mp4"
+  },
+  "EP112": {
+   "creneau_prevu": "2026-12-13T11:00:00+00:00",
+   "envoye_le": "2026-12-06T00:34:15.686084+00:00",
+   "message_id": 518,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP112",
+    "legende": "The dog gave everything. Would you have made it?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 9.77,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Be honest: what part made you watch till the end? 👇",
+     "ligne": "Be honest: what part made you watch till the end? 👇",
+     "question": "Be honest: what part made you watch till the end? 👇"
+    },
+    "test": false,
+    "titre": "The Dog Who Almost Made It",
+    "youtube_description": "The dog gave everything. Would you have made it?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Dog Who Almost Made It",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP112.mp4"
+  },
+  "EP113": {
+   "creneau_prevu": "2026-12-13T19:00:00+00:00",
+   "envoye_le": "2026-12-06T00:34:19.335876+00:00",
+   "message_id": 521,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP113",
+    "legende": "Would you have placed that wall? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Name this shape gang. Funniest name gets pinned 😂",
+     "ligne": "Name this shape gang. Funniest name gets pinned 😂",
+     "question": "Name this shape gang. Funniest name gets pinned 😂"
+    },
+    "test": false,
+    "titre": "Lioness vs Snail: The Wall Duel",
+    "youtube_description": "Would you have placed that wall? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Lioness vs Snail: The Wall Duel",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP113.mp4"
   }
  },
  "offset": 611525792,
