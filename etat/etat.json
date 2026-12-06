@@ -3538,6 +3538,7 @@
     "titre": "No Mercy in the Prison",
     "youtube_description": "Last one standing! Would you survive the prison?\n\n🗳️ Who's the last one standing? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b02e99dd5eabfb8ccac3ebf",
@@ -4570,7 +4571,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Only One Left: Sheep and Rhino",
    "valide_le": "2026-11-30T14:36:55.907101+00:00",
@@ -5007,6 +5008,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP105.mp4"
   },
   "EP106": {
+   "creneau": "2026-12-10T11:00:00+00:00",
    "creneau_prevu": "2026-12-10T11:00:00+00:00",
    "envoye_le": "2026-12-03T20:02:42.346422+00:00",
    "message_id": 489,
@@ -5032,8 +5034,21 @@
     "titre": "Was It Fair, Mouse?",
     "youtube_description": "Was the mouse a villain or just scared?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1595250b3f568c37bfa6ee",
+     "message": "programmé pour 2026-12-10T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b15952253f3e69d92d078fa",
+     "message": "programmé pour 2026-12-10T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b159523584d9bf481dceab0",
+     "message": "programmé pour 2026-12-10T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Was It Fair, Mouse?",
    "valide_le": "2026-12-04T10:10:33.488324+00:00",
@@ -5101,7 +5116,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "The Panda Who Looked Back",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP108.mp4"
@@ -5135,7 +5150,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "The Shark Who Built a Maze",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP109.mp4"
