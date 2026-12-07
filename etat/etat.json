@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 6,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3644,6 +3644,7 @@
     "titre": "The Koala Who Almost Made It",
     "youtube_description": "Have you ever come this close to something? Tell me below.\n\n🗳️ Who makes it out? Vote in the comments: 🔴 Red · 🟢 Green · 🔵 Blue · 🟡 Yellow\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b04a4101281c0e8868f1375",
@@ -4764,7 +4765,7 @@
      "message": "programmé pour 2026-12-07T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Battle in the Cell: Hippo",
    "valide_le": "2026-12-01T23:59:05.083541+00:00",
@@ -5266,9 +5267,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Dog Who Almost Made It",
+   "valide_le": "2026-12-07T15:49:29.100227+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP112.mp4"
   },
   "EP113": {
@@ -5300,12 +5302,14 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Lioness vs Snail: The Wall Duel",
+   "valide_le": "2026-12-07T15:49:29.960337+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP113.mp4"
   },
   "EP114": {
+   "creneau": "2026-12-11T11:00:00+00:00",
    "creneau_prevu": "2026-12-11T11:00:00+00:00",
    "envoye_le": "2026-12-06T23:21:47.912543+00:00",
    "message_id": 529,
@@ -5331,10 +5335,24 @@
     "titre": "Was It Fair, Tiger?",
     "youtube_description": "Betrayal or survival? What would you do?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "instagram": {
+     "id": "6b16d599c3f06892294c9c13",
+     "message": "programmé pour 2026-12-11T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b16d597c891c1ac41f10103",
+     "message": "programmé pour 2026-12-11T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b16d598c3f06892294c9bd8",
+     "message": "programmé pour 2026-12-11T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Was It Fair, Tiger?",
+   "valide_le": "2026-12-07T15:49:30.222131+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP114.mp4"
   },
   "EP115": {
@@ -5364,9 +5382,10 @@
     "youtube_description": "The jaguar or the fox? Who did you root for?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Jaguar Beats Fox by a Heartbeat",
+   "valide_le": "2026-12-07T15:49:30.494557+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP115.mp4"
   },
   "EP116": {
@@ -5396,9 +5415,10 @@
     "youtube_description": "Who carried who here? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Nobody Left Behind",
+   "valide_le": "2026-12-07T15:49:30.827985+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP116.mp4"
   },
   "EP117": {
@@ -5428,13 +5448,85 @@
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "One Wall Too Many for Gorilla",
+   "valide_le": "2026-12-07T15:49:31.105899+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP117.mp4"
+  },
+  "EP118": {
+   "creneau_prevu": "2026-12-12T11:00:00+00:00",
+   "envoye_le": "2026-12-07T15:49:34.035775+00:00",
+   "message_id": 545,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP118",
+    "legende": "Last one standing! Would you survive the prison?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 11.98,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "Battle in the Cell: Shark",
+    "youtube_description": "Last one standing! Would you survive the prison?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Battle in the Cell: Shark",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP118.mp4"
+  },
+  "EP119": {
+   "creneau_prevu": "2026-12-12T19:00:00+00:00",
+   "envoye_le": "2026-12-07T15:49:39.184462+00:00",
+   "message_id": 548,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP119",
+    "legende": "So close! What would you have done differently?\n\nBe honest: what part made you watch till the end? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 10.4,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Be honest: what part made you watch till the end? 👇",
+     "ligne": "Be honest: what part made you watch till the end? 👇",
+     "question": "Be honest: what part made you watch till the end? 👇"
+    },
+    "test": false,
+    "titre": "Cheetah: So Close to the Exit",
+    "youtube_description": "So close! What would you have done differently?\n\nBe honest: what part made you watch till the end? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Cheetah: So Close to the Exit",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP119.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  611525894,
+  611525895,
+  611525896,
+  611525897,
+  611525898,
+  611525899
+ ]
 }
