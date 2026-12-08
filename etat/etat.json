@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 6,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3696,6 +3696,7 @@
     "titre": "Fawn Walled Snail In",
     "youtube_description": "Which color would you play? Tell me below.\n\n🗳️ Who wins the duel? Vote in the comments: 🔵 Blue · 🟢 Green\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b04a4135678330d31d8d17a",
@@ -4491,6 +4492,7 @@
     "titre": "Crocodile's Last Climb",
     "youtube_description": "So close! What would you have done differently?\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -4524,6 +4526,7 @@
     "titre": "One Wall Too Many for Jaguar",
     "youtube_description": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -4813,7 +4816,7 @@
      "message": "programmé pour 2026-12-07T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "One Step Short: The Story of a Snail",
    "valide_le": "2026-12-01T23:59:04.718648+00:00",
@@ -5356,6 +5359,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP114.mp4"
   },
   "EP115": {
+   "creneau": "2026-12-11T19:00:00+00:00",
    "creneau_prevu": "2026-12-11T19:00:00+00:00",
    "envoye_le": "2026-12-06T23:21:51.968032+00:00",
    "message_id": 532,
@@ -5381,8 +5385,21 @@
     "titre": "Jaguar Beats Fox by a Heartbeat",
     "youtube_description": "The jaguar or the fox? Who did you root for?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b178ae0b0e92e6cb1c2f892",
+     "message": "programmé pour 2026-12-11T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b178adfca111b1e872eba90",
+     "message": "programmé pour 2026-12-11T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b178ae0b0e92e6cb1c2f83c",
+     "message": "programmé pour 2026-12-11T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Jaguar Beats Fox by a Heartbeat",
    "valide_le": "2026-12-07T15:49:30.494557+00:00",
@@ -5517,16 +5534,74 @@
    "test": false,
    "titre": "Cheetah: So Close to the Exit",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP119.mp4"
+  },
+  "EP120": {
+   "creneau_prevu": "2026-12-15T11:00:00+00:00",
+   "envoye_le": "2026-12-08T04:43:04.156573+00:00",
+   "message_id": 553,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP120",
+    "legende": "Would you have done the same for a friend?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 6.88,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "ligne": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "question": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇"
+    },
+    "test": false,
+    "titre": "Why the Horse Let Go",
+    "youtube_description": "Would you have done the same for a friend?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Why the Horse Let Go",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP120.mp4"
+  },
+  "EP121": {
+   "creneau_prevu": "2026-12-15T19:00:00+00:00",
+   "envoye_le": "2026-12-08T04:43:08.363373+00:00",
+   "message_id": 556,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP121",
+    "legende": "Would you have placed that wall? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Name this shape gang. Funniest name gets pinned 😂",
+     "ligne": "Name this shape gang. Funniest name gets pinned 😂",
+     "question": "Name this shape gang. Funniest name gets pinned 😂"
+    },
+    "test": false,
+    "titre": "Crocodile Walled Lion In",
+    "youtube_description": "Would you have placed that wall? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Crocodile Walled Lion In",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP121.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": [
-  611525894,
-  611525895,
-  611525896,
-  611525897,
-  611525898,
-  611525899
- ]
+ "relais_a_confirmer": []
 }
