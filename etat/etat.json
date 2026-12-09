@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 6,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4019,6 +4019,7 @@
     "titre": "The Last Gift of a Sheep",
     "youtube_description": "Would you have done the same for a friend?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b072cd2827512a7c4cbe098",
@@ -4960,7 +4961,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Fox Who Never Gave Up",
    "valide_le": "2026-12-04T10:10:29.151692+00:00",
@@ -5245,6 +5246,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP111.mp4"
   },
   "EP112": {
+   "creneau": "2026-12-13T11:00:00+00:00",
    "creneau_prevu": "2026-12-13T11:00:00+00:00",
    "envoye_le": "2026-12-06T00:34:15.686084+00:00",
    "message_id": 518,
@@ -5270,9 +5272,22 @@
     "titre": "The Dog Who Almost Made It",
     "youtube_description": "The dog gave everything. Would you have made it?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b195ae81786b06abd68fcb7",
+     "message": "programmé pour 2026-12-13T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b195ae612e91330f09c433c",
+     "message": "programmé pour 2026-12-13T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b195ae712e91330f09c44cd",
+     "message": "programmé pour 2026-12-13T11:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "The Dog Who Almost Made It",
    "valide_le": "2026-12-07T15:49:29.100227+00:00",
@@ -5474,6 +5489,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP117.mp4"
   },
   "EP118": {
+   "creneau": "2026-12-12T11:00:00+00:00",
    "creneau_prevu": "2026-12-12T11:00:00+00:00",
    "envoye_le": "2026-12-07T15:49:34.035775+00:00",
    "message_id": 545,
@@ -5499,14 +5515,29 @@
     "titre": "Battle in the Cell: Shark",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b195aec29fbb06b66590549",
+     "message": "programmé pour 2026-12-12T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b195aea1786b06abd68fd7c",
+     "message": "programmé pour 2026-12-12T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b195aeb2fefbc4a91e2fea3",
+     "message": "programmé pour 2026-12-12T11:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "Battle in the Cell: Shark",
+   "valide_le": "2026-12-09T13:43:00.343159+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP118.mp4"
   },
   "EP119": {
+   "creneau": "2026-12-12T19:00:00+00:00",
    "creneau_prevu": "2026-12-12T19:00:00+00:00",
    "envoye_le": "2026-12-07T15:49:39.184462+00:00",
    "message_id": 548,
@@ -5532,11 +5563,25 @@
     "titre": "Cheetah: So Close to the Exit",
     "youtube_description": "So close! What would you have done differently?\n\nBe honest: what part made you watch till the end? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b195aef29fbb06b66590886",
+     "message": "programmé pour 2026-12-12T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b195aed12e91330f09c4824",
+     "message": "programmé pour 2026-12-12T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b195aee12e91330f09c48be",
+     "message": "programmé pour 2026-12-12T19:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "Cheetah: So Close to the Exit",
+   "valide_le": "2026-12-09T13:42:59.983588+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP119.mp4"
   },
   "EP120": {
@@ -5566,9 +5611,10 @@
     "youtube_description": "Would you have done the same for a friend?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Why the Horse Let Go",
+   "valide_le": "2026-12-09T13:42:59.637201+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP120.mp4"
   },
   "EP121": {
@@ -5599,9 +5645,10 @@
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Crocodile Walled Lion In",
+   "valide_le": "2026-12-09T13:42:59.271600+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP121.mp4"
   },
   "EP122": {
@@ -5631,9 +5678,10 @@
     "youtube_description": "The fawn lost everyone... but kept climbing. Would you have kept going?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Fawn Carried Their Hope",
+   "valide_le": "2026-12-09T13:42:58.879032+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP122.mp4"
   },
   "EP123": {
@@ -5663,13 +5711,21 @@
     "youtube_description": "Photo finish! Did you see it coming?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Race Between Kangaroo and Frog",
+   "valide_le": "2026-12-09T13:42:58.208118+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP123.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  611525900,
+  611525901,
+  611525902,
+  611525903,
+  611525904,
+  611525905
+ ]
 }
