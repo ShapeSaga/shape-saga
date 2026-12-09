@@ -3798,6 +3798,7 @@
     "titre": "Cheetah vs Dog: Photo Finish",
     "youtube_description": "Photo finish! Did you see it coming?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b062746a8becebb7746e010",
@@ -4911,7 +4912,7 @@
      "message": "programmé pour 2026-12-08T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Trapped by the Dolphin",
    "valide_le": "2026-12-01T23:59:03.655629+00:00",
@@ -5602,6 +5603,70 @@
    "test": false,
    "titre": "Crocodile Walled Lion In",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP121.mp4"
+  },
+  "EP122": {
+   "creneau_prevu": "2026-12-16T11:00:00+00:00",
+   "envoye_le": "2026-12-09T01:44:48.765313+00:00",
+   "message_id": 563,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP122",
+    "legende": "The fawn lost everyone... but kept climbing. Would you have kept going?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 9.61,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which shape would you trust with your life? Defend your pick 👇",
+     "ligne": "Which shape would you trust with your life? Defend your pick 👇",
+     "question": "Which shape would you trust with your life? Defend your pick 👇"
+    },
+    "test": false,
+    "titre": "The Fawn Carried Their Hope",
+    "youtube_description": "The fawn lost everyone... but kept climbing. Would you have kept going?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Fawn Carried Their Hope",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP122.mp4"
+  },
+  "EP123": {
+   "creneau_prevu": "2026-12-16T19:00:00+00:00",
+   "envoye_le": "2026-12-09T01:44:53.170309+00:00",
+   "message_id": 566,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP123",
+    "legende": "Photo finish! Did you see it coming?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 8.23,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "ligne": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "question": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇"
+    },
+    "test": false,
+    "titre": "The Race Between Kangaroo and Frog",
+    "youtube_description": "Photo finish! Did you see it coming?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Race Between Kangaroo and Frog",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP123.mp4"
   }
  },
  "offset": 611525792,
