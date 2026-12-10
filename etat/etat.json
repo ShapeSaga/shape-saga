@@ -3923,6 +3923,7 @@
     "titre": "Shark: The Last One Standing",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b088d559068b6e0795d3201",
@@ -3971,6 +3972,7 @@
     "titre": "One Step Short: The Story of a Lioness",
     "youtube_description": "Have you ever come this close to something? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b088d58ce64081689ea9afc",
@@ -5057,7 +5059,7 @@
      "message": "programmé pour 2026-12-10T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Was It Fair, Mouse?",
    "valide_le": "2026-12-04T10:10:33.488324+00:00",
@@ -5438,6 +5440,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP115.mp4"
   },
   "EP116": {
+   "creneau": "2026-12-14T11:00:00+00:00",
    "creneau_prevu": "2026-12-14T11:00:00+00:00",
    "envoye_le": "2026-12-06T23:21:55.397412+00:00",
    "message_id": 535,
@@ -5463,14 +5466,28 @@
     "titre": "Nobody Left Behind",
     "youtube_description": "Who carried who here? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1b094b299f10b829ebee13",
+     "message": "programmé pour 2026-12-14T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1b0949ca5a90a286c7cc37",
+     "message": "programmé pour 2026-12-14T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1b094a87a8e6ef897018a9",
+     "message": "programmé pour 2026-12-14T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Nobody Left Behind",
    "valide_le": "2026-12-07T15:49:30.827985+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP116.mp4"
   },
   "EP117": {
+   "creneau": "2026-12-14T19:00:00+00:00",
    "creneau_prevu": "2026-12-14T19:00:00+00:00",
    "envoye_le": "2026-12-06T23:21:58.460627+00:00",
    "message_id": 538,
@@ -5496,8 +5513,21 @@
     "titre": "One Wall Too Many for Gorilla",
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1b094e299f10b829ebee1a",
+     "message": "programmé pour 2026-12-14T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1b094cca5a90a286c7cd0c",
+     "message": "programmé pour 2026-12-14T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1b094d299f10b829ebee19",
+     "message": "programmé pour 2026-12-14T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "One Wall Too Many for Gorilla",
    "valide_le": "2026-12-07T15:49:31.105899+00:00",
