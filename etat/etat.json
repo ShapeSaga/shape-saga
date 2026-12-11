@@ -5107,7 +5107,7 @@
      "message": "programmé pour 2026-12-10T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "United at the Top",
    "valide_le": "2026-12-04T10:10:34.169066+00:00",
@@ -5790,6 +5790,7 @@
     "youtube_description": "Betrayal or survival? What would you do?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Was It Fair, Cow?",
@@ -5823,10 +5824,76 @@
     "youtube_description": "Teamwork wins. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "The Escape That Needed Everyone",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP125.mp4"
+  },
+  "EP126": {
+   "creneau_prevu": "2026-12-18T11:00:00+00:00",
+   "envoye_le": "2026-12-11T10:27:48.780902+00:00",
+   "message_id": 585,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP126",
+    "legende": "The rabbit said thank you at the top. Who would you thank?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 6.81,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which shape would you trust with your life? Defend your pick 👇",
+     "ligne": "Which shape would you trust with your life? Defend your pick 👇",
+     "question": "Which shape would you trust with your life? Defend your pick 👇"
+    },
+    "test": false,
+    "titre": "Underdog Rabbit",
+    "youtube_description": "The rabbit said thank you at the top. Who would you thank?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Underdog Rabbit",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP126.mp4"
+  },
+  "EP127": {
+   "creneau_prevu": "2026-12-18T19:00:00+00:00",
+   "envoye_le": "2026-12-11T10:27:53.640519+00:00",
+   "message_id": 588,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP127",
+    "legende": "Team zebra or team pig?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "Zebra vs Pig: The Wall Duel",
+    "youtube_description": "Team zebra or team pig?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Zebra vs Pig: The Wall Duel",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP127.mp4"
   }
  },
  "offset": 611525792,
