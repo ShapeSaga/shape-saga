@@ -4118,6 +4118,7 @@
     "titre": "No One Believed in the Fawn",
     "youtube_description": "The fawn almost didn't make it. How would you rate this escape?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b09664b658222306c08922a",
@@ -4165,6 +4166,7 @@
     "titre": "Rivals at the Top: Zebra and Kangaroo",
     "youtube_description": "Photo finish! Did you see it coming?\n\nBe honest: what part made you watch till the end? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b09e19ab5cd052fe288c4ca",
@@ -5386,7 +5388,7 @@
      "message": "programmé pour 2026-12-11T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Was It Fair, Tiger?",
    "valide_le": "2026-12-07T15:49:30.222131+00:00",
@@ -5433,7 +5435,7 @@
      "message": "programmé pour 2026-12-11T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Jaguar Beats Fox by a Heartbeat",
    "valide_le": "2026-12-07T15:49:30.494557+00:00",
@@ -5630,6 +5632,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP119.mp4"
   },
   "EP120": {
+   "creneau": "2026-12-15T11:00:00+00:00",
    "creneau_prevu": "2026-12-15T11:00:00+00:00",
    "envoye_le": "2026-12-08T04:43:04.156573+00:00",
    "message_id": 553,
@@ -5655,14 +5658,28 @@
     "titre": "Why the Horse Let Go",
     "youtube_description": "Would you have done the same for a friend?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1cc1a86424bceeb2f5f3c6",
+     "message": "programmé pour 2026-12-15T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1cc1a6bc9ba00e3244f183",
+     "message": "programmé pour 2026-12-15T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1cc1a7e4127730e13c2416",
+     "message": "programmé pour 2026-12-15T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Why the Horse Let Go",
    "valide_le": "2026-12-09T13:42:59.637201+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP120.mp4"
   },
   "EP121": {
+   "creneau": "2026-12-15T19:00:00+00:00",
    "creneau_prevu": "2026-12-15T19:00:00+00:00",
    "envoye_le": "2026-12-08T04:43:08.363373+00:00",
    "message_id": 556,
@@ -5689,8 +5706,21 @@
     "titre": "Crocodile Walled Lion In",
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1cc1aaeb81417f37e97c44",
+     "message": "programmé pour 2026-12-15T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1cc1a9f30f22d706a408da",
+     "message": "programmé pour 2026-12-15T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1cc1aaeb81417f37e97c42",
+     "message": "programmé pour 2026-12-15T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Crocodile Walled Lion In",
    "valide_le": "2026-12-09T13:42:59.271600+00:00",
@@ -5894,6 +5924,71 @@
    "test": false,
    "titre": "Zebra vs Pig: The Wall Duel",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP127.mp4"
+  },
+  "EP128": {
+   "creneau_prevu": "2026-12-19T11:00:00+00:00",
+   "envoye_le": "2026-12-12T03:38:08.006643+00:00",
+   "message_id": 592,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP128",
+    "legende": "Last one standing! Would you survive the prison?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 15.01,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Be honest: what part made you watch till the end? 👇",
+     "ligne": "Be honest: what part made you watch till the end? 👇",
+     "question": "Be honest: what part made you watch till the end? 👇"
+    },
+    "test": false,
+    "titre": "Battle in the Cell: Gorilla",
+    "youtube_description": "Last one standing! Would you survive the prison?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Battle in the Cell: Gorilla",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP128.mp4"
+  },
+  "EP129": {
+   "creneau_prevu": "2026-12-19T19:00:00+00:00",
+   "envoye_le": "2026-12-12T03:38:12.087766+00:00",
+   "message_id": 595,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP129",
+    "legende": "Real friends lift you up. Who lifted you?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 8.23,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "The Hero Who Stayed Behind",
+    "youtube_description": "Real friends lift you up. Who lifted you?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Hero Who Stayed Behind",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP129.mp4"
   }
  },
  "offset": 611525792,
