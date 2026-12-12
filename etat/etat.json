@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 6,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4215,6 +4215,7 @@
     "titre": "Elephant Never Saw It Coming",
     "youtube_description": "Betrayal or survival? What would you do?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0b1ff064285fb3372a3bf4",
@@ -5577,7 +5578,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Battle in the Cell: Shark",
    "valide_le": "2026-12-09T13:43:00.343159+00:00",
@@ -5727,6 +5728,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP121.mp4"
   },
   "EP122": {
+   "creneau": "2026-12-16T11:00:00+00:00",
    "creneau_prevu": "2026-12-16T11:00:00+00:00",
    "envoye_le": "2026-12-09T01:44:48.765313+00:00",
    "message_id": 563,
@@ -5752,8 +5754,21 @@
     "titre": "The Fawn Carried Their Hope",
     "youtube_description": "The fawn lost everyone... but kept climbing. Would you have kept going?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1d9870e4127730e179d2c5",
+     "message": "programmé pour 2026-12-16T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1d986ff30f22d706e1c540",
+     "message": "programmé pour 2026-12-16T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1d9870e4127730e179d27f",
+     "message": "programmé pour 2026-12-16T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "The Fawn Carried Their Hope",
    "valide_le": "2026-12-09T13:42:58.879032+00:00",
@@ -5821,9 +5836,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Was It Fair, Cow?",
+   "valide_le": "2026-12-12T18:54:37.439471+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP124.mp4"
   },
   "EP125": {
@@ -5855,9 +5871,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Escape That Needed Everyone",
+   "valide_le": "2026-12-12T18:54:36.954164+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP125.mp4"
   },
   "EP126": {
@@ -5887,9 +5904,10 @@
     "youtube_description": "The rabbit said thank you at the top. Who would you thank?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Underdog Rabbit",
+   "valide_le": "2026-12-12T18:54:36.506117+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP126.mp4"
   },
   "EP127": {
@@ -5920,9 +5938,10 @@
     "youtube_description": "Team zebra or team pig?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Zebra vs Pig: The Wall Duel",
+   "valide_le": "2026-12-12T18:54:35.587108+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP127.mp4"
   },
   "EP128": {
@@ -5953,9 +5972,10 @@
     "youtube_description": "Last one standing! Would you survive the prison?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Battle in the Cell: Gorilla",
+   "valide_le": "2026-12-12T18:54:35.203033+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP128.mp4"
   },
   "EP129": {
@@ -5985,13 +6005,21 @@
     "youtube_description": "Real friends lift you up. Who lifted you?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Hero Who Stayed Behind",
+   "valide_le": "2026-12-12T18:54:34.433242+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP129.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  611525906,
+  611525907,
+  611525908,
+  611525909,
+  611525910,
+  611525911
+ ]
 }
