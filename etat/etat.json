@@ -4312,6 +4312,7 @@
     "titre": "Why the Rabbit Kept Climbing",
     "youtube_description": "The rabbit didn't win, but it never quit. Does that count as winning?\n\nName this shape gang. Funniest name gets pinned 😂\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0c50d93e3c740122c77d6b",
@@ -4359,6 +4360,7 @@
     "titre": "Dolphin and Cow: Who Gets Through?",
     "youtube_description": "Who should play the rematch?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0cab6cccd8867028389da2",
@@ -5294,7 +5296,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Dog Who Almost Made It",
    "valide_le": "2026-12-07T15:49:29.100227+00:00",
@@ -5343,7 +5345,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Lioness vs Snail: The Wall Duel",
    "valide_le": "2026-12-07T15:49:29.960337+00:00",
@@ -5823,6 +5825,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP123.mp4"
   },
   "EP124": {
+   "creneau": "2026-12-17T11:00:00+00:00",
    "creneau_prevu": "2026-12-17T11:00:00+00:00",
    "envoye_le": "2026-12-10T04:42:32.652801+00:00",
    "message_id": 573,
@@ -5849,15 +5852,29 @@
     "titre": "Was It Fair, Cow?",
     "youtube_description": "Betrayal or survival? What would you do?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b1f2a5ccc218f1d97d48251",
+     "message": "programmé pour 2026-12-17T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1f2a5bcc218f1d97d4824f",
+     "message": "programmé pour 2026-12-17T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1f2a5c409ff957989c506b",
+     "message": "programmé pour 2026-12-17T11:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Was It Fair, Cow?",
    "valide_le": "2026-12-12T18:54:37.439471+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP124.mp4"
   },
   "EP125": {
+   "creneau": "2026-12-17T19:00:00+00:00",
    "creneau_prevu": "2026-12-17T19:00:00+00:00",
    "envoye_le": "2026-12-10T04:42:36.723958+00:00",
    "message_id": 576,
@@ -5884,9 +5901,22 @@
     "titre": "The Escape That Needed Everyone",
     "youtube_description": "Teamwork wins. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b1f2a5fcc218f1d97d48253",
+     "message": "programmé pour 2026-12-17T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1f2a5dcc218f1d97d48252",
+     "message": "programmé pour 2026-12-17T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1f2a5e409ff957989c513c",
+     "message": "programmé pour 2026-12-17T19:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "The Escape That Needed Everyone",
    "valide_le": "2026-12-12T18:54:36.954164+00:00",
@@ -6090,6 +6120,70 @@
    "test": false,
    "titre": "Fawn Walled Cat In",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP131.mp4"
+  },
+  "EP132": {
+   "creneau_prevu": "2026-12-21T11:00:00+00:00",
+   "envoye_le": "2026-12-13T23:29:24.428920+00:00",
+   "message_id": 610,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP132",
+    "legende": "Team antelope or team kangaroo?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 7.23,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which shape would you trust with your life? Defend your pick 👇",
+     "ligne": "Which shape would you trust with your life? Defend your pick 👇",
+     "question": "Which shape would you trust with your life? Defend your pick 👇"
+    },
+    "test": false,
+    "titre": "Was It Fair, Antelope?",
+    "youtube_description": "Team antelope or team kangaroo?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Was It Fair, Antelope?",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP132.mp4"
+  },
+  "EP133": {
+   "creneau_prevu": "2026-12-21T19:00:00+00:00",
+   "envoye_le": "2026-12-13T23:29:28.641839+00:00",
+   "message_id": 613,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP133",
+    "legende": "Photo finish! Did you see it coming?\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 8.93,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Name this shape gang. Funniest name gets pinned 😂",
+     "ligne": "Name this shape gang. Funniest name gets pinned 😂",
+     "question": "Name this shape gang. Funniest name gets pinned 😂"
+    },
+    "test": false,
+    "titre": "Rivals at the Top: Lioness and Chicken",
+    "youtube_description": "Photo finish! Did you see it coming?\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Rivals at the Top: Lioness and Chicken",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP133.mp4"
   }
  },
  "offset": 611525792,
