@@ -16,7 +16,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 6,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4263,6 +4263,7 @@
     "titre": "Together: Donkey and Friends Escape",
     "youtube_description": "Teamwork wins. Do you agree?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0b6c4d5e276ead9fe4c911",
@@ -5626,7 +5627,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Cheetah: So Close to the Exit",
    "valide_le": "2026-12-09T13:42:59.983588+00:00",
@@ -5775,6 +5776,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP122.mp4"
   },
   "EP123": {
+   "creneau": "2026-12-16T19:00:00+00:00",
    "creneau_prevu": "2026-12-16T19:00:00+00:00",
    "envoye_le": "2026-12-09T01:44:53.170309+00:00",
    "message_id": 566,
@@ -5800,8 +5802,21 @@
     "titre": "The Race Between Kangaroo and Frog",
     "youtube_description": "Photo finish! Did you see it coming?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1e4f05cc218f1d978ff8ae",
+     "message": "programmé pour 2026-12-16T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1e4f03bee0e9daaec8b7c4",
+     "message": "programmé pour 2026-12-16T19:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1e4f045764005428631a49",
+     "message": "programmé pour 2026-12-16T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "The Race Between Kangaroo and Frog",
    "valide_le": "2026-12-09T13:42:58.208118+00:00",
@@ -6010,16 +6025,74 @@
    "titre": "The Hero Who Stayed Behind",
    "valide_le": "2026-12-12T18:54:34.433242+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP129.mp4"
+  },
+  "EP130": {
+   "creneau_prevu": "2026-12-20T11:00:00+00:00",
+   "envoye_le": "2026-12-13T07:53:32.876987+00:00",
+   "message_id": 602,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP130",
+    "legende": "Have you ever come this close to something? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 8.93,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Name this shape gang. Funniest name gets pinned 😂",
+     "ligne": "Name this shape gang. Funniest name gets pinned 😂",
+     "question": "Name this shape gang. Funniest name gets pinned 😂"
+    },
+    "test": false,
+    "titre": "Crocodile: So Close to the Exit",
+    "youtube_description": "Have you ever come this close to something? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Crocodile: So Close to the Exit",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP130.mp4"
+  },
+  "EP131": {
+   "creneau_prevu": "2026-12-20T19:00:00+00:00",
+   "envoye_le": "2026-12-13T07:53:36.874514+00:00",
+   "message_id": 605,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP131",
+    "legende": "Who should play the rematch?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "Fawn Walled Cat In",
+    "youtube_description": "Who should play the rematch?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Fawn Walled Cat In",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP131.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": [
-  611525906,
-  611525907,
-  611525908,
-  611525909,
-  611525910,
-  611525911
- ]
+ "relais_a_confirmer": []
 }
