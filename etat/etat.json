@@ -11,7 +11,8 @@
   "pub-EP013-instagram": "2026-10-27T06:46:10.307134+00:00",
   "pub-EP014-instagram": "2026-10-27T06:46:12.568764+00:00",
   "pub-EP043-tiktok": "2026-11-08T11:00:48.004945+00:00",
-  "pub-EP043-youtube": "2026-11-08T11:00:58.518945+00:00"
+  "pub-EP043-youtube": "2026-11-08T11:00:58.518945+00:00",
+  "pub-EP127-youtube": "2026-12-15T08:21:53.723756+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -4409,6 +4410,7 @@
     "titre": "The Door Opens for Bear",
     "youtube_description": "The bear won the cell. Who should fight next?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0d8a15cdce11e789ed5907",
@@ -4457,6 +4459,7 @@
     "titre": "Whale Saved Fox",
     "youtube_description": "Heroes don't always get to escape. Do you agree?\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0e550e10c83b182a91f07a",
@@ -5215,6 +5218,7 @@
     "titre": "Wolf: The Last One Standing",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -5249,6 +5253,7 @@
     "titre": "Why the Lion Let Go",
     "youtube_description": "Heroes don't always get to escape. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -5488,7 +5493,7 @@
      "message": "programmé pour 2026-12-14T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Nobody Left Behind",
    "valide_le": "2026-12-07T15:49:30.827985+00:00",
@@ -5535,7 +5540,7 @@
      "message": "programmé pour 2026-12-14T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "One Wall Too Many for Gorilla",
    "valide_le": "2026-12-07T15:49:31.105899+00:00",
@@ -5925,6 +5930,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP125.mp4"
   },
   "EP126": {
+   "creneau": "2026-12-18T11:00:00+00:00",
    "creneau_prevu": "2026-12-18T11:00:00+00:00",
    "envoye_le": "2026-12-11T10:27:48.780902+00:00",
    "message_id": 585,
@@ -5950,14 +5956,28 @@
     "titre": "Underdog Rabbit",
     "youtube_description": "The rabbit said thank you at the top. Who would you thank?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b20f89f22004fc1aaa4f638",
+     "message": "programmé pour 2026-12-18T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b20f89e22004fc1aaa4f62f",
+     "message": "programmé pour 2026-12-18T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b20f89f9694cc336626cc72",
+     "message": "programmé pour 2026-12-18T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Underdog Rabbit",
    "valide_le": "2026-12-12T18:54:36.506117+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP126.mp4"
   },
   "EP127": {
+   "creneau": "2026-12-18T19:00:00+00:00",
    "creneau_prevu": "2026-12-18T19:00:00+00:00",
    "envoye_le": "2026-12-11T10:27:53.640519+00:00",
    "message_id": 588,
@@ -5984,7 +6004,19 @@
     "titre": "Zebra vs Pig: The Wall Duel",
     "youtube_description": "Team zebra or team pig?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b20f8a222004fc1aaa4f64f",
+     "message": "programmé pour 2026-12-18T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b20f8a0c9b6d3500d94c9b4",
+     "message": "programmé pour 2026-12-18T19:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Zebra vs Pig: The Wall Duel",
@@ -6086,7 +6118,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Crocodile: So Close to the Exit",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP130.mp4"
@@ -6120,7 +6152,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Fawn Walled Cat In",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP131.mp4"
@@ -6152,6 +6184,7 @@
     "youtube_description": "Team antelope or team kangaroo?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Was It Fair, Antelope?",
@@ -6184,10 +6217,75 @@
     "youtube_description": "Photo finish! Did you see it coming?\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Rivals at the Top: Lioness and Chicken",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP133.mp4"
+  },
+  "EP134": {
+   "creneau_prevu": "2026-12-20T11:00:00+00:00",
+   "envoye_le": "2026-12-15T08:21:43.360975+00:00",
+   "message_id": 623,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP134",
+    "legende": "Together is stronger. Tag someone who never leaves you behind.\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 18.03,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "ligne": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "question": "Give us the most evil level idea you can think of. We'll try to build it 😈"
+    },
+    "test": false,
+    "titre": "The Escape That Needed Everyone",
+    "youtube_description": "Together is stronger. Tag someone who never leaves you behind.\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Escape That Needed Everyone",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP134.mp4"
+  },
+  "EP135": {
+   "creneau_prevu": "2026-12-20T19:00:00+00:00",
+   "envoye_le": "2026-12-15T08:21:47.716229+00:00",
+   "message_id": 626,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP135",
+    "legende": "Would you have placed that wall? Tell me below.\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "One Wall Too Many for Cow",
+    "youtube_description": "Would you have placed that wall? Tell me below.\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "One Wall Too Many for Cow",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP135.mp4"
   }
  },
  "offset": 611525792,
