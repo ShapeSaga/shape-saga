@@ -12,12 +12,13 @@
   "pub-EP014-instagram": "2026-10-27T06:46:12.568764+00:00",
   "pub-EP043-tiktok": "2026-11-08T11:00:48.004945+00:00",
   "pub-EP043-youtube": "2026-11-08T11:00:58.518945+00:00",
-  "pub-EP127-youtube": "2026-12-15T08:21:53.723756+00:00"
+  "pub-EP127-youtube": "2026-12-16T03:51:49.434151+00:00",
+  "pub-EP129-youtube": "2026-12-16T03:51:59.076682+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 4,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4674,6 +4675,7 @@
     "titre": "Together: Penguin and Friends Escape",
     "youtube_description": "Who carried who here? Tell me below.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0f5f57667b9591ecf24c57",
@@ -4722,6 +4724,7 @@
     "titre": "One Wall Too Many for Elephant",
     "youtube_description": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0f5f5a4d8d8b8a734847a2",
@@ -5683,7 +5686,7 @@
      "message": "programmé pour 2026-12-15T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Why the Horse Let Go",
    "valide_le": "2026-12-09T13:42:59.637201+00:00",
@@ -5731,7 +5734,7 @@
      "message": "programmé pour 2026-12-15T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Crocodile Walled Lion In",
    "valide_le": "2026-12-09T13:42:59.271600+00:00",
@@ -6015,7 +6018,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -6024,6 +6027,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP127.mp4"
   },
   "EP128": {
+   "creneau": "2026-12-19T11:00:00+00:00",
    "creneau_prevu": "2026-12-19T11:00:00+00:00",
    "envoye_le": "2026-12-12T03:38:08.006643+00:00",
    "message_id": 592,
@@ -6050,14 +6054,28 @@
     "titre": "Battle in the Cell: Gorilla",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b220ada3bd148c2c9a7ed10",
+     "message": "programmé pour 2026-12-19T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b220ad85737ad8644641fb9",
+     "message": "programmé pour 2026-12-19T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b220ada3bd148c2c9a7ed0f",
+     "message": "programmé pour 2026-12-19T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Battle in the Cell: Gorilla",
    "valide_le": "2026-12-12T18:54:35.203033+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP128.mp4"
   },
   "EP129": {
+   "creneau": "2026-12-19T19:00:00+00:00",
    "creneau_prevu": "2026-12-19T19:00:00+00:00",
    "envoye_le": "2026-12-12T03:38:12.087766+00:00",
    "message_id": 595,
@@ -6083,7 +6101,19 @@
     "titre": "The Hero Who Stayed Behind",
     "youtube_description": "Real friends lift you up. Who lifted you?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b220adf11a78920f863bf93",
+     "message": "programmé pour 2026-12-19T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b220add3bd148c2c9a7edc6",
+     "message": "programmé pour 2026-12-19T19:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "The Hero Who Stayed Behind",
@@ -6185,9 +6215,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Was It Fair, Antelope?",
+   "valide_le": "2026-12-16T03:51:30.092393+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP132.mp4"
   },
   "EP133": {
@@ -6218,9 +6249,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Rivals at the Top: Lioness and Chicken",
+   "valide_le": "2026-12-16T03:51:29.854665+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP133.mp4"
   },
   "EP134": {
@@ -6250,9 +6282,10 @@
     "youtube_description": "Together is stronger. Tag someone who never leaves you behind.\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Escape That Needed Everyone",
+   "valide_le": "2026-12-16T03:51:29.585118+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP134.mp4"
   },
   "EP135": {
@@ -6282,13 +6315,150 @@
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "One Wall Too Many for Cow",
+   "valide_le": "2026-12-16T03:51:29.190664+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP135.mp4"
+  },
+  "EP136": {
+   "creneau_prevu": "2026-12-22T11:00:00+00:00",
+   "envoye_le": "2026-12-16T03:51:32.257219+00:00",
+   "message_id": 632,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP136",
+    "legende": "Only one door. Who would you bet on next time?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 13.41,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "ligne": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "question": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇"
+    },
+    "test": false,
+    "titre": "Bear Walks Out Alone",
+    "youtube_description": "Only one door. Who would you bet on next time?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Bear Walks Out Alone",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP136.mp4"
+  },
+  "EP137": {
+   "creneau_prevu": "2026-12-22T19:00:00+00:00",
+   "envoye_le": "2026-12-16T03:51:36.305274+00:00",
+   "message_id": 635,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP137",
+    "legende": "Have you ever come this close to something? Tell me below.\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 12.73,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "Snail: So Close to the Exit",
+    "youtube_description": "Have you ever come this close to something? Tell me below.\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Snail: So Close to the Exit",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP137.mp4"
+  },
+  "EP138": {
+   "creneau_prevu": "2026-12-23T11:00:00+00:00",
+   "envoye_le": "2026-12-16T03:51:40.273652+00:00",
+   "message_id": 638,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP138",
+    "legende": "Heroes don't always get to escape. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 11.9,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "The Owl Who Gave Everything",
+    "youtube_description": "Heroes don't always get to escape. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Owl Who Gave Everything",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP138.mp4"
+  },
+  "EP139": {
+   "creneau_prevu": "2026-12-23T19:00:00+00:00",
+   "envoye_le": "2026-12-16T03:51:43.442429+00:00",
+   "message_id": 641,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP139",
+    "legende": "Team cheetah or team dolphin?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "Cheetah Walled Dolphin In",
+    "youtube_description": "Team cheetah or team dolphin?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Cheetah Walled Dolphin In",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP139.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  611525912,
+  611525913,
+  611525914,
+  611525915
+ ]
 }
