@@ -3,6 +3,7 @@
   "abandon-EP043-tiktok": "2026-11-08T12:15:07.185374+00:00",
   "abandon-EP043-youtube": "2026-11-08T12:15:37.945731+00:00",
   "abandon-EP127-youtube": "2026-12-16T14:56:21.456739+00:00",
+  "abandon-EP129-youtube": "2026-12-16T22:29:53.406438+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -14,7 +15,8 @@
   "pub-EP043-tiktok": "2026-11-08T11:00:48.004945+00:00",
   "pub-EP043-youtube": "2026-11-08T11:00:58.518945+00:00",
   "pub-EP127-youtube": "2026-12-16T03:51:49.434151+00:00",
-  "pub-EP129-youtube": "2026-12-16T03:51:59.076682+00:00"
+  "pub-EP129-youtube": "2026-12-16T03:51:59.076682+00:00",
+  "pub-EP135-youtube": "2026-12-16T22:29:55.476583+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -4628,6 +4630,7 @@
     "titre": "The Closest Race Yet: Chicken vs Mouse",
     "youtube_description": "One escapes, one doesn't. Was it fair?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b11caed76c1b060068d0a20",
@@ -5830,7 +5833,7 @@
      "message": "programmé pour 2026-12-16T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Race Between Kangaroo and Frog",
    "valide_le": "2026-12-09T13:42:58.208118+00:00",
@@ -6080,6 +6083,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP128.mp4"
   },
   "EP129": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-19T19:00:00+00:00",
    "creneau_prevu": "2026-12-19T19:00:00+00:00",
    "envoye_le": "2026-12-12T03:38:12.087766+00:00",
@@ -6117,9 +6123,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "The Hero Who Stayed Behind",
    "valide_le": "2026-12-12T18:54:34.433242+00:00",
@@ -6308,6 +6314,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP134.mp4"
   },
   "EP135": {
+   "creneau": "2026-12-20T19:00:00+00:00",
    "creneau_prevu": "2026-12-20T19:00:00+00:00",
    "envoye_le": "2026-12-15T08:21:47.716229+00:00",
    "message_id": 626,
@@ -6333,7 +6340,19 @@
     "titre": "One Wall Too Many for Cow",
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2310e35124c03760e6a2ab",
+     "message": "programmé pour 2026-12-20T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2310e2b6be098f593a2890",
+     "message": "programmé pour 2026-12-20T19:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "One Wall Too Many for Cow",
