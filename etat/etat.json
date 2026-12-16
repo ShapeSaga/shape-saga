@@ -2,6 +2,7 @@
  "alertes": {
   "abandon-EP043-tiktok": "2026-11-08T12:15:07.185374+00:00",
   "abandon-EP043-youtube": "2026-11-08T12:15:37.945731+00:00",
+  "abandon-EP127-youtube": "2026-12-16T14:56:21.456739+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -18,7 +19,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 4,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4577,6 +4578,7 @@
     "titre": "Only One Left: Sheep and Rhino",
     "youtube_description": "Only one could leave. Do you forgive the sheep?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1064acd500e15f1367fd44",
@@ -5781,7 +5783,7 @@
      "message": "programmé pour 2026-12-16T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Fawn Carried Their Hope",
    "valide_le": "2026-12-09T13:42:58.879032+00:00",
@@ -5980,6 +5982,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP126.mp4"
   },
   "EP127": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-18T19:00:00+00:00",
    "creneau_prevu": "2026-12-18T19:00:00+00:00",
    "envoye_le": "2026-12-11T10:27:53.640519+00:00",
@@ -6018,9 +6023,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Zebra vs Pig: The Wall Duel",
    "valide_le": "2026-12-12T18:54:35.587108+00:00",
@@ -6112,7 +6117,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -6256,6 +6261,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP133.mp4"
   },
   "EP134": {
+   "creneau": "2026-12-20T11:00:00+00:00",
    "creneau_prevu": "2026-12-20T11:00:00+00:00",
    "envoye_le": "2026-12-15T08:21:43.360975+00:00",
    "message_id": 623,
@@ -6281,8 +6287,21 @@
     "titre": "The Escape That Needed Everyone",
     "youtube_description": "Together is stronger. Tag someone who never leaves you behind.\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b22a6ab417d64217e921f8a",
+     "message": "programmé pour 2026-12-20T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b22a6a6404cdfe9460b1310",
+     "message": "programmé pour 2026-12-20T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b22a6a7404cdfe9460b13cf",
+     "message": "programmé pour 2026-12-20T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "The Escape That Needed Everyone",
    "valide_le": "2026-12-16T03:51:29.585118+00:00",
@@ -6455,10 +6474,5 @@
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": [
-  611525912,
-  611525913,
-  611525914,
-  611525915
- ]
+ "relais_a_confirmer": []
 }
