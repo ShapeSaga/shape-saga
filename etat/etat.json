@@ -23,7 +23,7 @@
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 6,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5935,7 +5935,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Escape That Needed Everyone",
    "valide_le": "2026-12-12T18:54:36.954164+00:00",
@@ -6289,7 +6289,7 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -6422,9 +6422,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Bear Walks Out Alone",
+   "valide_le": "2026-12-17T23:27:13.116479+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP136.mp4"
   },
   "EP137": {
@@ -6455,9 +6456,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Snail: So Close to the Exit",
+   "valide_le": "2026-12-17T23:27:12.716756+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP137.mp4"
   },
   "EP138": {
@@ -6489,9 +6491,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Owl Who Gave Everything",
+   "valide_le": "2026-12-17T23:27:12.297904+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP138.mp4"
   },
   "EP139": {
@@ -6523,9 +6526,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Cheetah Walled Dolphin In",
+   "valide_le": "2026-12-17T23:27:11.884221+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP139.mp4"
   },
   "EP140": {
@@ -6556,9 +6560,10 @@
     "youtube_description": "The rhino is the hero we needed today. What name would you give it?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Don't Underestimate the Rhino",
+   "valide_le": "2026-12-17T23:27:11.470104+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP140.mp4"
   },
   "EP141": {
@@ -6589,13 +6594,86 @@
     "youtube_description": "The lion or the kangaroo? Who did you root for?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The Race Between Lion and Kangaroo",
+   "valide_le": "2026-12-17T23:27:10.692712+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP141.mp4"
+  },
+  "EP142": {
+   "creneau_prevu": "2026-12-25T11:00:00+00:00",
+   "envoye_le": "2026-12-17T23:27:16.793905+00:00",
+   "message_id": 669,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP142",
+    "legende": "Betrayal or survival? What would you do?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 11.98,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "The Betrayal at the Top",
+    "youtube_description": "Betrayal or survival? What would you do?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Betrayal at the Top",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP142.mp4"
+  },
+  "EP143": {
+   "creneau_prevu": "2026-12-25T19:00:00+00:00",
+   "envoye_le": "2026-12-17T23:27:21.897600+00:00",
+   "message_id": 672,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP143",
+    "legende": "Four friends, one exit, zero left behind. Your favorite moment?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 15.96,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "Four Friends, One Exit",
+    "youtube_description": "Four friends, one exit, zero left behind. Your favorite moment?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Four Friends, One Exit",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP143.mp4"
   }
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  611525916,
+  611525917,
+  611525918,
+  611525919,
+  611525920,
+  611525921
+ ]
 }
