@@ -4778,6 +4778,7 @@
     "titre": "Battle in the Cell: Hippo",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b11caf14f8d5e3a7ec17fc4",
@@ -5883,7 +5884,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Was It Fair, Cow?",
    "valide_le": "2026-12-12T18:54:37.439471+00:00",
@@ -6200,6 +6201,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP131.mp4"
   },
   "EP132": {
+   "creneau": "2026-12-21T11:00:00+00:00",
    "creneau_prevu": "2026-12-21T11:00:00+00:00",
    "envoye_le": "2026-12-13T23:29:24.428920+00:00",
    "message_id": 610,
@@ -6225,9 +6227,22 @@
     "titre": "Was It Fair, Antelope?",
     "youtube_description": "Team antelope or team kangaroo?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2401cc587a335829495b3f",
+     "message": "programmé pour 2026-12-21T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2401ca587a335829495b2c",
+     "message": "programmé pour 2026-12-21T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2401cb3cc45767922c2679",
+     "message": "programmé pour 2026-12-21T11:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Was It Fair, Antelope?",
    "valide_le": "2026-12-16T03:51:30.092393+00:00",
