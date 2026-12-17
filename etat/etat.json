@@ -6351,7 +6351,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -6489,6 +6489,72 @@
    "test": false,
    "titre": "Cheetah Walled Dolphin In",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP139.mp4"
+  },
+  "EP140": {
+   "creneau_prevu": "2026-12-24T11:00:00+00:00",
+   "envoye_le": "2026-12-17T02:46:01.704980+00:00",
+   "message_id": 654,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP140",
+    "legende": "The rhino is the hero we needed today. What name would you give it?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 11.31,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Be honest: what part made you watch till the end? 👇",
+     "ligne": "Be honest: what part made you watch till the end? 👇",
+     "question": "Be honest: what part made you watch till the end? 👇"
+    },
+    "test": false,
+    "titre": "Don't Underestimate the Rhino",
+    "youtube_description": "The rhino is the hero we needed today. What name would you give it?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Don't Underestimate the Rhino",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP140.mp4"
+  },
+  "EP141": {
+   "creneau_prevu": "2026-12-24T19:00:00+00:00",
+   "envoye_le": "2026-12-17T02:46:05.553120+00:00",
+   "message_id": 657,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP141",
+    "legende": "The lion or the kangaroo? Who did you root for?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 8.68,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "The Race Between Lion and Kangaroo",
+    "youtube_description": "The lion or the kangaroo? Who did you root for?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Race Between Lion and Kangaroo",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP141.mp4"
   }
  },
  "offset": 611525792,
