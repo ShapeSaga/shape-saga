@@ -6036,7 +6036,7 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Zebra vs Pig: The Wall Duel",
    "valide_le": "2026-12-12T18:54:35.587108+00:00",
@@ -6488,7 +6488,7 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -6698,6 +6698,71 @@
    "test": false,
    "titre": "Four Friends, One Exit",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP143.mp4"
+  },
+  "EP144": {
+   "creneau_prevu": "2026-12-26T11:00:00+00:00",
+   "envoye_le": "2026-12-18T23:23:47.776627+00:00",
+   "message_id": 680,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP144",
+    "legende": "One hippo, one chance, one exit. Did it deserve to win?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 8.95,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "ligne": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "question": "Give us the most evil level idea you can think of. We'll try to build it 😈"
+    },
+    "test": false,
+    "titre": "No One Believed in the Hippo",
+    "youtube_description": "One hippo, one chance, one exit. Did it deserve to win?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "No One Believed in the Hippo",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP144.mp4"
+  },
+  "EP145": {
+   "creneau_prevu": "2026-12-26T19:00:00+00:00",
+   "envoye_le": "2026-12-18T23:23:52.431463+00:00",
+   "message_id": 683,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP145",
+    "legende": "Who should play the rematch?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "Chicken vs Dog: The Wall Duel",
+    "youtube_description": "Who should play the rematch?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Chicken vs Dog: The Wall Duel",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP145.mp4"
   }
  },
  "offset": 611525792,
