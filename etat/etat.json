@@ -4877,6 +4877,7 @@
     "titre": "A Friend Lifted Cow Out",
     "youtube_description": "The owl gave everything. Who deserves a rematch?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b130dd9eeb274c85cfc72fa",
@@ -5983,7 +5984,7 @@
      "message": "programmé pour 2026-12-18T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Underdog Rabbit",
    "valide_le": "2026-12-12T18:54:36.506117+00:00",
@@ -6398,6 +6399,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP135.mp4"
   },
   "EP136": {
+   "creneau": "2026-12-22T11:00:00+00:00",
    "creneau_prevu": "2026-12-22T11:00:00+00:00",
    "envoye_le": "2026-12-16T03:51:32.257219+00:00",
    "message_id": 632,
@@ -6424,9 +6426,22 @@
     "titre": "Bear Walks Out Alone",
     "youtube_description": "Only one door. Who would you bet on next time?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b255028a03edf1240c0f32b",
+     "message": "programmé pour 2026-12-22T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b255026968b653692b14e4d",
+     "message": "programmé pour 2026-12-22T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b255027818e37f1e72938f8",
+     "message": "programmé pour 2026-12-22T11:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Bear Walks Out Alone",
    "valide_le": "2026-12-17T23:27:13.116479+00:00",
