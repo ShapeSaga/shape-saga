@@ -19,7 +19,8 @@
   "pub-EP127-youtube": "2026-12-16T03:51:49.434151+00:00",
   "pub-EP129-youtube": "2026-12-16T03:51:59.076682+00:00",
   "pub-EP133-youtube": "2026-12-17T19:57:19.784344+00:00",
-  "pub-EP135-youtube": "2026-12-16T22:29:55.476583+00:00"
+  "pub-EP135-youtube": "2026-12-16T22:29:55.476583+00:00",
+  "pub-EP137-youtube": "2026-12-18T19:55:55.734573+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -4925,6 +4926,7 @@
     "titre": "Trapped by the Dolphin",
     "youtube_description": "Best move of the game? Comment the moment.\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b130ddf1925655da3b6246a",
@@ -6448,6 +6450,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP136.mp4"
   },
   "EP137": {
+   "creneau": "2026-12-22T19:00:00+00:00",
    "creneau_prevu": "2026-12-22T19:00:00+00:00",
    "envoye_le": "2026-12-16T03:51:36.305274+00:00",
    "message_id": 635,
@@ -6473,8 +6476,20 @@
     "titre": "Snail: So Close to the Exit",
     "youtube_description": "Have you ever come this close to something? Tell me below.\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b258fcc582f23ac1b038522",
+     "message": "programmé pour 2026-12-22T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b258fca582f23ac1b03851d",
+     "message": "programmé pour 2026-12-22T19:00:00.000Z"
+    }
+   },
    "rappel": true,
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Snail: So Close to the Exit",
