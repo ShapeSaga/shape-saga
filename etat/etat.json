@@ -6,6 +6,7 @@
   "abandon-EP129-youtube": "2026-12-16T22:29:53.406438+00:00",
   "abandon-EP133-youtube": "2026-12-18T02:35:40.358479+00:00",
   "abandon-EP135-youtube": "2026-12-17T08:55:54.887433+00:00",
+  "abandon-EP137-youtube": "2026-12-19T02:26:09.850260+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -6450,6 +6451,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP136.mp4"
   },
   "EP137": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-22T19:00:00+00:00",
    "creneau_prevu": "2026-12-22T19:00:00+00:00",
    "envoye_le": "2026-12-16T03:51:36.305274+00:00",
@@ -6488,9 +6492,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Snail: So Close to the Exit",
    "valide_le": "2026-12-17T23:27:12.716756+00:00",
@@ -6662,6 +6666,7 @@
     "youtube_description": "Betrayal or survival? What would you do?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "The Betrayal at the Top",
@@ -6694,6 +6699,7 @@
     "youtube_description": "Four friends, one exit, zero left behind. Your favorite moment?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Four Friends, One Exit",
