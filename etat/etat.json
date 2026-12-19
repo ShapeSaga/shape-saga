@@ -21,7 +21,8 @@
   "pub-EP129-youtube": "2026-12-16T03:51:59.076682+00:00",
   "pub-EP133-youtube": "2026-12-17T19:57:19.784344+00:00",
   "pub-EP135-youtube": "2026-12-16T22:29:55.476583+00:00",
-  "pub-EP137-youtube": "2026-12-18T19:55:55.734573+00:00"
+  "pub-EP137-youtube": "2026-12-18T19:55:55.734573+00:00",
+  "pub-EP139-youtube": "2026-12-19T21:41:59.975237+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -5024,6 +5025,7 @@
     "titre": "Whale Beats Kangaroo by a Heartbeat",
     "youtube_description": "The whale or the kangaroo? Who did you root for?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b14ad8fb4760ec00e2de5ea",
@@ -6135,7 +6137,7 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Hero Who Stayed Behind",
    "valide_le": "2026-12-12T18:54:34.433242+00:00",
@@ -6551,6 +6553,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP138.mp4"
   },
   "EP139": {
+   "creneau": "2026-12-23T19:00:00+00:00",
    "creneau_prevu": "2026-12-23T19:00:00+00:00",
    "envoye_le": "2026-12-16T03:51:43.442429+00:00",
    "message_id": 641,
@@ -6577,8 +6580,20 @@
     "titre": "Cheetah Walled Dolphin In",
     "youtube_description": "Team cheetah or team dolphin?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b26fa28544619e160c32525",
+     "message": "programmé pour 2026-12-23T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b26fa268853afb10beb5c6c",
+     "message": "programmé pour 2026-12-23T19:00:00.000Z"
+    }
+   },
    "rappel": true,
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Cheetah Walled Dolphin In",
