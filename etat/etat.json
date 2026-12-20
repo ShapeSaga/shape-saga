@@ -23,7 +23,8 @@
   "pub-EP133-youtube": "2026-12-17T19:57:19.784344+00:00",
   "pub-EP135-youtube": "2026-12-16T22:29:55.476583+00:00",
   "pub-EP137-youtube": "2026-12-18T19:55:55.734573+00:00",
-  "pub-EP139-youtube": "2026-12-19T21:41:59.975237+00:00"
+  "pub-EP139-youtube": "2026-12-19T21:41:59.975237+00:00",
+  "pub-EP141-youtube": "2026-12-20T19:38:43.135378+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -5124,6 +5125,7 @@
     "titre": "United at the Top",
     "youtube_description": "Teamwork wins. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b15ee1ce73672f5f7cd92b7",
@@ -6654,6 +6656,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP140.mp4"
   },
   "EP141": {
+   "creneau": "2026-12-24T19:00:00+00:00",
    "creneau_prevu": "2026-12-24T19:00:00+00:00",
    "envoye_le": "2026-12-17T02:46:05.553120+00:00",
    "message_id": 657,
@@ -6680,7 +6683,19 @@
     "titre": "The Race Between Lion and Kangaroo",
     "youtube_description": "The lion or the kangaroo? Who did you root for?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b282ec3544619e160329c49",
+     "message": "programmé pour 2026-12-24T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b282ec10a2e7b2b42906cb9",
+     "message": "programmé pour 2026-12-24T19:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "The Race Between Lion and Kangaroo",
