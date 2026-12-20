@@ -6402,7 +6402,7 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "One Wall Too Many for Cow",
    "valide_le": "2026-12-16T03:51:29.190664+00:00",
@@ -6694,7 +6694,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
