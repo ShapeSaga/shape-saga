@@ -7,6 +7,7 @@
   "abandon-EP133-youtube": "2026-12-18T02:35:40.358479+00:00",
   "abandon-EP135-youtube": "2026-12-17T08:55:54.887433+00:00",
   "abandon-EP137-youtube": "2026-12-19T02:26:09.850260+00:00",
+  "abandon-EP139-youtube": "2026-12-20T04:52:15.250522+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -6553,6 +6554,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP138.mp4"
   },
   "EP139": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-23T19:00:00+00:00",
    "creneau_prevu": "2026-12-23T19:00:00+00:00",
    "envoye_le": "2026-12-16T03:51:43.442429+00:00",
@@ -6592,9 +6596,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Cheetah Walled Dolphin In",
    "valide_le": "2026-12-17T23:27:11.884221+00:00",
@@ -6866,6 +6870,71 @@
    "test": false,
    "titre": "Giraffe Saved Zebra",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP147.mp4"
+  },
+  "EP148": {
+   "creneau_prevu": "2026-12-27T11:00:00+00:00",
+   "envoye_le": "2026-12-20T04:52:07.587330+00:00",
+   "message_id": 702,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP148",
+    "legende": "So close! What would you have done differently?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 8.9,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "The Climb That Almost Worked",
+    "youtube_description": "So close! What would you have done differently?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Climb That Almost Worked",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP148.mp4"
+  },
+  "EP149": {
+   "creneau_prevu": "2026-12-27T19:00:00+00:00",
+   "envoye_le": "2026-12-20T04:52:11.828321+00:00",
+   "message_id": 705,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP149",
+    "legende": "Would you have placed that wall? Tell me below.\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "ligne": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "question": "Give us the most evil level idea you can think of. We'll try to build it 😈"
+    },
+    "test": false,
+    "titre": "Fawn Walled Cheetah In",
+    "youtube_description": "Would you have placed that wall? Tell me below.\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Fawn Walled Cheetah In",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP149.mp4"
   }
  },
  "offset": 611525792,
