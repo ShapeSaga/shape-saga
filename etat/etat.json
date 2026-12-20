@@ -6592,7 +6592,7 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -6697,7 +6697,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "The Betrayal at the Top",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP142.mp4"
@@ -6730,7 +6730,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Four Friends, One Exit",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP143.mp4"
@@ -6762,6 +6762,7 @@
     "youtube_description": "One hippo, one chance, one exit. Did it deserve to win?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "No One Believed in the Hippo",
@@ -6795,10 +6796,76 @@
     "youtube_description": "Who should play the rematch?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Chicken vs Dog: The Wall Duel",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP145.mp4"
+  },
+  "EP146": {
+   "creneau_prevu": "2026-12-25T11:00:00+00:00",
+   "envoye_le": "2026-12-20T00:13:15.548986+00:00",
+   "message_id": 695,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP146",
+    "legende": "Only one door. Who would you bet on next time?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 14.95,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "ligne": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "question": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇"
+    },
+    "test": false,
+    "titre": "The Prison Fight: Wolf Wins",
+    "youtube_description": "Only one door. Who would you bet on next time?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Prison Fight: Wolf Wins",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP146.mp4"
+  },
+  "EP147": {
+   "creneau_prevu": "2026-12-25T19:00:00+00:00",
+   "envoye_le": "2026-12-20T00:23:33.959288+00:00",
+   "message_id": 698,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP147",
+    "legende": "Would you have done the same for a friend?\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 8.82,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Name this shape gang. Funniest name gets pinned 😂",
+     "ligne": "Name this shape gang. Funniest name gets pinned 😂",
+     "question": "Name this shape gang. Funniest name gets pinned 😂"
+    },
+    "test": false,
+    "titre": "Giraffe Saved Zebra",
+    "youtube_description": "Would you have done the same for a friend?\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Giraffe Saved Zebra",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP147.mp4"
   }
  },
  "offset": 611525792,
