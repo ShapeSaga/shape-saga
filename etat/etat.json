@@ -5075,6 +5075,7 @@
     "titre": "Was It Fair, Mouse?",
     "youtube_description": "Was the mouse a villain or just scared?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1595250b3f568c37bfa6ee",
@@ -6350,7 +6351,7 @@
      "message": "programmé pour 2026-12-20T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Escape That Needed Everyone",
    "valide_le": "2026-12-16T03:51:29.585118+00:00",
@@ -6605,6 +6606,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP139.mp4"
   },
   "EP140": {
+   "creneau": "2026-12-24T11:00:00+00:00",
    "creneau_prevu": "2026-12-24T11:00:00+00:00",
    "envoye_le": "2026-12-17T02:46:01.704980+00:00",
    "message_id": 654,
@@ -6631,8 +6633,21 @@
     "titre": "Don't Underestimate the Rhino",
     "youtube_description": "The rhino is the hero we needed today. What name would you give it?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b27f8d0c7a6e541bd472290",
+     "message": "programmé pour 2026-12-24T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b27f8ceba690c34a157708c",
+     "message": "programmé pour 2026-12-24T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b27f8cf1ade8fa540a5f321",
+     "message": "programmé pour 2026-12-24T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Don't Underestimate the Rhino",
    "valide_le": "2026-12-17T23:27:11.470104+00:00",
