@@ -6935,6 +6935,7 @@
     "youtube_description": "So close! What would you have done differently?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "The Climb That Almost Worked",
@@ -6967,6 +6968,7 @@
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Fawn Walled Cheetah In",
@@ -7035,6 +7037,71 @@
    "test": false,
    "titre": "The Race Between Mouse and Dolphin",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP151.mp4"
+  },
+  "EP152": {
+   "creneau_prevu": "2026-12-28T11:00:00+00:00",
+   "envoye_le": "2026-12-21T07:54:27.931579+00:00",
+   "message_id": 726,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP152",
+    "legende": "Four friends, one exit, zero left behind. Your favorite moment?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 12.69,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "ligne": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "question": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇"
+    },
+    "test": false,
+    "titre": "Together: Panda and Friends Escape",
+    "youtube_description": "Four friends, one exit, zero left behind. Your favorite moment?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Together: Panda and Friends Escape",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP152.mp4"
+  },
+  "EP153": {
+   "creneau_prevu": "2026-12-28T19:00:00+00:00",
+   "envoye_le": "2026-12-21T07:54:32.511268+00:00",
+   "message_id": 729,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP153",
+    "legende": "Who should play the rematch?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which shape would you trust with your life? Defend your pick 👇",
+     "ligne": "Which shape would you trust with your life? Defend your pick 👇",
+     "question": "Which shape would you trust with your life? Defend your pick 👇"
+    },
+    "test": false,
+    "titre": "One Wall Too Many for Koala",
+    "youtube_description": "Who should play the rematch?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "One Wall Too Many for Koala",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP153.mp4"
   }
  },
  "offset": 611525792,
