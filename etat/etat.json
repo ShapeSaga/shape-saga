@@ -8,6 +8,7 @@
   "abandon-EP135-youtube": "2026-12-17T08:55:54.887433+00:00",
   "abandon-EP137-youtube": "2026-12-19T02:26:09.850260+00:00",
   "abandon-EP139-youtube": "2026-12-20T04:52:15.250522+00:00",
+  "abandon-EP141-youtube": "2026-12-21T01:40:27.501332+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -6656,6 +6657,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP140.mp4"
   },
   "EP141": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-24T19:00:00+00:00",
    "creneau_prevu": "2026-12-24T19:00:00+00:00",
    "envoye_le": "2026-12-17T02:46:05.553120+00:00",
@@ -6694,9 +6698,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "The Race Between Lion and Kangaroo",
    "valide_le": "2026-12-17T23:27:10.692712+00:00",
@@ -6797,7 +6801,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "No One Believed in the Hippo",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP144.mp4"
@@ -6831,7 +6835,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Chicken vs Dog: The Wall Duel",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP145.mp4"
@@ -6864,6 +6868,7 @@
     "youtube_description": "Only one door. Who would you bet on next time?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "The Prison Fight: Wolf Wins",
@@ -6896,6 +6901,7 @@
     "youtube_description": "Would you have done the same for a friend?\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Giraffe Saved Zebra",
@@ -6965,6 +6971,70 @@
    "test": false,
    "titre": "Fawn Walled Cheetah In",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP149.mp4"
+  },
+  "EP150": {
+   "creneau_prevu": "2026-12-26T11:00:00+00:00",
+   "envoye_le": "2026-12-21T01:40:20.468266+00:00",
+   "message_id": 715,
+   "meta": {
+    "hashtags": [
+     "#gaming",
+     "#indiegame",
+     "#race",
+     "#whowillwin",
+     "#shapes",
+     "#survival"
+    ],
+    "id": "EP150",
+    "legende": "Betrayal or survival? What would you do?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 6.66,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Be honest: what part made you watch till the end? 👇",
+     "ligne": "Be honest: what part made you watch till the end? 👇",
+     "question": "Be honest: what part made you watch till the end? 👇"
+    },
+    "test": false,
+    "titre": "The Betrayal at the Top",
+    "youtube_description": "Betrayal or survival? What would you do?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Betrayal at the Top",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP150.mp4"
+  },
+  "EP151": {
+   "creneau_prevu": "2026-12-26T19:00:00+00:00",
+   "envoye_le": "2026-12-21T01:40:24.468048+00:00",
+   "message_id": 718,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP151",
+    "legende": "The mouse or the dolphin? Who did you root for?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 10.98,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "ligne": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "question": "Give us the most evil level idea you can think of. We'll try to build it 😈"
+    },
+    "test": false,
+    "titre": "The Race Between Mouse and Dolphin",
+    "youtube_description": "The mouse or the dolphin? Who did you root for?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Race Between Mouse and Dolphin",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP151.mp4"
   }
  },
  "offset": 611525792,
