@@ -5410,6 +5410,7 @@
     "titre": "Was It Fair, Tiger?",
     "youtube_description": "Betrayal or survival? What would you do?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b16d599c3f06892294c9c13",
@@ -6257,7 +6258,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Was It Fair, Antelope?",
    "valide_le": "2026-12-16T03:51:30.092393+00:00",
