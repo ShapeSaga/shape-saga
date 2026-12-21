@@ -5458,6 +5458,7 @@
     "titre": "Jaguar Beats Fox by a Heartbeat",
     "youtube_description": "The jaguar or the fox? Who did you root for?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b178ae0b0e92e6cb1c2f892",
@@ -6308,7 +6309,7 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Rivals at the Top: Lioness and Chicken",
    "valide_le": "2026-12-16T03:51:29.854665+00:00",
@@ -7103,6 +7104,72 @@
    "test": false,
    "titre": "One Wall Too Many for Koala",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP153.mp4"
+  },
+  "EP154": {
+   "creneau_prevu": "2026-12-29T11:00:00+00:00",
+   "envoye_le": "2026-12-21T23:49:59.960471+00:00",
+   "message_id": 733,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP154",
+    "legende": "Last one standing! Would you survive the prison?\n\nName this shape gang. Funniest name gets pinned 😂\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 9.65,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Name this shape gang. Funniest name gets pinned 😂",
+     "ligne": "Name this shape gang. Funniest name gets pinned 😂",
+     "question": "Name this shape gang. Funniest name gets pinned 😂"
+    },
+    "test": false,
+    "titre": "The Door Opens for Shark",
+    "youtube_description": "Last one standing! Would you survive the prison?\n\nName this shape gang. Funniest name gets pinned 😂\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Door Opens for Shark",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP154.mp4"
+  },
+  "EP155": {
+   "creneau_prevu": "2026-12-29T19:00:00+00:00",
+   "envoye_le": "2026-12-21T23:50:04.721955+00:00",
+   "message_id": 736,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP155",
+    "legende": "Have you ever come this close to something? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 13.93,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "ligne": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "question": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇"
+    },
+    "test": false,
+    "titre": "So Close, Jaguar... So Close",
+    "youtube_description": "Have you ever come this close to something? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "So Close, Jaguar... So Close",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP155.mp4"
   }
  },
  "offset": 611525792,
