@@ -5600,6 +5600,7 @@
     "titre": "Battle in the Cell: Shark",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b195aec29fbb06b66590549",
@@ -6938,7 +6939,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "The Climb That Almost Worked",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP148.mp4"
@@ -6971,7 +6972,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Fawn Walled Cheetah In",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP149.mp4"
@@ -7070,6 +7071,7 @@
     "youtube_description": "Four friends, one exit, zero left behind. Your favorite moment?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Together: Panda and Friends Escape",
@@ -7102,6 +7104,7 @@
     "youtube_description": "Who should play the rematch?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "One Wall Too Many for Koala",
@@ -7172,6 +7175,71 @@
    "test": false,
    "titre": "So Close, Jaguar... So Close",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP155.mp4"
+  },
+  "EP156": {
+   "creneau_prevu": "2026-12-25T11:00:00+00:00",
+   "envoye_le": "2026-12-22T11:58:27.259410+00:00",
+   "message_id": 744,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP156",
+    "legende": "Real friends lift you up. Who lifted you?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 10.95,
+    "sondage": {
+     "choix": [],
+     "commentaire": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "ligne": "If you could design a new shape, what would it look like and what would it do? 👇",
+     "question": "If you could design a new shape, what would it look like and what would it do? 👇"
+    },
+    "test": false,
+    "titre": "The Hero Who Stayed Behind",
+    "youtube_description": "Real friends lift you up. Who lifted you?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Hero Who Stayed Behind",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP156.mp4"
+  },
+  "EP157": {
+   "creneau_prevu": "2026-12-25T19:00:00+00:00",
+   "envoye_le": "2026-12-22T11:58:31.194191+00:00",
+   "message_id": 747,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#physics",
+     "#simulation",
+     "#marblerace",
+     "#oddlysatisfying"
+    ],
+    "id": "EP157",
+    "legende": "Who should play the rematch?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "ligne": "Give us the most evil level idea you can think of. We'll try to build it 😈",
+     "question": "Give us the most evil level idea you can think of. We'll try to build it 😈"
+    },
+    "test": false,
+    "titre": "Crocodile Walled Chicken In",
+    "youtube_description": "Who should play the rematch?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Crocodile Walled Chicken In",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP157.mp4"
   }
  },
  "offset": 611525792,
