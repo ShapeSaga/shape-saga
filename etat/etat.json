@@ -6871,7 +6871,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "The Prison Fight: Wolf Wins",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP146.mp4"
@@ -6904,7 +6904,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Giraffe Saved Zebra",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP147.mp4"
@@ -7003,6 +7003,7 @@
     "youtube_description": "Betrayal or survival? What would you do?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "The Betrayal at the Top",
@@ -7035,6 +7036,7 @@
     "youtube_description": "The mouse or the dolphin? Who did you root for?\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "The Race Between Mouse and Dolphin",
