@@ -6455,7 +6455,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Bear Walks Out Alone",
    "valide_le": "2026-12-17T23:27:13.116479+00:00",
@@ -7240,6 +7240,72 @@
    "test": false,
    "titre": "Crocodile Walled Chicken In",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP157.mp4"
+  },
+  "EP158": {
+   "creneau_prevu": "2026-12-27T11:00:00+00:00",
+   "envoye_le": "2026-12-22T18:49:48.164145+00:00",
+   "message_id": 751,
+   "meta": {
+    "hashtags": [
+     "#motivation",
+     "#courage",
+     "#friends",
+     "#animals",
+     "#cute",
+     "#inspiration",
+     "#fyp"
+    ],
+    "id": "EP158",
+    "legende": "The rising water never scared the fawn. What scares you the most in this game?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.",
+    "miniature_s": 6.22,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "ligne": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇",
+     "question": "Which color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇"
+    },
+    "test": false,
+    "titre": "The Fawn Who Fell Last",
+    "youtube_description": "The rising water never scared the fawn. What scares you the most in this game?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "The Fawn Who Fell Last",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP158.mp4"
+  },
+  "EP159": {
+   "creneau_prevu": "2026-12-27T19:00:00+00:00",
+   "envoye_le": "2026-12-22T18:50:46.340860+00:00",
+   "message_id": 754,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP159",
+    "legende": "Half a second decided it. Who do you think wins the rematch?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 11.42,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "ligne": "What should the shapes face next? Best idea in the comments gets made 👇",
+     "question": "What should the shapes face next? Best idea in the comments gets made 👇"
+    },
+    "test": false,
+    "titre": "Rivals at the Top: Frog and Fox",
+    "youtube_description": "Half a second decided it. Who do you think wins the rematch?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Rivals at the Top: Frog and Fox",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP159.mp4"
   }
  },
  "offset": 611525792,
