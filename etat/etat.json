@@ -29,7 +29,8 @@
   "pub-EP139-youtube": "2026-12-19T21:41:59.975237+00:00",
   "pub-EP141-youtube": "2026-12-20T19:38:43.135378+00:00",
   "pub-EP151-youtube": "2026-12-22T23:38:55.125221+00:00",
-  "pub-EP157-youtube": "2026-12-22T23:39:01.136909+00:00"
+  "pub-EP157-youtube": "2026-12-22T23:39:01.136909+00:00",
+  "pub-EP159-youtube": "2026-12-23T22:16:11.800998+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -5367,6 +5368,7 @@
     "titre": "Lioness vs Snail: The Wall Duel",
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1a2dc0daef79825d7b28ae",
@@ -6613,7 +6615,7 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Cheetah Walled Dolphin In",
    "valide_le": "2026-12-17T23:27:11.884221+00:00",
@@ -7366,6 +7368,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP158.mp4"
   },
   "EP159": {
+   "creneau": "2026-12-27T19:00:00+00:00",
    "creneau_prevu": "2026-12-27T19:00:00+00:00",
    "envoye_le": "2026-12-22T18:50:46.340860+00:00",
    "message_id": 754,
@@ -7392,7 +7395,19 @@
     "titre": "Rivals at the Top: Frog and Fox",
     "youtube_description": "Half a second decided it. Who do you think wins the rematch?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2c482c3bd26f9f1300666a",
+     "message": "programmé pour 2026-12-27T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2c482a3503cc1080cf5d97",
+     "message": "programmé pour 2026-12-27T19:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Rivals at the Top: Frog and Fox",
