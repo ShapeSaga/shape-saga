@@ -9,6 +9,8 @@
   "abandon-EP137-youtube": "2026-12-19T02:26:09.850260+00:00",
   "abandon-EP139-youtube": "2026-12-20T04:52:15.250522+00:00",
   "abandon-EP141-youtube": "2026-12-21T01:40:27.501332+00:00",
+  "abandon-EP151-youtube": "2026-12-23T10:53:25.862524+00:00",
+  "abandon-EP157-youtube": "2026-12-23T10:53:27.248405+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -6180,6 +6182,7 @@
     "titre": "Crocodile: So Close to the Exit",
     "youtube_description": "Have you ever come this close to something? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -6214,6 +6217,7 @@
     "titre": "Fawn Walled Cat In",
     "youtube_description": "Who should play the rematch?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -7029,6 +7033,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP150.mp4"
   },
   "EP151": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-26T19:00:00+00:00",
    "creneau_prevu": "2026-12-26T19:00:00+00:00",
    "envoye_le": "2026-12-21T01:40:24.468048+00:00",
@@ -7067,9 +7074,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "The Race Between Mouse and Dolphin",
    "valide_le": "2026-12-22T23:38:37.803055+00:00",
@@ -7261,6 +7268,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP156.mp4"
   },
   "EP157": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-25T19:00:00+00:00",
    "creneau_prevu": "2026-12-25T19:00:00+00:00",
    "envoye_le": "2026-12-22T11:58:31.194191+00:00",
@@ -7298,9 +7308,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Crocodile Walled Chicken In",
    "valide_le": "2026-12-22T23:38:39.239364+00:00",
