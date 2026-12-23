@@ -5317,6 +5317,7 @@
     "titre": "The Dog Who Almost Made It",
     "youtube_description": "The dog gave everything. Would you have made it?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b195ae81786b06abd68fcb7",
@@ -6561,7 +6562,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Owl Who Gave Everything",
    "valide_le": "2026-12-17T23:27:12.297904+00:00",
@@ -7317,6 +7318,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP157.mp4"
   },
   "EP158": {
+   "creneau": "2026-12-27T11:00:00+00:00",
    "creneau_prevu": "2026-12-27T11:00:00+00:00",
    "envoye_le": "2026-12-22T18:49:48.164145+00:00",
    "message_id": 751,
@@ -7343,8 +7345,21 @@
     "titre": "The Fawn Who Fell Last",
     "youtube_description": "The rising water never scared the fawn. What scares you the most in this game?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b2c083a45634be0ca296e50",
+     "message": "programmé pour 2026-12-27T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2c08384b424460a1db97c6",
+     "message": "programmé pour 2026-12-27T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2c08394ab4fd1fef320caf",
+     "message": "programmé pour 2026-12-27T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "The Fawn Who Fell Last",
    "valide_le": "2026-12-22T23:38:39.513121+00:00",
