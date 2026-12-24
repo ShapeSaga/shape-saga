@@ -30,6 +30,7 @@
   "pub-EP139-youtube": "2026-12-19T21:41:59.975237+00:00",
   "pub-EP141-youtube": "2026-12-20T19:38:43.135378+00:00",
   "pub-EP151-youtube": "2026-12-22T23:38:55.125221+00:00",
+  "pub-EP153-youtube": "2026-12-24T21:38:03.736488+00:00",
   "pub-EP157-youtube": "2026-12-22T23:39:01.136909+00:00",
   "pub-EP159-youtube": "2026-12-23T22:16:11.800998+00:00"
  },
@@ -5562,6 +5563,7 @@
     "titre": "One Wall Too Many for Gorilla",
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1b094e299f10b829ebee1a",
@@ -6715,7 +6717,7 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Race Between Lion and Kangaroo",
    "valide_le": "2026-12-17T23:27:10.692712+00:00",
@@ -7137,6 +7139,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP152.mp4"
   },
   "EP153": {
+   "creneau": "2026-12-28T19:00:00+00:00",
    "creneau_prevu": "2026-12-28T19:00:00+00:00",
    "envoye_le": "2026-12-21T07:54:32.511268+00:00",
    "message_id": 729,
@@ -7162,8 +7165,20 @@
     "titre": "One Wall Too Many for Koala",
     "youtube_description": "Who should play the rematch?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2d90bc9b795f9a8dc9159b",
+     "message": "programmé pour 2026-12-28T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2d90b9bc1a406ff0c5d27d",
+     "message": "programmé pour 2026-12-28T19:00:00.000Z"
+    }
+   },
    "rappel": true,
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "One Wall Too Many for Koala",
