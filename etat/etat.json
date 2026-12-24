@@ -7406,7 +7406,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -7481,6 +7481,74 @@
    "titre": "Together: Snail and Friends Escape",
    "valide_le": "2026-12-22T23:38:47.816133+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP161.mp4"
+  },
+  "EP162": {
+   "creneau_prevu": "2026-12-31T11:00:00+00:00",
+   "envoye_le": "2026-12-24T02:50:25.504092+00:00",
+   "message_id": 775,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP162",
+    "legende": "Was the rabbit lucky or just brave? Drop your answer below!\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.",
+    "miniature_s": 8.35,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "ligne": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇",
+     "question": "What should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇"
+    },
+    "test": false,
+    "titre": "The Rabbit Remembered Its Friends",
+    "youtube_description": "Was the rabbit lucky or just brave? Drop your answer below!\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "The Rabbit Remembered Its Friends",
+   "valide_le": "2026-12-24T02:50:25.504134+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP162.mp4"
+  },
+  "EP163": {
+   "creneau_prevu": "2026-12-31T19:00:00+00:00",
+   "envoye_le": "2026-12-24T02:54:16.034744+00:00",
+   "message_id": 778,
+   "meta": {
+    "hashtags": [
+     "#animation",
+     "#manga",
+     "#storytime",
+     "#emotional",
+     "#hero",
+     "#neverGiveUp",
+     "#friendship"
+    ],
+    "id": "EP163",
+    "legende": "Who should play the rematch?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.",
+    "miniature_s": 1.0,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which shape would you trust with your life? Defend your pick 👇",
+     "ligne": "Which shape would you trust with your life? Defend your pick 👇",
+     "question": "Which shape would you trust with your life? Defend your pick 👇"
+    },
+    "test": false,
+    "titre": "Shark and Panda: Who Gets Through?",
+    "youtube_description": "Who should play the rematch?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "Shark and Panda: Who Gets Through?",
+   "valide_le": "2026-12-24T02:54:16.034777+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP163.mp4"
   }
  },
  "offset": 611525792,
