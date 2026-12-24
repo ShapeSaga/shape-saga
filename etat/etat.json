@@ -5514,6 +5514,7 @@
     "titre": "Nobody Left Behind",
     "youtube_description": "Who carried who here? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1b094b299f10b829ebee13",
@@ -6664,7 +6665,7 @@
      "message": "programmé pour 2026-12-24T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Don't Underestimate the Rhino",
    "valide_le": "2026-12-17T23:27:11.470104+00:00",
@@ -7087,6 +7088,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP151.mp4"
   },
   "EP152": {
+   "creneau": "2026-12-28T11:00:00+00:00",
    "creneau_prevu": "2026-12-28T11:00:00+00:00",
    "envoye_le": "2026-12-21T07:54:27.931579+00:00",
    "message_id": 726,
@@ -7113,9 +7115,22 @@
     "titre": "Together: Panda and Friends Escape",
     "youtube_description": "Four friends, one exit, zero left behind. Your favorite moment?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2d4c0d61e424a9f8a519b6",
+     "message": "programmé pour 2026-12-28T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2d4c0b780f48bf2a6e328a",
+     "message": "programmé pour 2026-12-28T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2d4c0bbc1a406ff0ada75c",
+     "message": "programmé pour 2026-12-28T11:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Together: Panda and Friends Escape",
    "valide_le": "2026-12-22T23:38:38.006525+00:00",
