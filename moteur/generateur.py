@@ -135,7 +135,51 @@ def hash_nom(s):
     return sum((i + 1) * ord(ch) for i, ch in enumerate(s)) % 997
 
 
+def reglage_billes():
+    """config.yaml -> fabrique.billes_depuis / billes_part. Illisible ou absent = mode billes éteint."""
+    try:
+        import yaml
+        with open(os.path.join(ICI, "..", "config.yaml"), encoding="utf-8") as f:
+            fab = (yaml.safe_load(f) or {}).get("fabrique") or {}
+        return int(fab.get("billes_depuis") or 0), float(fab.get("billes_part", 1.0))
+    except Exception:  # noqa: BLE001
+        return 0, 0.0
+
+
+def est_billes(numero, depuis, part):
+    """Le numéro est-il une vidéo « Will it overflow? » ? Réparti régulièrement (part 0.5 = une sur deux)."""
+    if not depuis or numero < depuis:
+        return False
+    return int((numero - depuis + 1) * part + 1e-9) > int((numero - depuis) * part + 1e-9)
+
+
+def idee_du_numero(numero, depuis, part):
+    """Les 30 idées loufoques (idees.py) passent toutes avant d'en revoir une ; « Will it overflow? » revient toutes les 6 vidéos."""
+    import idees
+    # les plus fortes d'abord (compréhensibles en 1 s, drôles, une seule question) ; les plus faibles en fin de tour
+    cles = ("chat_verres vache_ballons glouton pont toilettes trou_noir piano oeuf popcorn bombe pingouins gelee soda foreuse portail tornade "
+            "zombies boulet peinture poissons roues hydre dominos glacon boule_neige machine_a_laver pendules gravite_folle pieges trop_gros").split()
+    assert set(cles) == set(idees.IDEES)
+    ordre = []
+    for i, c in enumerate(cles):
+        if i % 5 == 0:
+            ordre.append("debordement")
+        ordre.append(c)
+    return ordre[int((numero - depuis) * part + 1e-9) % len(ordre)]
+
+
 def generer(numero, sortie):
+    depuis, part = reglage_billes()
+    if est_billes(numero, depuis, part):
+        import billes
+        import bizarre
+        cle = idee_du_numero(numero, depuis, part)
+        if cle != "debordement":
+            try:
+                return bizarre.generer(numero, sortie, cle)
+            except Exception as exc:  # noqa: BLE001
+                print("Idée", cle, "ratée, vidéo de billes à la place :", exc, file=sys.stderr)
+        return billes.generer(numero, sortie)
     rnd = random.Random(numero * 7919 + 13)
     scen = ORDRE[numero % len(ORDRE)]
     if scen == "murs":

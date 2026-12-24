@@ -5,6 +5,9 @@ fabrique:
   # true = PHASE DE TEST : chaque vidéo arrive sur Telegram avec « TEST » ; un ✅ crée seulement des BROUILLONS dans Buffer
   # (rien n'est publié). Passer à false quand Chahine valide le rendu.
   mode_test: false
+  # Vidéos loufoques : 30 idées (moteur/idees.py) + « Will it overflow? » toutes les 6 vidéos. Rotation complète avant répétition.
+  billes_depuis: 164               # premier numéro concerné ; 0 = éteint (accord de Chahine le 25/12)
+  billes_part: 1.0                 # 1.0 = toutes. PAS 0.5 : elles tomberaient toujours à 20 h, créneau refusé par YouTube (1 Short par jour)
 
 identite:
   nom_compte: "Shape Saga"

@@ -101,3 +101,14 @@ des obstacles animés, une musique plus puissante, des histoires variées (priso
   clés dérivées du jeton Telegram (aucun nouveau secret à part Cloudflare).
 - ❌ et 🔁 libèrent le créneau : une nouvelle vidéo + miniature est fabriquée et envoyée au passage suivant.
 - Réel 27/10 00:36 : le robot corrigé a reçu le ✅ d'EP008 et envoyé EP009–EP012 (semaine). 17 tests OK. Réceptionniste NON encore installé.
+
+## 2026-12-24 — Mode « Will it overflow? » (style validé par Chahine)
+- `moteur/billes.py` : 5 verres, ×2 ou ×3, 3 fins réelles (déborde / tient / déborde de quelques billes), 4 palettes, son calé sur les chocs.
+- ÉTEINT par défaut : `fabrique.billes_depuis: 0` dans config.yaml ; `billes_part` = part des vidéos (1.0 = toutes). EP160–163 déjà validés en manga → mettre 164 ou plus.
+- Vérifié sur PC : 30 combinaisons sur 30 trouvent une partie, 5 vidéos rendues, passage par generateur.py, 28 tests OK. NON vérifié : fabrication sur GitHub (environ 1 min par vidéo sur PC, plus lent là-bas).
+
+## 2026-12-25 — 30 idées loufoques (demande de Chahine)
+- `moteur/idees.py` = les 30 scènes (une fonction par idée + table IDEES : textes, titres, questions) ; `moteur/bizarre.py` = moteur commun (physique, dessin, son).
+- Même interrupteur que les billes (`billes_depuis` / `billes_part`). Rotation : les 30 passent avant d'en revoir une ; débordement toutes les 6 vidéos ; idée ratée = vidéo de billes à la place.
+- Refaire une idée : `py -3.14 moteur/bizarre.py NUMERO DOSSIER cle` (cle = nom dans IDEES). Le résultat vient de la simulation (graine).
+- Vérifié sur PC : 30 vidéos complètes de 10 à 26 s, son vers -14 à -16 LUFS, tests OK. NON vérifié : fabrication sur GitHub.
