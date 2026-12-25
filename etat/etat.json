@@ -32,6 +32,7 @@
   "pub-EP141-youtube": "2026-12-20T19:38:43.135378+00:00",
   "pub-EP151-youtube": "2026-12-22T23:38:55.125221+00:00",
   "pub-EP153-youtube": "2026-12-24T21:38:03.736488+00:00",
+  "pub-EP155-youtube": "2026-12-25T20:56:02.064662+00:00",
   "pub-EP157-youtube": "2026-12-22T23:39:01.136909+00:00",
   "pub-EP159-youtube": "2026-12-23T22:16:11.800998+00:00"
  },
@@ -5759,6 +5760,7 @@
     "titre": "Crocodile Walled Lion In",
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nName this shape gang. Funniest name gets pinned 😂\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1cc1aaeb81417f37e97c44",
@@ -7239,6 +7241,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP154.mp4"
   },
   "EP155": {
+   "creneau": "2026-12-29T19:00:00+00:00",
    "creneau_prevu": "2026-12-29T19:00:00+00:00",
    "envoye_le": "2026-12-21T23:50:04.721955+00:00",
    "message_id": 736,
@@ -7265,7 +7268,19 @@
     "titre": "So Close, Jaguar... So Close",
     "youtube_description": "Have you ever come this close to something? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2ed8629150bd720a65dae5",
+     "message": "programmé pour 2026-12-29T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ed8601190b2fe84bdca3c",
+     "message": "programmé pour 2026-12-29T19:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "So Close, Jaguar... So Close",
