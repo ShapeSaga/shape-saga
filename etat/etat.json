@@ -10,6 +10,7 @@
   "abandon-EP139-youtube": "2026-12-20T04:52:15.250522+00:00",
   "abandon-EP141-youtube": "2026-12-21T01:40:27.501332+00:00",
   "abandon-EP151-youtube": "2026-12-23T10:53:25.862524+00:00",
+  "abandon-EP153-youtube": "2026-12-25T08:11:46.421756+00:00",
   "abandon-EP157-youtube": "2026-12-23T10:53:27.248405+00:00",
   "abandon-EP159-youtube": "2026-12-24T09:28:33.393037+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
@@ -7139,6 +7140,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP152.mp4"
   },
   "EP153": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-28T19:00:00+00:00",
    "creneau_prevu": "2026-12-28T19:00:00+00:00",
    "envoye_le": "2026-12-21T07:54:32.511268+00:00",
@@ -7177,9 +7181,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "One Wall Too Many for Koala",
    "valide_le": "2026-12-22T23:38:38.270000+00:00",
