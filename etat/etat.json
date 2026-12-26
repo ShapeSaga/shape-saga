@@ -7962,6 +7962,161 @@
    "titre": "1 Meter, 2 Meters, 4 Meters... When Does the Egg Break?",
    "valide_le": "2026-12-26T19:56:13.160002+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP173.mp4"
+  },
+  "EP174": {
+   "creneau": "2026-12-30T11:00:00+00:00",
+   "creneau_prevu": "2026-12-30T11:00:00+00:00",
+   "envoye_le": "2026-12-26T20:02:24.178978+00:00",
+   "message_id": 832,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#simulation",
+     "#physics",
+     "#oddlysatisfying"
+    ],
+    "id": "EP174",
+    "legende": "What should we put under the lid next? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 12.79,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we put under the lid next? 👇",
+     "ligne": "What should we put under the lid next? 👇",
+     "question": "What should we put under the lid next? 👇"
+    },
+    "test": false,
+    "titre": "120 Popcorn Kernels vs 1 Lid",
+    "youtube_description": "What should we put under the lid next? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b301d7d2b0a8710746a7c4c",
+     "message": "programmé pour 2026-12-30T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301d7bb240e18b8717c9f4",
+     "message": "programmé pour 2026-12-30T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b301d7cb240e18b8717c9f6",
+     "message": "programmé pour 2026-12-30T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "120 Popcorn Kernels vs 1 Lid",
+   "valide_le": "2026-12-26T20:02:24.179020+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP174.mp4"
+  },
+  "EP175": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-30T19:00:00+00:00",
+   "creneau_prevu": "2026-12-30T19:00:00+00:00",
+   "envoye_le": "2026-12-26T20:02:35.470503+00:00",
+   "message_id": 835,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#simulation",
+     "#physics",
+     "#oddlysatisfying"
+    ],
+    "id": "EP175",
+    "legende": "Who did you root for? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 12.88,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Who did you root for? 👇",
+     "ligne": "Who did you root for? 👇",
+     "question": "Who did you root for? 👇"
+    },
+    "test": false,
+    "titre": "Hot Potato, But It Explodes",
+    "youtube_description": "Who did you root for? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b301d7fe8f6f9c9e771a4e6",
+     "message": "programmé pour 2026-12-30T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301d7ee8f6f9c9e771a4e5",
+     "message": "programmé pour 2026-12-30T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "Hot Potato, But It Explodes",
+   "valide_le": "2026-12-26T20:02:35.470535+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP175.mp4"
+  },
+  "EP176": {
+   "creneau_prevu": "2026-12-31T11:00:00+00:00",
+   "envoye_le": "2026-12-26T20:02:54.575732+00:00",
+   "message_id": 838,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP176",
+    "legende": "At which drop did you get nervous? 👇\n\nMade with code and AI tools. The ball physics are a real simulation.",
+    "miniature_s": 13.7,
+    "sondage": {
+     "choix": [],
+     "commentaire": "At which drop did you get nervous? 👇",
+     "ligne": "At which drop did you get nervous? 👇",
+     "question": "At which drop did you get nervous? 👇"
+    },
+    "test": false,
+    "titre": "1 Ball. Then It Triples. Will It Overflow?",
+    "youtube_description": "At which drop did you get nervous? 👇\n\nMade with code and AI tools. The ball physics are a real simulation."
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "1 Ball. Then It Triples. Will It Overflow?",
+   "valide_le": "2026-12-26T20:02:54.575779+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP176.mp4"
+  },
+  "EP177": {
+   "creneau_prevu": "2026-12-31T19:00:00+00:00",
+   "envoye_le": "2026-12-26T20:03:04.017151+00:00",
+   "message_id": 841,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#simulation",
+     "#physics",
+     "#oddlysatisfying"
+    ],
+    "id": "EP177",
+    "legende": "How many did you guess? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 16.11,
+    "sondage": {
+     "choix": [],
+     "commentaire": "How many did you guess? 👇",
+     "ligne": "How many did you guess? 👇",
+     "question": "How many did you guess? 👇"
+    },
+    "test": false,
+    "titre": "There Is Always Room for One More Penguin",
+    "youtube_description": "How many did you guess? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "There Is Always Room for One More Penguin",
+   "valide_le": "2026-12-26T20:03:04.017180+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP177.mp4"
   }
  },
  "offset": 611525792,
