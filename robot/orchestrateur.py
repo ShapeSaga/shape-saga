@@ -393,6 +393,9 @@ class Orchestrateur:
                          f" : reprogrammé au {planning.en_clair(datetime.fromisoformat(f['creneau']), self.conf['cadence'])}.")
         date = datetime.fromisoformat(f["creneau"]) if f.get("creneau") else self.maintenant()
         tags = ep.get("hashtags", [])
+        creneaux_yt = self.conf["publication"].get("youtube_creneaux")
+        if creneaux_yt and not test and date.astimezone(ZoneInfo(self.conf["cadence"]["fuseau"])).strftime("%H:%M") not in creneaux_yt:
+            f.setdefault("abandon", {})["youtube"] = True          # YouTube n'accepte qu'une vidéo par jour venant de Buffer : au meilleur créneau
         for plateforme in self.conf["publication"]["plateformes"]:
             if plateforme in f["programme"] or f.get("abandon", {}).get(plateforme):
                 continue
@@ -463,11 +466,36 @@ class Orchestrateur:
             log.error("Étape « %s » en échec : %s", nom, self.secrets.masquer(traceback.format_exc()))
             self.alerter(f"etape-{nom}", f"Étape « {nom} » : {exc.__class__.__name__} : {exc}")
 
+    def vider_file(self) -> None:
+        """Annule les vidéos listées dans config.yaml (publication.file_a_vider) : posts Buffer retirés, créneaux libérés.
+        Seulement ce qui n'est pas encore sorti ; les fichiers restent dans la release le temps habituel."""
+        for cle in self.conf["publication"].get("file_a_vider") or []:
+            f = self.etat.episodes.get(cle)
+            if not f or f["statut"] not in (ENVOYE, VALIDE, PROGRAMME):
+                continue
+            if f.get("creneau") and datetime.fromisoformat(f["creneau"]) < self.maintenant() + timedelta(minutes=10):
+                continue
+            try:
+                for plat in list(f.get("programme") or {}):
+                    self.publieurs[plat].supprimer(f["programme"][plat]["id"])
+                    f["programme"].pop(plat)
+                    self.etat.sauvegarder()
+                if (f.get("story") or {}).get("id"):
+                    self.publieurs["instagram"].supprimer(f["story"]["id"])
+                    f.pop("story")
+            except ErreurPublication as exc:            # le reste sera retiré au passage suivant
+                self.alerter(f"vider-{cle}", f"{cle} : retrait de Buffer impossible : {exc}")
+                continue
+            f["statut"], f["creneau"], f["creneau_prevu"] = REFUSE, None, None
+            log.info("%s retirée de la file", cle)
+            self.etat.sauvegarder()
+
     def cycle(self) -> None:
         manquants = self.secrets.manquants()
         if manquants:
             raise SystemExit("Secrets manquants : " + ", ".join(manquants))
         for nom, fn in (("fabrication", self.echecs_fabrication), ("Telegram", self.lire_telegram), ("délais", self.gerer_delais),
+                        ("file à vider", self.vider_file),
                         ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
                         ("publication", self.publier_valides), ("ménage", self.menage)):
             self._etape(nom, fn)

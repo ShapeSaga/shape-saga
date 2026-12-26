@@ -30,6 +30,8 @@ validation:
 publication:
   plateformes: ["tiktok", "youtube", "instagram"]
   publieurs: { tiktok: "buffer", youtube: "buffer", instagram: "buffer" }
+  file_a_vider: [EP152, EP153, EP154, EP155, EP158, EP159, EP160, EP161, EP162, EP163]   # ancien style (animaux), remplacé par les idées loufoques (Chahine, 26/12)
+  youtube_creneaux: ["12:00"]      # YouTube n'accepte qu'une vidéo par jour via Buffer : celles de 20 h y étaient déjà refusées
   limite_file_par_canal: 10        # limite annoncée pour l'offre gratuite (à confirmer au premier essai)
   # Étiquette « contenu IA » : false car les images sont dessinées par du code (pas d'image générée
   # ni de voix de synthèse réaliste). À passer à true si une plateforme l'exige pour ce contenu.
