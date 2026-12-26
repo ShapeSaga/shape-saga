@@ -5809,6 +5809,7 @@
     "titre": "The Fawn Carried Their Hope",
     "youtube_description": "The fawn lost everyone... but kept climbing. Would you have kept going?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1d9870e4127730e179d2c5",
@@ -7038,7 +7039,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "The Betrayal at the Top",
    "valide_le": "2026-12-22T23:38:37.097803+00:00",
@@ -7487,6 +7488,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP159.mp4"
   },
   "EP160": {
+   "creneau": "2026-12-30T11:00:00+00:00",
    "creneau_prevu": "2026-12-30T11:00:00+00:00",
    "envoye_le": "2026-12-22T23:38:42.971388+00:00",
    "message_id": 758,
@@ -7513,8 +7515,21 @@
     "titre": "Mouse's Dark Choice",
     "youtube_description": "Team mouse or team chimpanzee?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b2fc84b1190b2fe840cf38f",
+     "message": "programmé pour 2026-12-30T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2fc8499150bd720ab49ca4",
+     "message": "programmé pour 2026-12-30T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2fc84a2b0a87107447cd9d",
+     "message": "programmé pour 2026-12-30T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Mouse's Dark Choice",
    "valide_le": "2026-12-22T23:38:42.971424+00:00",
