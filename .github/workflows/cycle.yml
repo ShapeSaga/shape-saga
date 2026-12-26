@@ -7,6 +7,8 @@ on:
   schedule:
     - cron: "*/10 * * * *"       # toutes les 10 minutes (GitHub peut ajouter quelques minutes de retard)
   workflow_dispatch: {}          # bouton « Run workflow »
+  push:                          # une mise à jour envoyée par Chahine ou Claude lance le robot tout de suite (les sauvegardes du robot, non)
+    branches: [main]
 
 concurrency:
   group: cycle-robot
