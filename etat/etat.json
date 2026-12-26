@@ -7689,6 +7689,279 @@
    "titre": "Feeding It Until It Pops",
    "valide_le": "2026-12-26T01:04:53.109697+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP167.mp4"
+  },
+  "EP168": {
+   "creneau": "2026-12-27T11:00:00+00:00",
+   "creneau_prevu": "2026-12-27T11:00:00+00:00",
+   "envoye_le": "2026-12-26T19:55:38.685764+00:00",
+   "message_id": 807,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP168",
+    "legende": "Who should cross next? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 10.24,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Who should cross next? 👇",
+     "ligne": "Who should cross next? 👇",
+     "question": "Who should cross next? 👇"
+    },
+    "test": false,
+    "titre": "Mouse, Cat, Pig, Cow... Who Breaks the Bridge?",
+    "youtube_description": "Who should cross next? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b301be16a8dfd2bf75e171f",
+     "message": "programmé pour 2026-12-27T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301be06a8dfd2bf75e170b",
+     "message": "programmé pour 2026-12-27T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b301be0eecc05c0d3a5f433",
+     "message": "programmé pour 2026-12-27T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "Mouse, Cat, Pig, Cow... Who Breaks the Bridge?",
+   "valide_le": "2026-12-26T19:55:38.685800+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP168.mp4"
+  },
+  "EP169": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-27T19:00:00+00:00",
+   "creneau_prevu": "2026-12-27T19:00:00+00:00",
+   "envoye_le": "2026-12-26T19:55:42.892528+00:00",
+   "message_id": 810,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#simulation",
+     "#physics",
+     "#oddlysatisfying"
+    ],
+    "id": "EP169",
+    "legende": "How many ducks can YOUR toilet take? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 13.23,
+    "sondage": {
+     "choix": [],
+     "commentaire": "How many ducks can YOUR toilet take? 👇",
+     "ligne": "How many ducks can YOUR toilet take? 👇",
+     "question": "How many ducks can YOUR toilet take? 👇"
+    },
+    "test": false,
+    "titre": "Do Not Try This With Your Toilet",
+    "youtube_description": "How many ducks can YOUR toilet take? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b301be3e8f6f9c9e7711efb",
+     "message": "programmé pour 2026-12-27T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301be2e8f6f9c9e7711efa",
+     "message": "programmé pour 2026-12-27T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "Do Not Try This With Your Toilet",
+   "valide_le": "2026-12-26T19:55:42.892566+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP169.mp4"
+  },
+  "EP170": {
+   "creneau": "2026-12-28T11:00:00+00:00",
+   "creneau_prevu": "2026-12-28T11:00:00+00:00",
+   "envoye_le": "2026-12-26T19:55:58.107303+00:00",
+   "message_id": 813,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP170",
+    "legende": "Guess the number of balls BEFORE the last drop 👇\n\nMade with code and AI tools. The ball physics are a real simulation.",
+    "miniature_s": 13.7,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Guess the number of balls BEFORE the last drop 👇",
+     "ligne": "Guess the number of balls BEFORE the last drop 👇",
+     "question": "Guess the number of balls BEFORE the last drop 👇"
+    },
+    "test": false,
+    "titre": "1,093 Balls vs One Glass",
+    "youtube_description": "Guess the number of balls BEFORE the last drop 👇\n\nMade with code and AI tools. The ball physics are a real simulation."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b301be56a8dfd2bf75e1a18",
+     "message": "programmé pour 2026-12-28T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301be33b7750b7ea22f9f8",
+     "message": "programmé pour 2026-12-28T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b301be46a8dfd2bf75e1a16",
+     "message": "programmé pour 2026-12-28T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "1,093 Balls vs One Glass",
+   "valide_le": "2026-12-26T19:55:58.107344+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP170.mp4"
+  },
+  "EP171": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-28T19:00:00+00:00",
+   "creneau_prevu": "2026-12-28T19:00:00+00:00",
+   "envoye_le": "2026-12-26T19:56:02.090825+00:00",
+   "message_id": 816,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#simulation",
+     "#physics",
+     "#oddlysatisfying"
+    ],
+    "id": "EP171",
+    "legende": "What should we feed it next? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 6.35,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we feed it next? 👇",
+     "ligne": "What should we feed it next? 👇",
+     "question": "What should we feed it next? 👇"
+    },
+    "test": false,
+    "titre": "This Black Hole Grows Every Time It Eats",
+    "youtube_description": "What should we feed it next? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b301be7b240e18b87171275",
+     "message": "programmé pour 2026-12-28T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301be6b240e18b87171274",
+     "message": "programmé pour 2026-12-28T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "This Black Hole Grows Every Time It Eats",
+   "valide_le": "2026-12-26T19:56:02.090872+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP171.mp4"
+  },
+  "EP172": {
+   "creneau": "2026-12-29T11:00:00+00:00",
+   "creneau_prevu": "2026-12-29T11:00:00+00:00",
+   "envoye_le": "2026-12-26T19:56:05.641899+00:00",
+   "message_id": 819,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#simulation",
+     "#physics",
+     "#oddlysatisfying"
+    ],
+    "id": "EP172",
+    "legende": "Team duck or team piano? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 8.81,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Team duck or team piano? 👇",
+     "ligne": "Team duck or team piano? 👇",
+     "question": "Team duck or team piano? 👇"
+    },
+    "test": false,
+    "titre": "The Duck Has No Idea",
+    "youtube_description": "Team duck or team piano? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b301be908ffecf39e9b9df1",
+     "message": "programmé pour 2026-12-29T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301be808ffecf39e9b9d27",
+     "message": "programmé pour 2026-12-29T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b301be8e8f6f9c9e7711f57",
+     "message": "programmé pour 2026-12-29T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "The Duck Has No Idea",
+   "valide_le": "2026-12-26T19:56:05.641931+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP172.mp4"
+  },
+  "EP173": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-29T19:00:00+00:00",
+   "creneau_prevu": "2026-12-29T19:00:00+00:00",
+   "envoye_le": "2026-12-26T19:56:13.159972+00:00",
+   "message_id": 822,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP173",
+    "legende": "What should we drop next? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 13.59,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should we drop next? 👇",
+     "ligne": "What should we drop next? 👇",
+     "question": "What should we drop next? 👇"
+    },
+    "test": false,
+    "titre": "1 Meter, 2 Meters, 4 Meters... When Does the Egg Break?",
+    "youtube_description": "What should we drop next? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b301bea3b7750b7ea22fc3f",
+     "message": "programmé pour 2026-12-29T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301bea9150bd720ad5d24d",
+     "message": "programmé pour 2026-12-29T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "1 Meter, 2 Meters, 4 Meters... When Does the Egg Break?",
+   "valide_le": "2026-12-26T19:56:13.160002+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP173.mp4"
   }
  },
  "offset": 611525792,
