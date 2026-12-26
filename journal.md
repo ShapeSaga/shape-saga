@@ -117,3 +117,4 @@ des obstacles animés, une musique plus puissante, des histoires variées (priso
 - EP152–155 et EP158–163 (animaux) retirés de Buffer par `publication.file_a_vider` (config.yaml) ; remplacés à partir d'EP168.
 - YouTube seulement au créneau de 12 h (`youtube_creneaux`) : Buffer y refusait déjà celles de 20 h.
 - Chaque push sur main lance le robot ; 6 vidéos fabriquées par passage au lieu de 4.
+- Vérifié en réel : 10 retraits sans erreur, EP168–173 fabriqués par GitHub en 5 min et programmés du 27 au 29/12.
