@@ -5857,6 +5857,7 @@
     "titre": "The Race Between Kangaroo and Frog",
     "youtube_description": "Photo finish! Did you see it coming?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1e4f05cc218f1d978ff8ae",
@@ -7096,8 +7097,8 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP151.mp4"
   },
   "EP152": {
-   "creneau": "2026-12-28T11:00:00+00:00",
-   "creneau_prevu": "2026-12-28T11:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-21T07:54:27.931579+00:00",
    "message_id": 726,
    "meta": {
@@ -7123,22 +7124,9 @@
     "titre": "Together: Panda and Friends Escape",
     "youtube_description": "Four friends, one exit, zero left behind. Your favorite moment?\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2d4c0d61e424a9f8a519b6",
-     "message": "programmé pour 2026-12-28T11:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2d4c0b780f48bf2a6e328a",
-     "message": "programmé pour 2026-12-28T11:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2d4c0bbc1a406ff0ada75c",
-     "message": "programmé pour 2026-12-28T11:00:00.000Z"
-    }
-   },
+   "programme": {},
    "rappel": true,
-   "statut": "programme",
+   "statut": "refuse",
    "test": false,
    "titre": "Together: Panda and Friends Escape",
    "valide_le": "2026-12-22T23:38:38.006525+00:00",
@@ -7148,8 +7136,8 @@
    "abandon": {
     "youtube": true
    },
-   "creneau": "2026-12-28T19:00:00+00:00",
-   "creneau_prevu": "2026-12-28T19:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-21T07:54:32.511268+00:00",
    "message_id": 729,
    "meta": {
@@ -7174,29 +7162,20 @@
     "titre": "One Wall Too Many for Koala",
     "youtube_description": "Who should play the rematch?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2d90bc9b795f9a8dc9159b",
-     "message": "programmé pour 2026-12-28T19:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2d90b9bc1a406ff0c5d27d",
-     "message": "programmé pour 2026-12-28T19:00:00.000Z"
-    }
-   },
+   "programme": {},
    "rappel": true,
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "refuse",
    "test": false,
    "titre": "One Wall Too Many for Koala",
    "valide_le": "2026-12-22T23:38:38.270000+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP153.mp4"
   },
   "EP154": {
-   "creneau": "2026-12-29T11:00:00+00:00",
-   "creneau_prevu": "2026-12-29T11:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-21T23:49:59.960471+00:00",
    "message_id": 733,
    "meta": {
@@ -7222,21 +7201,8 @@
     "titre": "The Door Opens for Shark",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nName this shape gang. Funniest name gets pinned 😂\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2e9007b153ef714d37a15f",
-     "message": "programmé pour 2026-12-29T11:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2e900520526577bb655b0a",
-     "message": "programmé pour 2026-12-29T11:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2e9006b153ef714d37a06d",
-     "message": "programmé pour 2026-12-29T11:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "The Door Opens for Shark",
    "valide_le": "2026-12-22T23:38:38.498475+00:00",
@@ -7246,8 +7212,8 @@
    "abandon": {
     "youtube": true
    },
-   "creneau": "2026-12-29T19:00:00+00:00",
-   "creneau_prevu": "2026-12-29T19:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-21T23:50:04.721955+00:00",
    "message_id": 736,
    "meta": {
@@ -7273,20 +7239,11 @@
     "titre": "So Close, Jaguar... So Close",
     "youtube_description": "Have you ever come this close to something? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2ed8629150bd720a65dae5",
-     "message": "programmé pour 2026-12-29T19:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2ed8601190b2fe84bdca3c",
-     "message": "programmé pour 2026-12-29T19:00:00.000Z"
-    }
-   },
+   "programme": {},
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "refuse",
    "test": false,
    "titre": "So Close, Jaguar... So Close",
    "valide_le": "2026-12-22T23:38:38.798850+00:00",
@@ -7390,8 +7347,8 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP157.mp4"
   },
   "EP158": {
-   "creneau": "2026-12-27T11:00:00+00:00",
-   "creneau_prevu": "2026-12-27T11:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-22T18:49:48.164145+00:00",
    "message_id": 751,
    "meta": {
@@ -7417,21 +7374,8 @@
     "titre": "The Fawn Who Fell Last",
     "youtube_description": "The rising water never scared the fawn. What scares you the most in this game?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2c083a45634be0ca296e50",
-     "message": "programmé pour 2026-12-27T11:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2c08384b424460a1db97c6",
-     "message": "programmé pour 2026-12-27T11:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2c08394ab4fd1fef320caf",
-     "message": "programmé pour 2026-12-27T11:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "The Fawn Who Fell Last",
    "valide_le": "2026-12-22T23:38:39.513121+00:00",
@@ -7441,8 +7385,8 @@
    "abandon": {
     "youtube": true
    },
-   "creneau": "2026-12-27T19:00:00+00:00",
-   "creneau_prevu": "2026-12-27T19:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-22T18:50:46.340860+00:00",
    "message_id": 754,
    "meta": {
@@ -7468,28 +7412,19 @@
     "titre": "Rivals at the Top: Frog and Fox",
     "youtube_description": "Half a second decided it. Who do you think wins the rematch?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2c482c3bd26f9f1300666a",
-     "message": "programmé pour 2026-12-27T19:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2c482a3503cc1080cf5d97",
-     "message": "programmé pour 2026-12-27T19:00:00.000Z"
-    }
-   },
+   "programme": {},
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "refuse",
    "test": false,
    "titre": "Rivals at the Top: Frog and Fox",
    "valide_le": "2026-12-22T23:38:39.716664+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP159.mp4"
   },
   "EP160": {
-   "creneau": "2026-12-30T11:00:00+00:00",
-   "creneau_prevu": "2026-12-30T11:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-22T23:38:42.971388+00:00",
    "message_id": 758,
    "meta": {
@@ -7515,28 +7450,16 @@
     "titre": "Mouse's Dark Choice",
     "youtube_description": "Team mouse or team chimpanzee?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2fc84b1190b2fe840cf38f",
-     "message": "programmé pour 2026-12-30T11:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2fc8499150bd720ab49ca4",
-     "message": "programmé pour 2026-12-30T11:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2fc84a2b0a87107447cd9d",
-     "message": "programmé pour 2026-12-30T11:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "Mouse's Dark Choice",
    "valide_le": "2026-12-22T23:38:42.971424+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP160.mp4"
   },
   "EP161": {
-   "creneau_prevu": "2026-12-30T19:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-22T23:38:47.816100+00:00",
    "message_id": 761,
    "meta": {
@@ -7563,14 +7486,15 @@
     "youtube_description": "Together is stronger. Tag someone who never leaves you behind.\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "Together: Snail and Friends Escape",
    "valide_le": "2026-12-22T23:38:47.816133+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP161.mp4"
   },
   "EP162": {
-   "creneau_prevu": "2026-12-31T11:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-24T02:50:25.504092+00:00",
    "message_id": 775,
    "meta": {
@@ -7597,14 +7521,15 @@
     "youtube_description": "Was the rabbit lucky or just brave? Drop your answer below!\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "The Rabbit Remembered Its Friends",
    "valide_le": "2026-12-24T02:50:25.504134+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP162.mp4"
   },
   "EP163": {
-   "creneau_prevu": "2026-12-31T19:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-24T02:54:16.034744+00:00",
    "message_id": 778,
    "meta": {
@@ -7631,7 +7556,7 @@
     "youtube_description": "Who should play the rematch?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "Shark and Panda: Who Gets Through?",
    "valide_le": "2026-12-24T02:54:16.034777+00:00",
