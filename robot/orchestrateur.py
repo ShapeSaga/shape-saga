@@ -486,9 +486,15 @@ class Orchestrateur:
             except ErreurPublication as exc:            # le reste sera retiré au passage suivant
                 self.alerter(f"vider-{cle}", f"{cle} : retrait de Buffer impossible : {exc}")
                 continue
+            if f.get("youtube_id"):                     # déjà déposée sur YouTube : le robot n'a pas le droit de l'y effacer
+                self.alerter(f"vider-yt-{cle}", f"{cle} est déjà programmée sur YouTube : à supprimer dans YouTube Studio.")
             f["statut"], f["creneau"], f["creneau_prevu"] = REFUSE, None, None
             log.info("%s retirée de la file", cle)
             self.etat.sauvegarder()
+
+    def youtube_direct(self) -> None:
+        from .youtube import YouTubeDirect
+        YouTubeDirect(self).cycle()
 
     def cycle(self) -> None:
         manquants = self.secrets.manquants()
@@ -497,6 +503,6 @@ class Orchestrateur:
         for nom, fn in (("fabrication", self.echecs_fabrication), ("Telegram", self.lire_telegram), ("délais", self.gerer_delais),
                         ("file à vider", self.vider_file),
                         ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
-                        ("publication", self.publier_valides), ("ménage", self.menage)):
+                        ("publication", self.publier_valides), ("envoi direct YouTube", self.youtube_direct), ("ménage", self.menage)):
             self._etape(nom, fn)
         self.etat.sauvegarder()
