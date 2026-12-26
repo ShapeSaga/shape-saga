@@ -112,3 +112,8 @@ des obstacles animés, une musique plus puissante, des histoires variées (priso
 - Même interrupteur que les billes (`billes_depuis` / `billes_part`). Rotation : les 30 passent avant d'en revoir une ; débordement toutes les 6 vidéos ; idée ratée = vidéo de billes à la place.
 - Refaire une idée : `py -3.14 moteur/bizarre.py NUMERO DOSSIER cle` (cle = nom dans IDEES). Le résultat vient de la simulation (graine).
 - Vérifié sur PC : 30 vidéos complètes de 10 à 26 s, son vers -14 à -16 LUFS, tests OK. NON vérifié : fabrication sur GitHub.
+
+## 2026-12-26 — Ancien stock remplacé par les idées loufoques (demande de Chahine)
+- EP152–155 et EP158–163 (animaux) retirés de Buffer par `publication.file_a_vider` (config.yaml) ; remplacés à partir d'EP168.
+- YouTube seulement au créneau de 12 h (`youtube_creneaux`) : Buffer y refusait déjà celles de 20 h.
+- Chaque push sur main lance le robot ; 6 vidéos fabriquées par passage au lieu de 4.

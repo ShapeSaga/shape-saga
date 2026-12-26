@@ -15,7 +15,7 @@ from robot import planning  # noqa: E402  (calendrier partagé avec le robot)
 ETAT = RACINE / "etat" / "etat.json"
 ECHECS = RACINE / "etat" / "echecs_fabrication.json"     # lu par le robot, qui prévient sur Telegram
 EPISODES = RACINE / "episodes"
-MAX_NOUVEAUX_PAR_PASSAGE = 4             # une semaine = 14 vidéos : envoyées par paquets de 4
+MAX_NOUVEAUX_PAR_PASSAGE = 6             # GitHub ne passe que toutes les 5 à 7 h ; 6 vidéos = environ 15 min (limite du passage : 40 min)
 
 
 def numero(cle):
