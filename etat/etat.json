@@ -7777,7 +7777,7 @@
      "message": "programmé pour 2026-12-27T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Do Not Try This With Your Toilet",
    "valide_le": "2026-12-26T19:55:42.892566+00:00",
@@ -8210,6 +8210,70 @@
    "titre": "How Many Shakes Until It Pops?",
    "valide_le": "2026-12-27T01:49:47.212691+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP179.mp4"
+  },
+  "EP180": {
+   "creneau_prevu": "2027-01-04T11:00:00+00:00",
+   "envoye_le": "2026-12-27T23:17:07.054600+00:00",
+   "message_id": 857,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP180",
+    "legende": "Which layer did you guess? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 11.52,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which layer did you guess? 👇",
+     "ligne": "Which layer did you guess? 👇",
+     "question": "Which layer did you guess? 👇"
+    },
+    "test": false,
+    "titre": "6,371 KM Straight Down",
+    "youtube_description": "Which layer did you guess? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "6,371 KM Straight Down",
+   "valide_le": "2026-12-27T23:17:07.054641+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP180.mp4"
+  },
+  "EP181": {
+   "creneau_prevu": "2027-01-04T19:00:00+00:00",
+   "envoye_le": "2026-12-27T23:17:10.988907+00:00",
+   "message_id": 860,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP181",
+    "legende": "Who should fall next? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 10.47,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Who should fall next? 👇",
+     "ligne": "Who should fall next? 👇",
+     "question": "Who should fall next? 👇"
+    },
+    "test": false,
+    "titre": "It Just Keeps Getting Faster",
+    "youtube_description": "Who should fall next? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "It Just Keeps Getting Faster",
+   "valide_le": "2026-12-27T23:17:10.988939+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP181.mp4"
   }
  },
  "offset": 611525792,
