@@ -5906,6 +5906,7 @@
     "titre": "Was It Fair, Cow?",
     "youtube_description": "Betrayal or survival? What would you do?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1f2a5ccc218f1d97d48251",
@@ -7730,7 +7731,7 @@
      "message": "programmé pour 2026-12-27T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "Mouse, Cat, Pig, Cow... Who Breaks the Bridge?",
    "valide_le": "2026-12-26T19:55:38.685800+00:00",
@@ -8055,6 +8056,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP175.mp4"
   },
   "EP176": {
+   "creneau": "2026-12-31T11:00:00+00:00",
    "creneau_prevu": "2026-12-31T11:00:00+00:00",
    "envoye_le": "2026-12-26T20:02:54.575732+00:00",
    "message_id": 838,
@@ -8079,8 +8081,21 @@
     "titre": "1 Ball. Then It Triples. Will It Overflow?",
     "youtube_description": "At which drop did you get nervous? 👇\n\nMade with code and AI tools. The ball physics are a real simulation."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b31285e099bea9d03100d09",
+     "message": "programmé pour 2026-12-31T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b312853cd21efd2629a0fb7",
+     "message": "programmé pour 2026-12-31T11:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b3128594276e63d6390e30c",
+     "message": "programmé pour 2026-12-31T11:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "1 Ball. Then It Triples. Will It Overflow?",
    "valide_le": "2026-12-26T20:02:54.575779+00:00",
