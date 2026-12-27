@@ -5956,6 +5956,7 @@
     "titre": "The Escape That Needed Everyone",
     "youtube_description": "Teamwork wins. Do you agree?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1f2a5fcc218f1d97d48253",
@@ -8102,6 +8103,10 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP176.mp4"
   },
   "EP177": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-31T19:00:00+00:00",
    "creneau_prevu": "2026-12-31T19:00:00+00:00",
    "envoye_le": "2026-12-26T20:03:04.017151+00:00",
    "message_id": 841,
@@ -8126,8 +8131,17 @@
     "titre": "There Is Always Room for One More Penguin",
     "youtube_description": "How many did you guess? 👇\n\nMade with code and AI tools. Everything you see is simulated."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b31697b4276e63d63ac1c30",
+     "message": "programmé pour 2026-12-31T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b31697a463a1e367886f19a",
+     "message": "programmé pour 2026-12-31T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "There Is Always Room for One More Penguin",
    "valide_le": "2026-12-26T20:03:04.017180+00:00",
