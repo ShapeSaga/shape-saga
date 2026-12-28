@@ -35,7 +35,8 @@
   "pub-EP153-youtube": "2026-12-24T21:38:03.736488+00:00",
   "pub-EP155-youtube": "2026-12-25T20:56:02.064662+00:00",
   "pub-EP157-youtube": "2026-12-22T23:39:01.136909+00:00",
-  "pub-EP159-youtube": "2026-12-23T22:16:11.800998+00:00"
+  "pub-EP159-youtube": "2026-12-23T22:16:11.800998+00:00",
+  "pub-EP164-youtube": "2026-12-28T21:12:56.121707+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -6005,6 +6006,7 @@
     "titre": "Underdog Rabbit",
     "youtube_description": "The rabbit said thank you at the top. Who would you thank?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b20f89f22004fc1aaa4f638",
@@ -6056,6 +6058,7 @@
     "titre": "Zebra vs Pig: The Wall Duel",
     "youtube_description": "Team zebra or team pig?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b20f8a222004fc1aaa4f64f",
@@ -7567,6 +7570,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP163.mp4"
   },
   "EP164": {
+   "creneau": "2027-01-01T11:00:00+00:00",
    "creneau_prevu": "2027-01-01T11:00:00+00:00",
    "envoye_le": "2026-12-25T01:50:01.222347+00:00",
    "message_id": 786,
@@ -7591,7 +7595,19 @@
     "titre": "Will It Overflow?",
     "youtube_description": "Doubles or triples next time? You decide 👇\n\nMade with code and AI tools. The ball physics are a real simulation."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b32d0d89efd29bb473ccdc3",
+     "message": "programmé pour 2027-01-01T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b32d0d6fc98c37142548b8c",
+     "message": "programmé pour 2027-01-01T11:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Will It Overflow?",
@@ -7599,6 +7615,10 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP164.mp4"
   },
   "EP165": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-01T19:00:00+00:00",
    "creneau_prevu": "2027-01-01T19:00:00+00:00",
    "envoye_le": "2026-12-25T01:50:04.847583+00:00",
    "message_id": 789,
@@ -7623,8 +7643,17 @@
     "titre": "The Cat Looked at Me and Kept Going",
     "youtube_description": "Guilty or innocent? 👇\n\nMade with code and AI tools. Everything you see is simulated."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b32d0dabea32627000721e9",
+     "message": "programmé pour 2027-01-01T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b32d0d9b3ada339868953b9",
+     "message": "programmé pour 2027-01-01T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "The Cat Looked at Me and Kept Going",
    "valide_le": "2026-12-25T01:50:04.847617+00:00",
@@ -7825,7 +7854,7 @@
      "message": "programmé pour 2026-12-28T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "1,093 Balls vs One Glass",
    "valide_le": "2026-12-26T19:55:58.107344+00:00",
@@ -7870,7 +7899,7 @@
      "message": "programmé pour 2026-12-28T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "test": false,
    "titre": "This Black Hole Grows Every Time It Eats",
    "valide_le": "2026-12-26T19:56:02.090872+00:00",
