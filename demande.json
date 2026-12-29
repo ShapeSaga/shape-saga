@@ -1,4 +1,14 @@
 {
- "id": "ce5f9e525935",
- "action": "lire"
+ "id": "6e3c3a867751",
+ "action": "repondre",
+ "reponses": [
+  {
+   "id": "6b3425971f2a46c5c359d791",
+   "texte": "Esse ovo treinou a vida inteira pra essa queda 😂 (é simulação, na vida real virava omelete)"
+  },
+  {
+   "id": "6ae7cd1ed17ad7fca34c2f01",
+   "texte": "No single prompt actually, it's physics code plus a lot of tweaking 😅"
+  }
+ ]
 }
