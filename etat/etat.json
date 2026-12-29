@@ -15,6 +15,7 @@
   "abandon-EP157-youtube": "2026-12-23T10:53:27.248405+00:00",
   "abandon-EP159-youtube": "2026-12-24T09:28:33.393037+00:00",
   "abandon-EP164-youtube": "2026-12-29T11:44:28.243146+00:00",
+  "abandon-EP166-youtube": "2026-12-29T19:03:05.430413+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -6159,6 +6160,7 @@
     "titre": "The Hero Who Stayed Behind",
     "youtube_description": "Real friends lift you up. Who lifted you?\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b220adf11a78920f863bf93",
@@ -7617,6 +7619,7 @@
     "youtube": 3
    },
    "statut": "programme",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP164_story.mp4",
    "test": false,
    "titre": "Will It Overflow?",
    "valide_le": "2026-12-25T01:50:01.222386+00:00",
@@ -7662,12 +7665,16 @@
     }
    },
    "statut": "programme",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP165_story.mp4",
    "test": false,
    "titre": "The Cat Looked at Me and Kept Going",
    "valide_le": "2026-12-25T01:50:04.847617+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP165.mp4"
   },
   "EP166": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-02T11:00:00+00:00",
    "creneau_prevu": "2027-01-02T11:00:00+00:00",
    "envoye_le": "2026-12-26T01:00:45.860518+00:00",
@@ -7704,15 +7711,19 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "This Cow Is About to Fly",
    "valide_le": "2026-12-26T01:00:45.860555+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP166.mp4"
   },
   "EP167": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-02T19:00:00+00:00",
    "creneau_prevu": "2027-01-02T19:00:00+00:00",
    "envoye_le": "2026-12-26T01:04:53.109658+00:00",
    "message_id": 800,
@@ -7737,8 +7748,17 @@
     "titre": "Feeding It Until It Pops",
     "youtube_description": "What was the last snack too many? 👇\n\nMade with code and AI tools. Everything you see is simulated."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b3403ec8c7ad6599fe72956",
+     "message": "programmé pour 2027-01-02T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3403ebf825697b22630946",
+     "message": "programmé pour 2027-01-02T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Feeding It Until It Pops",
    "valide_le": "2026-12-26T01:04:53.109697+00:00",
@@ -8058,6 +8078,7 @@
     }
    },
    "statut": "programme",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP174_story.mp4",
    "test": false,
    "titre": "120 Popcorn Kernels vs 1 Lid",
    "valide_le": "2026-12-26T20:02:24.179020+00:00",
@@ -8103,6 +8124,7 @@
     }
    },
    "statut": "programme",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP175_story.mp4",
    "test": false,
    "titre": "Hot Potato, But It Explodes",
    "valide_le": "2026-12-26T20:02:35.470535+00:00",
@@ -8149,6 +8171,7 @@
     }
    },
    "statut": "programme",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP176_story.mp4",
    "test": false,
    "titre": "1 Ball. Then It Triples. Will It Overflow?",
    "valide_le": "2026-12-26T20:02:54.575779+00:00",
@@ -8194,6 +8217,7 @@
     }
    },
    "statut": "programme",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP177_story.mp4",
    "test": false,
    "titre": "There Is Always Room for One More Penguin",
    "valide_le": "2026-12-26T20:03:04.017180+00:00",
