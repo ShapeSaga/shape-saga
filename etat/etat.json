@@ -14,6 +14,7 @@
   "abandon-EP155-youtube": "2026-12-26T06:57:29.673046+00:00",
   "abandon-EP157-youtube": "2026-12-23T10:53:27.248405+00:00",
   "abandon-EP159-youtube": "2026-12-24T09:28:33.393037+00:00",
+  "abandon-EP164-youtube": "2026-12-29T11:44:28.243146+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -36,7 +37,8 @@
   "pub-EP155-youtube": "2026-12-25T20:56:02.064662+00:00",
   "pub-EP157-youtube": "2026-12-22T23:39:01.136909+00:00",
   "pub-EP159-youtube": "2026-12-23T22:16:11.800998+00:00",
-  "pub-EP164-youtube": "2026-12-28T21:12:56.121707+00:00"
+  "pub-EP164-youtube": "2026-12-28T21:12:56.121707+00:00",
+  "pub-EP166-youtube": "2026-12-29T11:44:30.109028+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -6106,6 +6108,7 @@
     "titre": "Battle in the Cell: Gorilla",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nBe honest: what part made you watch till the end? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b220ada3bd148c2c9a7ed10",
@@ -7572,6 +7575,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP163.mp4"
   },
   "EP164": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-01T11:00:00+00:00",
    "creneau_prevu": "2027-01-01T11:00:00+00:00",
    "envoye_le": "2026-12-25T01:50:01.222347+00:00",
@@ -7608,9 +7614,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Will It Overflow?",
    "valide_le": "2026-12-25T01:50:01.222386+00:00",
@@ -7662,6 +7668,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP165.mp4"
   },
   "EP166": {
+   "creneau": "2027-01-02T11:00:00+00:00",
    "creneau_prevu": "2027-01-02T11:00:00+00:00",
    "envoye_le": "2026-12-26T01:00:45.860518+00:00",
    "message_id": 797,
@@ -7686,7 +7693,19 @@
     "titre": "This Cow Is About to Fly",
     "youtube_description": "Who should fly next? 👇\n\nMade with code and AI tools. Everything you see is simulated."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b339d1e7e0aa6b99b2428fc",
+     "message": "programmé pour 2027-01-02T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b339d1d20d34eac6480f1fd",
+     "message": "programmé pour 2027-01-02T11:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "This Cow Is About to Fly",
