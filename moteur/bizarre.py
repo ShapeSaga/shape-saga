@@ -315,6 +315,28 @@ def jouer(fn, graine, pal, l1="", l2="", ecrire=None, vues=None):
     return s
 
 
+CIBLE, TETE, QUEUE, APRES, ACCEL = 14.8, 1.5, 2.0, 2.2, 2.4   # vidéo de 15 s : début, chute et résultat à vitesse normale, seul le milieu accélère
+
+
+class Rythme:
+    """Temps du jeu -> temps de la vidéo."""
+    def __init__(r, fin, total):
+        r.fin = fin; r.total = min(total, fin + APRES); m = max(.01, fin - TETE - QUEUE)
+        r.k = min(ACCEL, max(1.0, m / max(.1, CIBLE - TETE - QUEUE - (r.total - fin)))); r.b = fin - QUEUE; r.duree = r.vid(r.total)
+
+    def vid(r, t):
+        if t <= TETE: return t
+        if t <= r.b: return TETE + (t - TETE) / r.k
+        return TETE + (r.b - TETE) / r.k + t - r.b
+
+    def images(r):
+        """Numéros des images du jeu à garder."""
+        out, f, n = [], 0, 0
+        for f in range(int(r.total * FPS)):
+            if r.vid(f / FPS) * FPS >= n - 1e-6: out.append(f); n += 1
+        return out
+
+
 def convient(s): return s.fin is not None and s.t < MAXI and s.t >= 9.5
 
 
@@ -322,15 +344,23 @@ def generer(numero, sortie, cle):
     """Fabrique l'épisode numero avec l'idée « cle »."""
     import idees
     fn, l1, l2, titres, questions = idees.IDEES[cle]; os.makedirs(sortie, exist_ok=True); ep = "EP%03d" % numero; out = os.path.join(sortie, ep); pal = numero % 4
+    meilleur, vus = None, 0
     for g in range(numero * 100, numero * 100 + 60):              # on garde la première vraie partie qui se termine dans les temps
         s = jouer(fn, g, pal)
-        if convient(s): break
-    else: raise RuntimeError("aucune partie correcte pour " + cle)
+        if convient(s):
+            ry = Rythme(s.t_fin, s.t)
+            if meilleur is None or ry.k < meilleur[0].k: meilleur = (ry, g)
+            if ry.k <= 1.35: break                                # presque à vitesse normale : on la garde
+            vus += 1
+            if vus >= 12: break                                   # la moins accélérée des 12
+    if meilleur is None: raise RuntimeError("aucune partie correcte pour " + cle)
+    ry, g = meilleur
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
                           "-crf", "19", "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                           "-pix_fmt", "yuv420p", out + "_v.mp4"], stdin=subprocess.PIPE)
-    s = jouer(fn, g, pal, l1, l2, lambda im: p.stdin.write(bytes(im.get_data()))); p.stdin.close()
+    s = jouer(fn, g, pal, l1, l2, lambda im: p.stdin.write(bytes(im.get_data())), set(ry.images())); p.stdin.close()
     if p.wait(): raise RuntimeError("ffmpeg a échoué")
+    s.sons = [(ry.vid(t), a, b, c) for t, a, b, c in s.sons]; s.t_fin, s.t = ry.vid(s.t_fin), ry.duree
     sonner(s, out + ".wav", numero); billes.assembler(out)
     for f in (out + "_v.mp4", out + ".wav"): os.remove(f)
     t_min = round(max(1.0, s.t_fin * .7), 2)

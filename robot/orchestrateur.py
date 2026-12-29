@@ -26,6 +26,8 @@ log = logging.getLogger(__name__)
 NOMS = {"tiktok": "TikTok", "youtube": "YouTube", "instagram": "Instagram"}
 META = ("id", "titre", "legende", "youtube_description", "hashtags", "miniature_s", "sondage", "test")
 FENETRE_BUFFER = timedelta(days=4)   # offre gratuite : 10 posts en attente par réseau -> on ne confie à Buffer que 4 jours
+STORY_APRES = timedelta(hours=1)      # story Instagram « NEW REEL » 1 h après le Reel (comme les autres robots)
+STORY_FENETRE = timedelta(hours=12)  # GitHub ne passe parfois que toutes les 5 à 7 h ; 8 Reels + 2 stories = file gratuite (10)
 ABANDON_APRES = 3                    # refus définitifs de Buffer avant d'abandonner un réseau pour un épisode
 
 
@@ -436,6 +438,45 @@ class Orchestrateur:
             tete = "📝 Brouillons créés dans Buffer (test, rien de publié)" if test else "📅 Programmé"
             self.bot.envoyer_message(f"{tete} — <b>{echapper(cle)}</b>\n" + "\n".join(lignes), reponse_a=f["message_id"])
 
+    def stories(self) -> None:
+        """Héberge les stories fabriquées (moteur/story.py), puis les confie à Buffer peu avant leur heure."""
+        for cle, f in sorted(self.etat.episodes.items()):
+            fichier = self.dossier / f"{cle}_story.mp4"
+            if f["statut"] in (VALIDE, PROGRAMME) and not f.get("test") and not f.get("story_url") and fichier.exists():
+                try:
+                    f["story_url"] = self.hebergeur.deposer(fichier, nom=fichier.name, remplacer=True)["url"]
+                    self.etat.sauvegarder()
+                except Exception as exc:  # noqa: BLE001  (la story ne doit jamais bloquer les Reels)
+                    log.warning("Story %s non hébergée : %s", cle, exc)
+        if self.etat.donnees["pause"]:
+            return
+        for cle, f in sorted(self.etat.episodes.items()):
+            if f["statut"] == PROGRAMME and not f.get("test") and f.get("creneau"):
+                self.programmer_story(cle, f)
+
+    def programmer_story(self, cle: str, f: dict) -> None:
+        if not f.get("story_url") or f.get("story") or f.get("story_abandon") or "instagram" not in f.get("programme", {}):
+            return
+        reel = datetime.fromisoformat(f["creneau"])
+        if not self.maintenant() + timedelta(minutes=10) < reel + STORY_APRES <= self.maintenant() + STORY_FENETRE + STORY_APRES:
+            return
+        pub = self.publieurs["instagram"]
+        p = Publication(cle=f"{cle}-story", episode_id=cle, plateforme="instagram", date=reel + STORY_APRES, texte="New reel 🔥",
+                        titre=(f.get("titre") or cle)[:100], video_url=f["story_url"], story=True,
+                        contenu_ia=bool(self.conf["publication"]["contenu_ia"]))
+        try:
+            if pub.places_disponibles("instagram") == 0:
+                return                                  # les Reels passent d'abord ; réessayé au passage suivant
+            res = pub.programmer(p)
+        except ErreurPublication as exc:
+            f["story_refus"] = f.get("story_refus", 0) + 1
+            if f["story_refus"] >= ABANDON_APRES:
+                f["story_abandon"] = True
+            self.alerter(f"story-{cle}", f"{cle} : story Instagram refusée par Buffer : {exc}")
+            return
+        f["story"] = {"id": res.id_distant, "message": res.message}
+        self.etat.sauvegarder()
+
     def echecs_fabrication(self) -> None:
         """Le générateur tourne avant le robot : s'il a échoué, Chahine doit le savoir (sinon rien n'arrive, sans explication)."""
         fichier = RACINE / "etat" / "echecs_fabrication.json"
@@ -454,7 +495,7 @@ class Orchestrateur:
                 ref = datetime.fromisoformat(f["creneau"]) if f.get("creneau") else datetime.fromisoformat(f["envoye_le"])
                 if self.maintenant() > ref + timedelta(days=jours):
                     try:
-                        self.hebergeur.supprimer_nom(f"{cle}.mp4"); f["nettoye"] = True
+                        self.hebergeur.supprimer_nom(f"{cle}.mp4"); self.hebergeur.supprimer_nom(f"{cle}_story.mp4"); f["nettoye"] = True
                     except ErreurHebergement as exc:
                         log.warning("Nettoyage de %s impossible : %s", cle, exc)
 
@@ -497,6 +538,6 @@ class Orchestrateur:
         for nom, fn in (("fabrication", self.echecs_fabrication), ("Telegram", self.lire_telegram), ("délais", self.gerer_delais),
                         ("file à vider", self.vider_file),
                         ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
-                        ("publication", self.publier_valides), ("ménage", self.menage)):
+                        ("publication", self.publier_valides), ("stories Instagram", self.stories), ("ménage", self.menage)):
             self._etape(nom, fn)
         self.etat.sauvegarder()

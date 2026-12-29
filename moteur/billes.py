@@ -157,20 +157,25 @@ class Temps:
         s.db = float(np.argmax(d.any(1)) / HZ) if d.any() else None
         s.r0, s.rd, s.rv = (s.db - .12, .45, .35) if s.db else (1e9, .45, .35)
         s.plus = s.rd / s.rv - s.rd
-        s.total = s.vid(T + (4.8 if fin == "deborde" else 5.3))
+        s.a, s.k, s.b = 1.5, 1.0, 1e9; s.b = s.vid(T) - 1.2                 # 15 s max (Chahine, 29/12) : milieu accéléré, début et fin à vitesse normale
+        brut = (s.vid(s.db) + .1 if fin == "deborde" else s.vid(T + 3.3)) + 2.2
+        s.k = max(1.0, (s.b - s.a) / (14.8 - s.a - (brut - s.b))); s.total = s.court(brut)
         s.tv = [s.vid(t) for t, _ in s.L]; s.finv = [s.vid(float(t)) for t in S["fins"]]
         s.annonce = s.vid(s.db) + .1 if fin == "deborde" else s.vid(T + 3.3)
         s.att = s.finv[-2] + .55                                  # début de l'attente, avant le dernier lâcher
 
+    def court(s, v):
+        return v if v < s.a else s.a + (v - s.a) / s.k if v < s.b else s.a + (s.b - s.a) / s.k + v - s.b
+
     def jeu(s, v):
+        c = s.a + (s.b - s.a) / s.k
+        v = v if v < s.a else s.a + (v - s.a) * s.k if v < c else s.b + v - c
         if v < s.r0: return v
         if v < s.r0 + s.rd / s.rv: return s.r0 + (v - s.r0) * s.rv
         return v - s.plus
 
     def vid(s, g):
-        if g < s.r0: return g
-        if g < s.r0 + s.rd: return s.r0 + (g - s.r0) / s.rv
-        return g + s.plus
+        return s.court(g if g < s.r0 else s.r0 + (g - s.r0) / s.rv if g < s.r0 + s.rd else g + s.plus)
 
 
 # ------------------------------------------------------------------ image
@@ -377,10 +382,14 @@ def sonner(S, T, wav, graine, ton):
 
 
 def assembler(out):
-    """Gain FIXE vers -14 LUFS (loudnorm écrasait le moment fort)."""
+    """Bannière « follow » sur les 2 dernières secondes, gain FIXE vers -14 LUFS (loudnorm écrasait le moment fort)."""
+    d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out + "_v.mp4"], capture_output=True, text=True, check=True).stdout) - 2.0
     m = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", out + ".wav", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
     gain = -14.0 - float(m[m.rindex("I:"):].split()[1])
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + "_v.mp4", "-i", out + ".wav", "-c:v", "copy", "-af", f"volume={gain:.2f}dB,alimiter=limit=0.8:level=false:attack=2:release=60",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + "_v.mp4", "-i", out + ".wav", "-loop", "1", "-i", os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "bande_follow.png"), "-filter_complex",
+                    f"[0:v][2:v]overlay=x=(W-w)/2:y='1300+(H-1300)*pow(1-min(1,max(0,(t-{d:.2f})/0.3)),3)':enable='gte(t,{d:.2f})':shortest=1:format=yuv420,format=yuv420p[v];"
+                    f"[1:a]volume={gain:.2f}dB,alimiter=limit=0.8:level=false:attack=2:release=60[a]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                    "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                     "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out + ".mp4"], check=True)
 
 

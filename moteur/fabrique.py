@@ -11,6 +11,8 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import story  # noqa: E402
 from robot import planning  # noqa: E402  (calendrier partagé avec le robot)
 ETAT = RACINE / "etat" / "etat.json"
 ECHECS = RACINE / "etat" / "echecs_fabrication.json"     # lu par le robot, qui prévient sur Telegram
@@ -73,12 +75,19 @@ def main(liste_seulement=False):
     except Exception as exc:  # noqa: BLE001
         print("Calendrier illisible, ancien fonctionnement :", exc, flush=True)
     numeros = a_fabriquer(episodes, nouveaux_max=nouveaux_max)
+    stories = []
+    if not test:
+        try:
+            from datetime import datetime, timezone
+            stories = story.a_faire(episodes, datetime.now(timezone.utc))
+        except Exception as exc:  # noqa: BLE001
+            print("Stories ignorées :", exc, flush=True)
     if liste_seulement:
-        print("À fabriquer :", ["EP%03d" % n for n in numeros] or "rien (veille)", flush=True)
+        print("À fabriquer :", ["EP%03d" % n for n in numeros] or "rien (veille)", "| stories :", stories or "aucune", flush=True)
         sortie = os.environ.get("GITHUB_OUTPUT")
         if sortie:
             with open(sortie, "a", encoding="utf-8") as f:
-                f.write("besoin=" + ("oui" if numeros else "non") + chr(10))
+                f.write("besoin=" + ("oui" if numeros or stories else "non") + chr(10))
         return
     for n in numeros:
         ep = "EP%03d" % n
@@ -94,6 +103,10 @@ def main(liste_seulement=False):
             echecs.append({"episode": ep, "erreur": derniere[:300]})
         elif test:
             marquer_test(EPISODES / (ep + ".json"))
+        else:
+            story.rattraper({}, [ep], EPISODES)          # la vidéo est là : story faite tout de suite
+    if stories:
+        story.rattraper(episodes, stories, EPISODES)
     ECHECS.parent.mkdir(exist_ok=True)
     texte = json.dumps(echecs, indent=1, ensure_ascii=False)
     if not ECHECS.exists() or ECHECS.read_text(encoding="utf-8") != texte:   # n'écrit que si ça change (moins de conflits git)
