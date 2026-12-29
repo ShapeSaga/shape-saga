@@ -118,3 +118,9 @@ des obstacles animés, une musique plus puissante, des histoires variées (priso
 - YouTube seulement au créneau de 12 h (`youtube_creneaux`) : Buffer y refusait déjà celles de 20 h.
 - Chaque push sur main lance le robot ; 6 vidéos fabriquées par passage au lieu de 4.
 - Vérifié en réel : 10 retraits sans erreur, EP168–173 fabriqués par GitHub en 5 min et programmés du 27 au 29/12.
+
+## 2026-12-29 — Contrôle du début avant publication (demande de Chahine)
+- `moteur/controle_accroche.py` (copie de CLAUDE_DB\30_RESEAUX-SOCIAUX_VIDEO\controle-accroche) : image 1, mouvement et son dès le départ, pause de plus de 3 s, mots interdits.
+- `fabrique.py` : une vidéo NEUVE avec un défaut est écartée, son numéro noté dans `etat/refus_accroche.json` et jamais refait ; une vidéo déjà validée n'est jamais écartée ; contrôle en panne = vidéo gardée.
+- `bizarre.py` : le temps mort du début est coupé (`temps_mort`), la vidéo commence sur l'action.
+- Vérifié sur PC : 28 idées sur 30 passent (21 avant) ; restent refusées sur l'essai : chat_verres, pieges. 46 tests OK.

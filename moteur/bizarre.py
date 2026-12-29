@@ -337,6 +337,20 @@ class Rythme:
         return out
 
 
+def temps_mort(fn, g, pal, l1, l2):
+    """Secondes au début où rien ne bouge à l'écran (3 s au plus) : coupées, la vidéo commence sur l'action (Chahine, 29/12)."""
+    import numpy as np
+    avant, bouge, n = [None], [], [0]
+
+    def voir(im):
+        h, l = H // 120 * 120, W // 120 * 120; a = np.ndarray((H, W, 4), np.uint8, bytes(im.get_data()))[:h, :l, :3].mean(2, dtype=np.float32).reshape(h // 12, 12, l // 12, 12).mean((1, 3))
+        if avant[0] is not None and np.abs(a - avant[0]).reshape(a.shape[0] // 10, 10, a.shape[1] // 10, 10).mean((1, 3)).max() > 4: bouge.append(n[0])
+        avant[0] = a; n[0] += 1
+    pas = FPS // 15; jouer(fn, g, pal, l1, l2, voir, set(range(0, 3 * FPS, pas)))
+    vrai = next((b for i, b in enumerate(bouge) if sum(b <= x < b + 5 for x in bouge[i:]) >= 3), 0)      # un vrai mouvement dure ; un sursaut d'une image ne compte pas
+    return max(0, vrai - 1) * pas / FPS
+
+
 def convient(s): return s.fin is not None and s.t < MAXI and s.t >= 9.5
 
 
@@ -354,13 +368,15 @@ def generer(numero, sortie, cle):
             vus += 1
             if vus >= 12: break                                   # la moins accélérée des 12
     if meilleur is None: raise RuntimeError("aucune partie correcte pour " + cle)
-    ry, g = meilleur
+    ry, g = meilleur; mort = temps_mort(fn, g, pal, l1, l2)
+    if mort: ry = Rythme(ry.fin - mort, ry.total - mort)
+    saut = round(mort * FPS)
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
                           "-crf", "19", "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                           "-pix_fmt", "yuv420p", out + "_v.mp4"], stdin=subprocess.PIPE)
-    s = jouer(fn, g, pal, l1, l2, lambda im: p.stdin.write(bytes(im.get_data())), set(ry.images())); p.stdin.close()
+    s = jouer(fn, g, pal, l1, l2, lambda im: p.stdin.write(bytes(im.get_data())), {f + saut for f in ry.images()}); p.stdin.close()
     if p.wait(): raise RuntimeError("ffmpeg a échoué")
-    s.sons = [(ry.vid(t), a, b, c) for t, a, b, c in s.sons]; s.t_fin, s.t = ry.vid(s.t_fin), ry.duree
+    s.sons = [(ry.vid(t - mort), a, b, c) for t, a, b, c in s.sons if t >= mort]; s.t_fin, s.t = ry.vid(s.t_fin - mort), ry.duree
     sonner(s, out + ".wav", numero); billes.assembler(out)
     for f in (out + "_v.mp4", out + ".wav"): os.remove(f)
     t_min = round(max(1.0, s.t_fin * .7), 2)

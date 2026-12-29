@@ -16,6 +16,7 @@ import story  # noqa: E402
 from robot import planning  # noqa: E402  (calendrier partagé avec le robot)
 ETAT = RACINE / "etat" / "etat.json"
 ECHECS = RACINE / "etat" / "echecs_fabrication.json"     # lu par le robot, qui prévient sur Telegram
+REFUS = RACINE / "etat" / "refus_accroche.json"          # numéros écartés par le contrôle du début : jamais refaits, jamais publiés
 EPISODES = RACINE / "episodes"
 MAX_NOUVEAUX_PAR_PASSAGE = 6             # GitHub ne passe que toutes les 5 à 7 h ; 6 vidéos = environ 15 min (limite du passage : 40 min)
 
@@ -24,14 +25,14 @@ def numero(cle):
     return int(cle[2:]) if cle.startswith("EP") and cle[2:].isdigit() else None
 
 
-def a_fabriquer(episodes, max_attente=4, nouveaux_max=None):
+def a_fabriquer(episodes, max_attente=4, nouveaux_max=None, refuses=()):
     """episodes : le dictionnaire etat["episodes"]. Renvoie la liste triée des numéros à fabriquer.
     nouveaux_max : nombre de créneaux libres à remplir (calendrier quotidien) ; None = ancien fonctionnement (file d'attente)."""
     besoin = {numero(k) for k, f in episodes.items()
               if f.get("statut") == "valide" and not (f.get("video_url") and f.get("meta"))}   # sans meta = ancien envoi
     attente = sum(1 for f in episodes.values() if f.get("statut") == "envoye")
     connus = [numero(k) for k in episodes if numero(k) is not None]
-    prochain = max(connus + [0]) + 1
+    prochain = max(connus + [numero(k) or 0 for k in refuses] + [0]) + 1      # un numéro refusé redonnerait la même vidéo : on passe au suivant
     place = min(max(max_attente - attente, 0), MAX_NOUVEAUX_PAR_PASSAGE)
     if nouveaux_max is not None:                         # calendrier : on remplit les créneaux libres, quelle que soit la file
         place = min(MAX_NOUVEAUX_PAR_PASSAGE, nouveaux_max)
@@ -57,6 +58,31 @@ def marquer_test(fichier_json):
         fichier_json.write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
+def lire_refus():
+    try:
+        return json.loads(REFUS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def defauts_accroche(ep):
+    """Défauts mesurés par controle_accroche.py (demande de Chahine, 29/12) ; vide = bonne vidéo. Contrôle en panne = vidéo gardée."""
+    try:
+        meta = json.loads((EPISODES / (ep + ".json")).read_text(encoding="utf-8"))
+        r = subprocess.run([sys.executable, str(Path(__file__).with_name("controle_accroche.py")), "--json", "--fige", "3", "--texte",
+                            f"{meta.get('titre', '')} {meta.get('legende', '')}", str(EPISODES / (ep + ".mp4"))],
+                           capture_output=True, text=True, encoding="utf-8", timeout=180)
+        return json.loads(r.stdout)[0]["defauts"]
+    except Exception as exc:  # noqa: BLE001
+        print("Contrôle du début impossible pour", ep, ":", exc, flush=True)
+        return []
+
+
+def ecarter(ep):
+    for suffixe in (".mp4", ".json", ".jpg", "_couverture.jpg"):
+        (EPISODES / (ep + suffixe)).unlink(missing_ok=True)
+
+
 def main(liste_seulement=False):
     """liste_seulement : n'affiche que ce qu'il faudrait fabriquer (sans rien fabriquer) et l'écrit pour GitHub Actions,
     qui saute alors l'installation lourde (ffmpeg, cairo…) quand il n'y a rien à faire : passage en moins d'une minute."""
@@ -74,7 +100,8 @@ def main(liste_seulement=False):
             nouveaux_max = len(planning.places_libres(episodes, datetime.now(timezone.utc), cad)[1])
     except Exception as exc:  # noqa: BLE001
         print("Calendrier illisible, ancien fonctionnement :", exc, flush=True)
-    numeros = a_fabriquer(episodes, nouveaux_max=nouveaux_max)
+    refus = lire_refus()
+    numeros = a_fabriquer(episodes, nouveaux_max=nouveaux_max, refuses=refus)
     stories = []
     if not test:
         try:
@@ -103,6 +130,11 @@ def main(liste_seulement=False):
             echecs.append({"episode": ep, "erreur": derniere[:300]})
         elif test:
             marquer_test(EPISODES / (ep + ".json"))
+        elif ep not in episodes and (defauts := defauts_accroche(ep)):   # une vidéo déjà validée n'est jamais écartée
+            print("REFUSÉE", ep, ":", " ; ".join(defauts), flush=True)
+            ecarter(ep)
+            refus[ep] = defauts
+            REFUS.write_text(json.dumps(refus, indent=1, ensure_ascii=False), encoding="utf-8")
         else:
             story.rattraper({}, [ep], EPISODES)          # la vidéo est là : story faite tout de suite
     if stories:
