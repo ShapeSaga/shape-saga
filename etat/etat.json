@@ -6426,6 +6426,7 @@
     "titre": "One Wall Too Many for Cow",
     "youtube_description": "Would you have placed that wall? Tell me below.\n\nIf you could design a new shape, what would it look like and what would it do? 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b2310e35124c03760e6a2ab",
@@ -8135,7 +8136,7 @@
      "message": "programmé pour 2026-12-30T19:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b34b187ee76f8b08e5b259f",
     "message": "programmé pour 2026-12-30T20:00:00.000Z"
@@ -8276,7 +8277,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP178_story.mp4",
@@ -8286,6 +8287,10 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP178.mp4"
   },
   "EP179": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-03T19:00:00+00:00",
    "creneau_prevu": "2027-01-03T19:00:00+00:00",
    "envoye_le": "2026-12-27T01:49:47.212656+00:00",
    "message_id": 851,
@@ -8310,8 +8315,17 @@
     "titre": "How Many Shakes Until It Pops?",
     "youtube_description": "Who would you hand this bottle to? 👇\n\nMade with code and AI tools. Everything you see is simulated."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b35788fbb0f54f22d85d4b4",
+     "message": "programmé pour 2027-01-03T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b35788d066df54c82b9ba02",
+     "message": "programmé pour 2027-01-03T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP179_story.mp4",
    "test": false,
    "titre": "How Many Shakes Until It Pops?",
