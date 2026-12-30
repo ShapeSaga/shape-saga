@@ -39,7 +39,8 @@
   "pub-EP157-youtube": "2026-12-22T23:39:01.136909+00:00",
   "pub-EP159-youtube": "2026-12-23T22:16:11.800998+00:00",
   "pub-EP164-youtube": "2026-12-28T21:12:56.121707+00:00",
-  "pub-EP166-youtube": "2026-12-29T11:44:30.109028+00:00"
+  "pub-EP166-youtube": "2026-12-29T11:44:30.109028+00:00",
+  "pub-EP178-youtube": "2026-12-30T15:25:11.770737+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -6374,6 +6375,7 @@
     "titre": "The Escape That Needed Everyone",
     "youtube_description": "Together is stronger. Tag someone who never leaves you behind.\n\nGive us the most evil level idea you can think of. We'll try to build it 😈\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b22a6ab417d64217e921f8a",
@@ -8083,7 +8085,7 @@
      "message": "programmé pour 2026-12-30T11:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b34553183506ddadd027eae",
     "message": "programmé pour 2026-12-30T12:00:00.000Z"
@@ -8238,6 +8240,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP177.mp4"
   },
   "EP178": {
+   "creneau": "2027-01-03T11:00:00+00:00",
    "creneau_prevu": "2027-01-03T11:00:00+00:00",
    "envoye_le": "2026-12-27T01:49:43.503408+00:00",
    "message_id": 848,
@@ -8262,7 +8265,19 @@
     "titre": "Every Hole Is Smaller Than the Last",
     "youtube_description": "What flavor is this jelly? 👇\n\nMade with code and AI tools. Everything you see is simulated."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b3522580ddb17bb3eec9c18",
+     "message": "programmé pour 2027-01-03T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3522561ce30ac4b7f62b9b",
+     "message": "programmé pour 2027-01-03T11:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP178_story.mp4",
    "test": false,
