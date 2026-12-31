@@ -16,6 +16,7 @@
   "abandon-EP159-youtube": "2026-12-24T09:28:33.393037+00:00",
   "abandon-EP164-youtube": "2026-12-29T11:44:28.243146+00:00",
   "abandon-EP166-youtube": "2026-12-29T19:03:05.430413+00:00",
+  "abandon-EP178-youtube": "2026-12-31T01:56:34.683036+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -8188,6 +8189,10 @@
     }
    },
    "statut": "programme",
+   "story": {
+    "id": "6b35b656897ea29066d37c57",
+    "message": "programmé pour 2026-12-31T12:00:00.000Z"
+   },
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP176_story.mp4",
    "test": false,
    "titre": "1 Ball. Then It Triples. Will It Overflow?",
@@ -8241,6 +8246,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP177.mp4"
   },
   "EP178": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-03T11:00:00+00:00",
    "creneau_prevu": "2027-01-03T11:00:00+00:00",
    "envoye_le": "2026-12-27T01:49:43.503408+00:00",
@@ -8277,9 +8285,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP178_story.mp4",
    "test": false,
    "titre": "Every Hole Is Smaller Than the Last",
@@ -8529,6 +8537,72 @@
    "titre": "The Wrecking Ball Grows Every Hit",
    "valide_le": "2026-12-30T00:49:39.956830+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP185.mp4"
+  },
+  "EP186": {
+   "creneau_prevu": "2027-01-07T11:00:00+00:00",
+   "envoye_le": "2026-12-31T01:56:25.991034+00:00",
+   "message_id": 888,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP186",
+    "legende": "What should they paint next? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 8.82,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What should they paint next? 👇",
+     "ligne": "What should they paint next? 👇",
+     "question": "What should they paint next? 👇"
+    },
+    "test": false,
+    "titre": "The Balls Are Painting Something Weird",
+    "youtube_description": "What should they paint next? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {},
+   "statut": "valide",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP186_story.mp4",
+   "test": false,
+   "titre": "The Balls Are Painting Something Weird",
+   "valide_le": "2026-12-31T01:56:25.991070+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP186.mp4"
+  },
+  "EP187": {
+   "creneau_prevu": "2027-01-07T19:00:00+00:00",
+   "envoye_le": "2026-12-31T01:56:30.239770+00:00",
+   "message_id": 891,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#simulation",
+     "#physics",
+     "#oddlysatisfying"
+    ],
+    "id": "EP187",
+    "legende": "Did you spot the last one early? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 8.82,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Did you spot the last one early? 👇",
+     "ligne": "Did you spot the last one early? 👇",
+     "question": "Did you spot the last one early? 👇"
+    },
+    "test": false,
+    "titre": "The Biggest Fish Eats Everyone",
+    "youtube_description": "Did you spot the last one early? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {},
+   "statut": "valide",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP187_story.mp4",
+   "test": false,
+   "titre": "The Biggest Fish Eats Everyone",
+   "valide_le": "2026-12-31T01:56:30.239807+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP187.mp4"
   }
  },
  "offset": 611525792,
