@@ -18,6 +18,7 @@
   "abandon-EP166-youtube": "2026-12-29T19:03:05.430413+00:00",
   "abandon-EP178-youtube": "2026-12-31T01:56:34.683036+00:00",
   "abandon-EP180-youtube": "2027-01-01T03:14:57.173718+00:00",
+  "abandon-EP182-youtube": "2027-01-01T21:39:56.036740+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -6532,6 +6533,7 @@
     "titre": "Snail: So Close to the Exit",
     "youtube_description": "Have you ever come this close to something? Tell me below.\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b258fcc582f23ac1b038522",
@@ -7627,16 +7629,30 @@
    },
    "programme": {
     "instagram": {
-     "id": "6b32d0d89efd29bb473ccdc3",
-     "message": "programmé pour 2027-01-01T11:00:00.000Z"
+     "id": "6b381d2e7dc5efb273752bb2",
+     "message": "programmé pour 2027-01-01T21:49:57.000Z"
     },
     "tiktok": {
-     "id": "6b32d0d6fc98c37142548b8c",
-     "message": "programmé pour 2027-01-01T11:00:00.000Z"
+     "id": "6b381d32bb0f54f22da9be11",
+     "message": "programmé pour 2027-01-01T21:49:57.000Z"
     }
    },
    "refus": {
     "youtube": 3
+   },
+   "sorties": {
+    "instagram": {
+     "essais": 1,
+     "heure": "2027-01-01T21:49:57.932200+00:00",
+     "motif": "absent de Buffer",
+     "prochain": "2027-01-01T22:09:57.932200+00:00"
+    },
+    "tiktok": {
+     "essais": 1,
+     "heure": "2027-01-01T21:49:57.932200+00:00",
+     "motif": "absent de Buffer",
+     "prochain": "2027-01-01T22:09:57.932200+00:00"
+    }
    },
    "statut": "publie",
    "story": {
@@ -7680,15 +7696,29 @@
    },
    "programme": {
     "instagram": {
-     "id": "6b32d0dabea32627000721e9",
-     "message": "programmé pour 2027-01-01T19:00:00.000Z"
+     "id": "6b381d2f392b2fb2d3ec51de",
+     "message": "programmé pour 2027-01-01T21:49:57.000Z"
     },
     "tiktok": {
-     "id": "6b32d0d9b3ada339868953b9",
-     "message": "programmé pour 2027-01-01T19:00:00.000Z"
+     "id": "6b381d3457624d7ef7fa17ae",
+     "message": "programmé pour 2027-01-01T21:49:57.000Z"
     }
    },
-   "statut": "programme",
+   "sorties": {
+    "instagram": {
+     "essais": 1,
+     "heure": "2027-01-01T21:49:57.932200+00:00",
+     "motif": "absent de Buffer",
+     "prochain": "2027-01-01T22:09:57.932200+00:00"
+    },
+    "tiktok": {
+     "essais": 1,
+     "heure": "2027-01-01T21:49:57.932200+00:00",
+     "motif": "absent de Buffer",
+     "prochain": "2027-01-01T22:09:57.932200+00:00"
+    }
+   },
+   "statut": "publie",
    "story": {
     "id": "6b378b795871fb99d55e9c53",
     "message": "programmé pour 2027-01-01T20:00:00.000Z"
@@ -8208,6 +8238,18 @@
      "message": "programmé pour 2026-12-31T11:00:00.000Z"
     }
    },
+   "sorties": {
+    "instagram": {
+     "essais": 0,
+     "motif": "absent de Buffer",
+     "prochain": "2027-01-01T22:09:57.932200+00:00"
+    },
+    "tiktok": {
+     "essais": 0,
+     "motif": "absent de Buffer",
+     "prochain": "2027-01-01T22:09:57.932200+00:00"
+    }
+   },
    "statut": "publie",
    "story": {
     "id": "6b35b656897ea29066d37c57",
@@ -8256,6 +8298,18 @@
     "tiktok": {
      "id": "6b31697a463a1e367886f19a",
      "message": "programmé pour 2026-12-31T19:00:00.000Z"
+    }
+   },
+   "sorties": {
+    "instagram": {
+     "essais": 0,
+     "motif": "absent de Buffer",
+     "prochain": "2027-01-01T22:09:57.932200+00:00"
+    },
+    "tiktok": {
+     "essais": 0,
+     "motif": "absent de Buffer",
+     "prochain": "2027-01-01T22:09:57.932200+00:00"
     }
    },
    "statut": "publie",
@@ -8460,6 +8514,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP181.mp4"
   },
   "EP182": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-05T11:00:00+00:00",
    "creneau_prevu": "2027-01-05T11:00:00+00:00",
    "envoye_le": "2026-12-29T03:46:31.997619+00:00",
@@ -8496,9 +8553,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP182_story.mp4",
    "test": false,
    "titre": "This Bowl Is Almost Full... One Drop Left",
@@ -8506,6 +8563,10 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP182.mp4"
   },
   "EP183": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-05T19:00:00+00:00",
    "creneau_prevu": "2027-01-05T19:00:00+00:00",
    "envoye_le": "2026-12-29T03:46:36.660817+00:00",
    "message_id": 869,
@@ -8530,8 +8591,17 @@
     "titre": "What Survives an F5 Tornado?",
     "youtube_description": "What should we throw in next? 👇\n\nMade with code and AI tools. Everything you see is simulated."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b381d2dbb0f54f22da9bba9",
+     "message": "programmé pour 2027-01-05T19:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b381d2c57624d7ef7fa1124",
+     "message": "programmé pour 2027-01-05T19:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP183_story.mp4",
    "test": false,
    "titre": "What Survives an F5 Tornado?",
@@ -8739,5 +8809,9 @@
  },
  "offset": 611525792,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [],
+ "sorties_lues": {
+  "instagram": "2027-01-01T21:39:57.932200+00:00",
+  "tiktok": "2027-01-01T21:39:57.932200+00:00"
+ }
 }
