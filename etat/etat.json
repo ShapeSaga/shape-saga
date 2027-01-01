@@ -17,6 +17,7 @@
   "abandon-EP164-youtube": "2026-12-29T11:44:28.243146+00:00",
   "abandon-EP166-youtube": "2026-12-29T19:03:05.430413+00:00",
   "abandon-EP178-youtube": "2026-12-31T01:56:34.683036+00:00",
+  "abandon-EP180-youtube": "2027-01-01T03:14:57.173718+00:00",
   "absent-EP008": "2026-10-26T23:36:58.541452+00:00",
   "pub-EP008-instagram": "2026-10-27T00:32:03.624328+00:00",
   "pub-EP009-instagram": "2026-10-27T06:46:02.638137+00:00",
@@ -7228,6 +7229,7 @@
     "titre": "The Door Opens for Shark",
     "youtube_description": "Last one standing! Would you survive the prison?\n\nName this shape gang. Funniest name gets pinned 😂\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "statut": "refuse",
    "test": false,
@@ -7266,6 +7268,7 @@
     "titre": "So Close, Jaguar... So Close",
     "youtube_description": "Have you ever come this close to something? Tell me below.\n\nWhat should we add next: traps, a boss, new shapes, a whole new map? Tell us 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "refus": {
     "youtube": 3
@@ -7632,6 +7635,10 @@
     "youtube": 3
    },
    "statut": "programme",
+   "story": {
+    "id": "6b371a367dc5efb2730309f0",
+    "message": "programmé pour 2027-01-01T12:00:00.000Z"
+   },
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP164_story.mp4",
    "test": false,
    "titre": "Will It Overflow?",
@@ -8350,6 +8357,9 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP179.mp4"
   },
   "EP180": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-04T11:00:00+00:00",
    "creneau_prevu": "2027-01-04T11:00:00+00:00",
    "envoye_le": "2026-12-27T23:17:07.054600+00:00",
@@ -8386,9 +8396,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP180_story.mp4",
    "test": false,
    "titre": "6,371 KM Straight Down",
@@ -8638,6 +8648,72 @@
    "titre": "The Biggest Fish Eats Everyone",
    "valide_le": "2026-12-31T01:56:30.239807+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP187.mp4"
+  },
+  "EP188": {
+   "creneau_prevu": "2027-01-08T11:00:00+00:00",
+   "envoye_le": "2027-01-01T03:14:41.821135+00:00",
+   "message_id": 899,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#satisfying",
+     "#simulation",
+     "#physics",
+     "#oddlysatisfying"
+    ],
+    "id": "EP188",
+    "legende": "Which drop did you think would do it? 👇\n\nMade with code and AI tools. The ball physics are a real simulation.",
+    "miniature_s": 8.16,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which drop did you think would do it? 👇",
+     "ligne": "Which drop did you think would do it? 👇",
+     "question": "Which drop did you think would do it? 👇"
+    },
+    "test": false,
+    "titre": "Will It Overflow?",
+    "youtube_description": "Which drop did you think would do it? 👇\n\nMade with code and AI tools. The ball physics are a real simulation."
+   },
+   "programme": {},
+   "statut": "valide",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP188_story.mp4",
+   "test": false,
+   "titre": "Will It Overflow?",
+   "valide_le": "2027-01-01T03:14:41.821166+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP188.mp4"
+  },
+  "EP189": {
+   "creneau_prevu": "2027-01-08T19:00:00+00:00",
+   "envoye_le": "2027-01-01T03:14:54.924936+00:00",
+   "message_id": 902,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP189",
+    "legende": "Which one would you drive? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 8.82,
+    "sondage": {
+     "choix": [],
+     "commentaire": "Which one would you drive? 👇",
+     "ligne": "Which one would you drive? 👇",
+     "question": "Which one would you drive? 👇"
+    },
+    "test": false,
+    "titre": "Can Square Wheels Work?",
+    "youtube_description": "Which one would you drive? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {},
+   "statut": "valide",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP189_story.mp4",
+   "test": false,
+   "titre": "Can Square Wheels Work?",
+   "valide_le": "2027-01-01T03:14:54.924972+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP189.mp4"
   }
  },
  "offset": 611525792,
