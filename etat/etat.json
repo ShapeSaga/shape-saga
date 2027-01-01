@@ -43,7 +43,8 @@
   "pub-EP164-youtube": "2026-12-28T21:12:56.121707+00:00",
   "pub-EP166-youtube": "2026-12-29T11:44:30.109028+00:00",
   "pub-EP178-youtube": "2026-12-30T15:25:11.770737+00:00",
-  "pub-EP180-youtube": "2026-12-31T16:58:23.439064+00:00"
+  "pub-EP180-youtube": "2026-12-31T16:58:23.439064+00:00",
+  "pub-EP182-youtube": "2027-01-01T11:18:15.766878+00:00"
  },
  "annonce": "2026-10-27",
  "correctif_instagram": 1,
@@ -6479,6 +6480,7 @@
     "titre": "Bear Walks Out Alone",
     "youtube_description": "Only one door. Who would you bet on next time?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nCreated with AI-assisted art and code; every bounce is a real simulation.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b255028a03edf1240c0f32b",
@@ -7685,6 +7687,10 @@
     }
    },
    "statut": "programme",
+   "story": {
+    "id": "6b378b795871fb99d55e9c53",
+    "message": "programmé pour 2027-01-01T20:00:00.000Z"
+   },
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP165_story.mp4",
    "test": false,
    "titre": "The Cat Looked at Me and Kept Going",
@@ -8452,6 +8458,7 @@
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP181.mp4"
   },
   "EP182": {
+   "creneau": "2027-01-05T11:00:00+00:00",
    "creneau_prevu": "2027-01-05T11:00:00+00:00",
    "envoye_le": "2026-12-29T03:46:31.997619+00:00",
    "message_id": 866,
@@ -8476,7 +8483,19 @@
     "titre": "This Bowl Is Almost Full... One Drop Left",
     "youtube_description": "Guess the number of balls BEFORE the last drop 👇\n\nMade with code and AI tools. The ball physics are a real simulation."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b378b78bb0f54f22d627ebd",
+     "message": "programmé pour 2027-01-05T11:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b378b77392b2fb2d3a62714",
+     "message": "programmé pour 2027-01-05T11:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP182_story.mp4",
    "test": false,
