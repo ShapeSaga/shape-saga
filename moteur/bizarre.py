@@ -21,6 +21,8 @@ MENTION = "Made with code and AI tools. Everything you see is simulated."
 MAXI = 27.0                                                       # une scène doit finir avant (secondes)
 
 
+MINIATURE = dict(peinture=.36, gelee=.37, roues=.44, boulet=.64)      # part du temps jusqu'au résultat
+
 def rgb(c, col, a=1.0):
     c.set_source_rgba(col[0] / 255, col[1] / 255, col[2] / 255, a)
 
@@ -379,7 +381,8 @@ def generer(numero, sortie, cle):
     s.sons = [(ry.vid(t - mort), a, b, c) for t, a, b, c in s.sons if t >= mort]; s.t_fin, s.t = ry.vid(s.t_fin - mort), ry.duree
     sonner(s, out + ".wav", numero); billes.assembler(out)
     for f in (out + "_v.mp4", out + ".wav"): os.remove(f)
-    t_min = round(max(1.0, s.t_fin * .7), 2)
+    # miniature (Chahine, 01/01) : le moment critique juste avant le résultat ; plus tôt quand la suite donnerait la réponse
+    t_min = round(max(1.0, s.t_fin * MINIATURE.get(cle, .88)), 2)
     for nom, filtre in ((out + ".jpg", "scale=320:-2"), (out + "_couverture.jpg", "scale=720:-2")):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t_min), "-i", out + ".mp4", "-frames:v", "1", "-vf", filtre, "-q:v", "4", nom], check=True)
     rnd = random.Random(numero * 7919 + 13); q = rnd.choice(questions) + " 👇"; leg = f"{q}\n\n{MENTION}"

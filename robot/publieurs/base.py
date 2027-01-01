@@ -38,6 +38,7 @@ class Publication:
     miniature_ms: int = 1500        # image de couverture (TikTok / Instagram)
     premier_commentaire: str = ""   # Instagram : commentaire publié avec la vidéo (sert de sondage)
     story: bool = False             # Instagram : story « NEW REEL » (pas un Reel)
+    sans_options: bool = False      # nouvel essai après un échec : la vidéo et le texte, sans choix de miniature
     brouillon: bool = False         # True = enregistré en BROUILLON, rien n'est publié (épisodes de test)
 
 
