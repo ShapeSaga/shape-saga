@@ -7406,6 +7406,7 @@
     "titre": "The Fawn Who Fell Last",
     "youtube_description": "The rising water never scared the fawn. What scares you the most in this game?\n\nWhich color is your main? 🔴🟢🔵🟡 Rep your team in the comments 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "statut": "refuse",
    "test": false,
@@ -7444,6 +7445,7 @@
     "titre": "Rivals at the Top: Frog and Fox",
     "youtube_description": "Half a second decided it. Who do you think wins the rematch?\n\nWhat should the shapes face next? Best idea in the comments gets made 👇\n\nMade with AI tools and code. The race physics are real and unedited.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "refus": {
     "youtube": 3
@@ -7636,7 +7638,7 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b371a367dc5efb2730309f0",
     "message": "programmé pour 2027-01-01T12:00:00.000Z"
@@ -8494,7 +8496,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP182_story.mp4",
