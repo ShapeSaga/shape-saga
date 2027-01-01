@@ -8244,14 +8244,12 @@
    },
    "sorties": {
     "instagram": {
-     "essais": 0,
-     "motif": "absent de Buffer",
-     "prochain": "2027-01-01T22:09:57.932200+00:00"
+     "lien": "https://www.instagram.com/reel/DhnFlnoOIiU/",
+     "ok": "2027-01-01T22:13:55.265329+00:00"
     },
     "tiktok": {
-     "essais": 0,
-     "motif": "absent de Buffer",
-     "prochain": "2027-01-01T22:09:57.932200+00:00"
+     "lien": "https://tiktok.com/@shape.saga/video/7725422784192498945",
+     "ok": "2027-01-01T22:13:55.265329+00:00"
     }
    },
    "statut": "publie",
@@ -8306,14 +8304,12 @@
    },
    "sorties": {
     "instagram": {
-     "essais": 0,
-     "motif": "absent de Buffer",
-     "prochain": "2027-01-01T22:09:57.932200+00:00"
+     "lien": "https://www.instagram.com/reel/Dhn8TxYBQoB/",
+     "ok": "2027-01-01T22:13:55.265329+00:00"
     },
     "tiktok": {
-     "essais": 0,
-     "motif": "absent de Buffer",
-     "prochain": "2027-01-01T22:09:57.932200+00:00"
+     "lien": "https://tiktok.com/@shape.saga/video/7725546492202700039",
+     "ok": "2027-01-01T22:13:55.265329+00:00"
     }
    },
    "statut": "publie",
@@ -8815,7 +8811,7 @@
  "pause": false,
  "relais_a_confirmer": [],
  "sorties_lues": {
-  "instagram": "2027-01-01T21:39:57.932200+00:00",
-  "tiktok": "2027-01-01T21:39:57.932200+00:00"
+  "instagram": "2027-01-01T22:13:55.265329+00:00",
+  "tiktok": "2027-01-01T22:13:55.265329+00:00"
  }
 }
