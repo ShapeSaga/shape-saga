@@ -7642,12 +7642,14 @@
    },
    "sorties": {
     "instagram": {
+     "annule": "retiré",
      "essais": 1,
      "heure": "2027-01-01T21:49:57.932200+00:00",
      "motif": "absent de Buffer",
      "prochain": "2027-01-01T22:09:57.932200+00:00"
     },
     "tiktok": {
+     "annule": "retiré",
      "essais": 1,
      "heure": "2027-01-01T21:49:57.932200+00:00",
      "motif": "absent de Buffer",
@@ -7706,12 +7708,14 @@
    },
    "sorties": {
     "instagram": {
+     "annule": "retiré",
      "essais": 1,
      "heure": "2027-01-01T21:49:57.932200+00:00",
      "motif": "absent de Buffer",
      "prochain": "2027-01-01T22:09:57.932200+00:00"
     },
     "tiktok": {
+     "annule": "retiré",
      "essais": 1,
      "heure": "2027-01-01T21:49:57.932200+00:00",
      "motif": "absent de Buffer",
