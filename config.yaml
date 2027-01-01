@@ -28,6 +28,7 @@ validation:
   max_en_attente: 14               # vidéos de TEST en attente (les vraies suivent les créneaux libres)
 
 publication:
+  relancer_sorties: true          # Instagram et TikTok : une vidéo pas sortie est refaite toute seule pendant 48 h (robot/sortie.py)
   plateformes: ["tiktok", "youtube", "instagram"]
   publieurs: { tiktok: "buffer", youtube: "buffer", instagram: "buffer" }
   file_a_vider: [EP152, EP153, EP154, EP155, EP158, EP159, EP160, EP161, EP162, EP163]   # ancien style (animaux), remplacé par les idées loufoques (Chahine, 26/12)
