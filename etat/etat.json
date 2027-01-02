@@ -7486,6 +7486,7 @@
     "titre": "Mouse's Dark Choice",
     "youtube_description": "Team mouse or team chimpanzee?\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "statut": "refuse",
    "test": false,
@@ -7521,6 +7522,7 @@
     "titre": "Together: Snail and Friends Escape",
     "youtube_description": "Together is stronger. Tag someone who never leaves you behind.\n\nWhich shape would you trust with your life? Defend your pick 👇\n\nThis video was made using AI and programming tools. No race is faked.\nEvery Shape Has a Story."
    },
+   "nettoye": true,
    "programme": {},
    "statut": "refuse",
    "test": false,
@@ -7764,6 +7766,10 @@
     "youtube": 3
    },
    "statut": "programme",
+   "story": {
+    "id": "6b3844e5392b2fb2d3fdaec3",
+    "message": "programmé pour 2027-01-02T12:00:00.000Z"
+   },
    "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP166_story.mp4",
    "test": false,
    "titre": "This Cow Is About to Fly",
@@ -8793,6 +8799,39 @@
    "titre": "Can Square Wheels Work?",
    "valide_le": "2027-01-01T03:14:54.924972+00:00",
    "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP189.mp4"
+  },
+  "EP190": {
+   "creneau_prevu": "2027-01-09T11:00:00+00:00",
+   "envoye_le": "2027-01-02T00:29:21.092100+00:00",
+   "message_id": 912,
+   "meta": {
+    "hashtags": [
+     "#shorts",
+     "#oddlysatisfying",
+     "#physics",
+     "#marbles",
+     "#satisfying"
+    ],
+    "id": "EP190",
+    "legende": "What if 3 came back each time? 👇\n\nMade with code and AI tools. Everything you see is simulated.",
+    "miniature_s": 11.09,
+    "sondage": {
+     "choix": [],
+     "commentaire": "What if 3 came back each time? 👇",
+     "ligne": "What if 3 came back each time? 👇",
+     "question": "What if 3 came back each time? 👇"
+    },
+    "test": false,
+    "titre": "1 Escapes, 2 Appear. This Gets Bad Fast",
+    "youtube_description": "What if 3 came back each time? 👇\n\nMade with code and AI tools. Everything you see is simulated."
+   },
+   "programme": {},
+   "statut": "valide",
+   "story_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP190_story.mp4",
+   "test": false,
+   "titre": "1 Escapes, 2 Appear. This Gets Bad Fast",
+   "valide_le": "2027-01-02T00:29:21.092134+00:00",
+   "video_url": "https://github.com/ShapeSaga/shape-saga/releases/download/videos/EP190.mp4"
   }
  },
  "offset": 611525792,
