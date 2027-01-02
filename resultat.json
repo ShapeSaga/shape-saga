@@ -1,12 +1,6 @@
 {
- "id": "140c37c726cf",
- "action": "repondre",
- "bilan": [
-  {
-   "id": "6b37f91b1f2a46c5c390abff",
-   "texte": "Caught me 😂 The limit is wherever my nerves give out.",
-   "resultat": "envoyé"
-  }
- ],
- "ok": true
+ "id": "0",
+ "action": "attente",
+ "ok": false,
+ "erreur": "action inconnue"
 }
