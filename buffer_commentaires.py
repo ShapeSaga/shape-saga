@@ -107,6 +107,9 @@ def traiter(cle, demande):
             sortie["commentaires"] = lire(cle)
         elif demande.get("action") == "repondre":
             sortie["bilan"] = repondre(cle, demande.get("reponses") or [])
+        elif demande.get("action") == "stats":  # lecture seule, résultat chiffré (dépôt public)
+            import buffer_stats
+            sortie["chiffre"] = buffer_stats.chiffrer(buffer_stats.lire(gql, cle, demande.get("depuis") or ""), demande["certificat"])
         else:
             raise Erreur("action inconnue")
         sortie["ok"] = True
